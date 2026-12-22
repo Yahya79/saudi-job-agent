@@ -1,9 +1,9 @@
 # Saudi Arabia & Remote Sales Job Digest
 
-**Updated:** 2026-12-22 20:01 UTC  
-**Scanned:** 1675 listings across 10 sources  
-**Matched (tracked):** 102  
-**New this run:** 33  
+**Updated:** 2026-12-22 20:06 UTC  
+**Scanned:** 1680 listings across 10 sources  
+**Matched (tracked):** 103  
+**New this run:** 1  
 **Telegram alerts sent:** 0
 
 | Score | Bucket | Title | Company | Location | Source | Posted |
@@ -21,6 +21,7 @@
 | 96 | Saudi Arabia | [Commercial Manager](https://sa.linkedin.com/jobs/view/commercial-manager-at-hilton-4496396136?position=8&pageNum=0&trackingId=cidDztRpQ2OnIp4KZ%2Bf4dg%3D%3D) | Hilton | Saudi Arabia | `linkedin` | 2026-12-22 |
 | 92 | MENA / Lebanon Remote | [Partner Sales Manager - IHV Alliances](https://om.linkedin.com/jobs/view/partner-sales-manager-ihv-alliances-at-canonical-4487440878?position=4&pageNum=0&trackingId=X4biShMlvHBA2XmDCvqWlw%3D%3D) | Canonical | Muscat, Masqaţ, Oman | `linkedin` | 2026-12-22 |
 | 92 | MENA / Lebanon Remote | [Senior Sales Executive - Freight Forwarding](https://eg.linkedin.com/jobs/view/senior-sales-executive-freight-forwarding-at-hr-hired-4503160827?position=6&pageNum=0&trackingId=kI8bXRkpIk699ai1n%2BYpnA%3D%3D) | HR Hired | Qesm 2nd Nasser City, Cairo, Egypt | `linkedin` | 2026-12-22 |
+| 88 | Saudi Arabia | [Head of Marketing](https://sa.linkedin.com/jobs/view/head-of-marketing-at-confidential-4505159870?position=4&pageNum=0&trackingId=PAW0es53sfBShp7w7GAvLA%3D%3D) | Confidential | Jeddah, Makkah, Saudi Arabia | `linkedin` | 2026-12-22 |
 | 88 | Saudi Arabia | [Marketing Manager](https://sa.linkedin.com/jobs/view/marketing-manager-at-manga-productions-misk-foundation-4502820678?position=1&pageNum=0&trackingId=TEHrwJvGoO%2F4hhIF2DPFOQ%3D%3D) | Manga Productions (Misk Foundation) | Riyadh, Saudi Arabia | `linkedin` | 2026-12-22 |
 | 88 | Saudi Arabia | [Digital Marketing Manager](https://sa.linkedin.com/jobs/view/digital-marketing-manager-at-four-seasons-hotels-resorts-saudi-arabia-4496345269?position=2&pageNum=0&trackingId=kEBgsmkND0InSknTrhLZWQ%3D%3D) | Four Seasons Hotels & Resorts, Saudi Arabia | Riyadh, Riyadh, Saudi Arabia | `linkedin` | 2026-12-22 |
 | 88 | Saudi Arabia | [Trade Marketing Manager - Saudi Arabia](https://sa.linkedin.com/jobs/view/trade-marketing-manager-saudi-arabia-at-essilorluxottica-4498578267?position=3&pageNum=0&trackingId=mvU5wy4zte0nnsT26eufcA%3D%3D) | EssilorLuxottica | Jiddah, Makkah, Saudi Arabia | `linkedin` | 2026-12-22 |
@@ -67,4 +68,3 @@
 | 68 | Global Remote | [Head of Marketing & Communications](https://remoteOK.com/remote-jobs/remote-head-of-marketing-communications-garden3d-1139114) | garden3d | Worldwide | `remoteok` | 2026-12-17 |
 | 64 | Global Remote | [Senior Manager, Growth Marketing Strategy & Analytics](https://weworkremotely.com/remote-jobs/reddit-senior-manager-growth-marketing-strategy-analytics) | Reddit | Anywhere in the World | `weworkremotely` | Wed, 09 De |
 | 64 | Global Remote | [Platform Partner Marketing Manager](https://weworkremotely.com/remote-jobs/stripe-platform-partner-marketing-manager) | Stripe | Anywhere in the World | `weworkremotely` | Wed, 09 De |
-| 64 | Global Remote | [Senior Field Event Marketing Manager](https://weworkremotely.com/remote-jobs/dropbox-senior-field-event-marketing-manager-1) | Dropbox | Anywhere in the World | `weworkremotely` | Wed, 09 De |

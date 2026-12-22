@@ -1,36 +1,19 @@
 # Saudi Arabia & Remote Sales Job Digest
 
-**Updated:** 2026-12-22 19:33 UTC  
-**Scanned:** 1676 listings across 10 sources  
-**Matched (tracked):** 86  
-**New this run:** 86  
+**Updated:** 2026-12-22 19:46 UTC  
+**Scanned:** 1650 listings across 10 sources  
+**Matched (tracked):** 69  
+**New this run:** 69  
 **Telegram alerts sent:** 0
 
 | Score | Bucket | Title | Company | Location | Source | Posted |
 |------:|--------|-------|---------|----------|--------|--------|
-| 96 | Saudi Arabia | [Manager of Enterprise Open Source Sales Team](https://sa.linkedin.com/jobs/view/manager-of-enterprise-open-source-sales-team-at-canonical-4489400042?position=1&pageNum=0&trackingId=zfXLMX0BpfAvIAxvD%2FNCqw%3D%3D) | Canonical | Riyadh, Riyadh, Saudi Arabia | `linkedin` | 2026-12-22 |
-| 96 | Saudi Arabia | [Sales Manager](https://sa.linkedin.com/jobs/view/sales-manager-at-twaasol-4503511135?position=2&pageNum=0&trackingId=SaoTjC7X7gCpWu9tDTZ%2BtA%3D%3D) | Twaasol | Riyadh, Saudi Arabia | `linkedin` | 2026-12-22 |
-| 96 | Saudi Arabia | [Sales Manager](https://sa.linkedin.com/jobs/view/sales-manager-at-goodwe-middle-east-africa-4504430798?position=3&pageNum=0&trackingId=TdRp2i4Scz8ol934Va8f%2FA%3D%3D) | GoodWe Middle East & Africa | Riyadh, Riyadh, Saudi Arabia | `linkedin` | 2026-12-22 |
-| 96 | Saudi Arabia | [مدير مبيعات - خبرة في مجال مبيعات شركات المقاولات -](https://sa.linkedin.com/jobs/view/%D9%85%D8%AF%D9%8A%D8%B1-%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA-%D8%AE%D8%A8%D8%B1%D8%A9-%D9%81%D9%8A-%D9%85%D8%AC%D8%A7%D9%84-%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA-%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%82%D8%A7%D9%88%D9%84%D8%A7%D8%AA-at-aseeb-i-%D8%B9%D8%B3%D9%8A%D8%A8-4503170654?position=4&pageNum=0&trackingId=qBT2NtAS7Ki0pMZmIPGuAA%3D%3D) | Aseeb I عسيب | Riyadh Region | `linkedin` | 2026-12-22 |
-| 96 | Saudi Arabia | [Sales Manager MRO](https://sa.linkedin.com/jobs/view/sales-manager-mro-at-valmet-4496774751?position=5&pageNum=0&trackingId=aUiUYHeHhLO41kKV4AOwZQ%3D%3D) | Valmet | Riyadh, Riyadh, Saudi Arabia | `linkedin` | 2026-12-22 |
-| 96 | Saudi Arabia | [Senior Sales Manager](https://sa.linkedin.com/jobs/view/senior-sales-manager-at-baker-hughes-4493661731?position=8&pageNum=0&trackingId=NdkWLm%2F5CrmIFdHynf5HCg%3D%3D) | Baker Hughes | Dammam, Eastern, Saudi Arabia | `linkedin` | 2026-12-22 |
-| 92 | MENA / Lebanon Remote | [Partner Sales Manager - IHV Alliances](https://om.linkedin.com/jobs/view/partner-sales-manager-ihv-alliances-at-canonical-4487440878?position=4&pageNum=0&trackingId=nLx%2B%2BS2QaO4smXksUCufIg%3D%3D) | Canonical | Muscat, Masqaţ, Oman | `linkedin` | 2026-12-22 |
-| 92 | MENA / Lebanon Remote | [Senior Sales Executive - Freight Forwarding](https://eg.linkedin.com/jobs/view/senior-sales-executive-freight-forwarding-at-hr-hired-4503160827?position=6&pageNum=0&trackingId=IOd74Bl3woBlC3d9AsXKWQ%3D%3D) | HR Hired | Qesm 2nd Nasser City, Cairo, Egypt | `linkedin` | 2026-12-22 |
-| 87 | MENA / Lebanon Remote | [Business Development Manager](https://ae.linkedin.com/jobs/view/business-development-manager-at-fastship-4503127483?position=7&pageNum=0&trackingId=fTmoWLaScmFxqDTuUWi5gA%3D%3D) | Fastship | Dubai, United Arab Emirates | `linkedin` | 2026-12-21 |
 | 82 | Global Remote | [Senior Revenue Operations Analyst](https://weworkremotely.com/remote-jobs/maven-clinic-senior-revenue-operations-analyst) | Maven Clinic | Anywhere in the World | `weworkremotely` | Thu, 10 De |
 | 82 | Global Remote | [Director, Revenue Marketing](https://weworkremotely.com/remote-jobs/descript-director-revenue-marketing) | Descript | Anywhere in the World | `weworkremotely` | Thu, 10 De |
 | 82 | Global Remote | [Senior Manager, Sales, Mid-Market](https://weworkremotely.com/remote-jobs/lattice-senior-manager-sales-mid-market) | Lattice | Anywhere in the World | `weworkremotely` | Mon, 21 De |
 | 82 | MENA / Lebanon Remote | [Affiliate Business Development Manager - MENA](https://jobicy.com/jobs/146041-affiliate-business-development-manager-mena) | OKX | EMEA | `jobicy` | 2026-12-19 |
 | 80 | MENA / Lebanon Remote | [Recruiter, Sales (EMEA) - German Speaking](https://weworkremotely.com/remote-jobs/gitlab-recruiter-sales-emea-german-speaking) | GitLab | EMEA Only | `weworkremotely` | Tue, 22 De |
-| 80 | MENA / Lebanon Remote | [Business Development Executive – SMEs](https://eg.linkedin.com/jobs/view/business-development-executive-%E2%80%93-smes-at-naqla-4504448920?position=3&pageNum=0&trackingId=Oji7Q%2FEG6xIKkP9MdgAIpA%3D%3D) | naqla | Cairo, Cairo, Egypt | `linkedin` | 2026-12-22 |
-| 80 | MENA / Lebanon Remote | [Open Source Enterprise Sales / Alliances](https://om.linkedin.com/jobs/view/open-source-enterprise-sales-alliances-at-canonical-4489184720?position=5&pageNum=0&trackingId=yZjE0UUKz6PgwGFDCLMFUQ%3D%3D) | Canonical | Muscat, Masqaţ, Oman | `linkedin` | 2026-12-22 |
-| 80 | MENA / Lebanon Remote | [Business Development Executive](https://ae.linkedin.com/jobs/view/business-development-executive-at-anix-global-4505142635?position=8&pageNum=0&trackingId=o2tCc0nDfashGkJNoCUHaQ%3D%3D) | Anix Global | Dubai, United Arab Emirates | `linkedin` | 2026-12-22 |
-| 80 | MENA / Lebanon Remote | [Account Executive - Innovative Technical Sales, BytePlus (GenAI & SaaS)](https://ae.linkedin.com/jobs/view/account-executive-innovative-technical-sales-byteplus-genai-saas-at-bytedance-4504498501?position=9&pageNum=0&trackingId=4P15kIe8hxW8uTqDIdPN9Q%3D%3D) | ByteDance | Dubai, Dubai, United Arab Emirates | `linkedin` | 2026-12-22 |
-| 80 | MENA / Lebanon Remote | [Sales Business Development....](https://eg.linkedin.com/jobs/view/sales-business-development-at-four-brand-4504449526?position=10&pageNum=0&trackingId=D5%2ByBjWyp%2B0k0LQHxbAiTg%3D%3D) | Four Brand | Qesm 1st Nasser City, Cairo, Egypt | `linkedin` | 2026-12-22 |
-| 76 | Saudi Arabia | [مشرف فريق التسويق العقاري](https://sa.linkedin.com/jobs/view/%D9%85%D8%B4%D8%B1%D9%81-%D9%81%D8%B1%D9%8A%D9%82-%D8%A7%D9%84%D8%AA%D8%B3%D9%88%D9%8A%D9%82-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A-at-amaall-real-estate-services-4505198033?position=9&pageNum=0&trackingId=UIHwG3fmyhsD%2BGWlUkR%2BPQ%3D%3D) | Amaall Real Estate Services | Jiddah, Makkah, Saudi Arabia | `linkedin` | 2026-12-22 |
 | 76 | Saudi Arabia | [Account Executive, Commercial, KSA](https://remoteOK.com/remote-jobs/remote-account-executive-commercial-ksa-zoom-1138953) | Zoom | EMEA | `remoteok` | 2026-12-14 |
-| 75 | MENA / Lebanon Remote | [New Sales Representative](https://ae.linkedin.com/jobs/view/new-sales-representative-at-seequent-4504890465?position=1&pageNum=0&trackingId=PJejwFXlzrgQgqku0RU%2BQA%3D%3D) | Seequent | Dubai, Dubai, United Arab Emirates | `linkedin` | 2026-12-21 |
-| 75 | MENA / Lebanon Remote | [Sales Executive (Local Talents)](https://om.linkedin.com/jobs/view/sales-executive-local-talents-at-ihg-hotels-resorts-4503125893?position=2&pageNum=0&trackingId=%2F7W1DfrIGS8ekbO29A1AGQ%3D%3D) | IHG Hotels & Resorts | Salalah, Dhofar Governorate, Oman | `linkedin` | 2026-12-21 |
 | 72 | Global Remote | [Senior Partner Sales Manager](https://weworkremotely.com/remote-jobs/tines-senior-partner-sales-manager) | Tines | Anywhere in the World | `weworkremotely` | Wed, 09 De |
 | 72 | Global Remote | [Regulated Verticals Senior Strategic Account Executive](https://weworkremotely.com/remote-jobs/twilio-regulated-verticals-senior-strategic-account-executive) | Twilio | Anywhere in the World | `weworkremotely` | Wed, 09 De |
 | 72 | Global Remote | [Revenue Accounting Manager \| United States \| Remote](https://weworkremotely.com/remote-jobs/grafana-labs-revenue-accounting-manager-united-states-remote) | Grafana Labs | Anywhere in the World | `weworkremotely` | Wed, 09 De |
@@ -68,3 +51,20 @@
 | 60 | Global Remote | [Core Enterprise Account Executive PST - Remote](https://weworkremotely.com/remote-jobs/samsara-core-enterprise-account-executive-pst-remote) | Samsara | Anywhere in the World | `weworkremotely` | Thu, 10 De |
 | 60 | Global Remote | [Mid-Market Account Executive](https://weworkremotely.com/remote-jobs/bitwarden-mid-market-account-executive) | Bitwarden | Anywhere in the World | `weworkremotely` | Thu, 10 De |
 | 60 | Global Remote | [Expansion Account Executive](https://weworkremotely.com/remote-jobs/gusto-inc-expansion-account-executive) | Gusto, Inc. | Anywhere in the World | `weworkremotely` | Thu, 10 De |
+| 60 | Global Remote | [Sales Engineer](https://weworkremotely.com/remote-jobs/gusto-inc-sales-engineer) | Gusto, Inc. | Anywhere in the World | `weworkremotely` | Sun, 13 De |
+| 60 | Global Remote | [PEO Sales, Account Executive](https://weworkremotely.com/remote-jobs/gusto-inc-peo-sales-account-executive) | Gusto, Inc. | Anywhere in the World | `weworkremotely` | Sun, 13 De |
+| 60 | Global Remote | [NA Enterprise Expansion Account Executive - Future Opportunities](https://weworkremotely.com/remote-jobs/lucid-software-na-enterprise-expansion-account-executive-future-opportunities) | Lucid Software | Anywhere in the World | `weworkremotely` | Sat, 12 De |
+| 60 | Global Remote | [Future Opportunities: Health Insurance Sales](https://weworkremotely.com/remote-jobs/gusto-inc-future-opportunities-health-insurance-sales) | Gusto, Inc. | Anywhere in the World | `weworkremotely` | Sat, 12 De |
+| 60 | Global Remote | [Enterprise Account Executive, DACH](https://weworkremotely.com/remote-jobs/algolia-enterprise-account-executive-dach) | Algolia | Anywhere in the World | `weworkremotely` | Sat, 12 De |
+| 60 | Global Remote | [Account Executive, Federal (HHS)](https://weworkremotely.com/remote-jobs/everpure-account-executive-federal-hhs) | Everpure | Anywhere in the World | `weworkremotely` | Fri, 11 De |
+| 60 | Global Remote | [Account Executive, Enterprise - Logistics & Transportation](https://weworkremotely.com/remote-jobs/everpure-account-executive-enterprise-logistics-transportation) | Everpure | Anywhere in the World | `weworkremotely` | Fri, 11 De |
+| 60 | Global Remote | [Presales Engineer (French speaker)](https://weworkremotely.com/remote-jobs/twilio-presales-engineer-french-speaker) | Twilio | Anywhere in the World | `weworkremotely` | Fri, 11 De |
+| 60 | Global Remote | [Account Executive, Enterprise Marketplaces (Grower)](https://weworkremotely.com/remote-jobs/stripe-account-executive-enterprise-marketplaces-grower) | Stripe | Anywhere in the World | `weworkremotely` | Fri, 11 De |
+| 60 | Global Remote | [Future Opportunities: Franchise Sales](https://weworkremotely.com/remote-jobs/gusto-inc-future-opportunities-franchise-sales) | Gusto, Inc. | Anywhere in the World | `weworkremotely` | Fri, 11 De |
+| 58 | Global Remote | [Senior SEO/GEO Specialist](https://weworkremotely.com/remote-jobs/keeper-security-senior-seo-geo-specialist) | Keeper Security | Anywhere in the World | `weworkremotely` | Wed, 09 De |
+| 58 | Global Remote | [Integrated Campaigns Manager, OpenRouter](https://weworkremotely.com/remote-jobs/stripe-integrated-campaigns-manager-openrouter) | Stripe | Anywhere in the World | `weworkremotely` | Thu, 10 De |
+| 58 | Global Remote | [Senior Manager, Strategic Accounts](https://weworkremotely.com/remote-jobs/twilio-senior-manager-strategic-accounts) | Twilio | Anywhere in the World | `weworkremotely` | Sun, 13 De |
+| 58 | Global Remote | [Regional Alliance Manager, Mexico](https://weworkremotely.com/remote-jobs/okta-regional-alliance-manager-mexico) | Okta | Anywhere in the World | `weworkremotely` | Sat, 12 De |
+| 58 | Global Remote | [Senior Analyst Relations Manager](https://weworkremotely.com/remote-jobs/tailscale-senior-analyst-relations-manager-1) | Tailscale | Anywhere in the World | `weworkremotely` | Sat, 12 De |
+| 58 | Global Remote | [Senior SEO Strategist](https://weworkremotely.com/remote-jobs/properexpression-senior-seo-strategist) | ProperExpression | Anywhere in the World | `weworkremotely` | Mon, 14 De |
+| 58 | Global Remote | [CRO Manager E Commerce Â](https://remoteOK.com/remote-jobs/remote-cro-manager-e-commerce-a-evolve-digital-gmbh-1138940) | Evolve Digital GmbH | Worldwide | `remoteok` | 2026-12-14 |

@@ -1,0 +1,315 @@
+# Saudi Arabia & MENA Remote Job Search Agent Configuration
+
+agent:
+  name: "Saudi & Remote Sales Job Agent"
+  # Minimum relevance score (0-100) to trigger a Telegram alert
+  min_alert_score: 45
+  # Maximum Telegram messages sent per single scheduled run (prevents spam)
+  max_alerts_per_run: 15
+  # On the very first run, cap alerts to the top N so you aren't flooded
+  first_run_max_alerts: 10
+  # Maximum jobs persisted in data/seen_jobs.json (oldest pruned automatically)
+  max_seen_jobs: 3000
+  # Include jobs posted within the last N days (0 = no age limit)
+  max_job_age_days: 14
+  # Keep generating standalone HTML dashboard + Markdown digest
+  generate_reports: true
+
+roles:
+  # Primary high-value sales & business development terms
+  sales_and_bd:
+    - "sales"
+    - "account executive"
+    - "account manager"
+    - "key account"
+    - "business development"
+    - "bdr"
+    - "sdr"
+    - "enterprise sales"
+    - "b2b"
+    - "sales engineer"
+    - "solutions consultant"
+    - "pre-sales"
+    - "presales"
+    - "channel sales"
+    - "partner manager"
+    - "partnerships"
+    - "revenue"
+    - "commercial"
+    - "territory manager"
+    - "inside sales"
+    - "field sales"
+    - "regional sales"
+    - "new business"
+    - "deal desk"
+    - "client advisor"
+    - "مبيعات"
+    - "تطوير الأعمال"
+
+  # Marketing, growth & commercial operations
+  marketing_growth_ops:
+    - "growth"
+    - "marketing"
+    - "demand gen"
+    - "demand generation"
+    - "performance marketing"
+    - "digital marketing"
+    - "brand manager"
+    - "product marketing"
+    - "revops"
+    - "revenue operations"
+    - "sales operations"
+    - "sales ops"
+    - "commercial operations"
+    - "crm"
+    - "go-to-market"
+    - "gtm"
+    - "acquisition"
+    - "lifecycle marketing"
+    - "marketing manager"
+    - "head of growth"
+    - "تسويق"
+
+  # Senior & leadership titles (extra bonus score)
+  senior_leadership:
+    - "manager"
+    - "senior"
+    - "sr."
+    - "sr "
+    - "lead"
+    - "head of"
+    - "director"
+    - "vp "
+    - "vice president"
+    - "chief revenue"
+    - "cro"
+    - "chief commercial"
+    - "cco"
+    - "country manager"
+    - "general manager"
+    - "regional director"
+    - "team lead"
+    - "principal"
+    - "مدير"
+
+  # Exclude clearly unrelated titles to keep signal high
+  exclude_titles:
+    - "cashier"
+    - "retail store associate"
+    - "barista"
+    - "driver"
+    - "delivery rider"
+    - "warehouse"
+    - "waiter"
+    - "nurse"
+    - "pharmacist"
+    - "software engineer"
+    - "backend developer"
+    - "frontend developer"
+    - "full stack developer"
+    - "full-stack developer"
+    - "devops engineer"
+    - "data scientist"
+    - "mechanical engineer"
+    - "civil engineer"
+    - "electrician"
+    - "plumber"
+    - "receptionist"
+    - "cleaner"
+    - "security guard"
+    - "internship"
+    - "unpaid"
+
+locations:
+  saudi_keywords:
+    - "saudi arabia"
+    - "saudi"
+    - "ksa"
+    - "riyadh"
+    - "jeddah"
+    - "dammam"
+    - "khobar"
+    - "al khobar"
+    - "al-khobar"
+    - "dhahran"
+    - "makkah"
+    - "mecca"
+    - "madinah"
+    - "medina"
+    - "neom"
+    - "jubail"
+    - "yanbu"
+    - "tabuk"
+    - "abha"
+    - "taif"
+    - "buraydah"
+    - "qassim"
+    - "eastern province"
+    - "الرياض"
+    - "جدة"
+    - "الدمام"
+    - "الخبر"
+    - "السعودية"
+    - "المملكة"
+
+  mena_remote_keywords:
+    - "lebanon"
+    - "beirut"
+    - "mena"
+    - "middle east"
+    - "gcc"
+    - "gulf"
+    - "arab"
+    - "levant"
+    - "uae"
+    - "dubai"
+    - "abu dhabi"
+    - "qatar"
+    - "doha"
+    - "kuwait"
+    - "bahrain"
+    - "oman"
+    - "egypt"
+    - "jordan"
+    - "amman"
+    - "emea"
+    - "western asia"
+    - "africa & middle east"
+    - "europe, middle east"
+
+  global_remote_keywords:
+    - "anywhere"
+    - "worldwide"
+    - "global"
+    - "all locations"
+    - "international"
+    - "remote - global"
+    - "work from anywhere"
+    - "100% remote"
+    - "fully remote"
+
+  # Reject remote jobs explicitly restricted to regions that exclude KSA / Lebanon
+  exclude_remote_restrictions:
+    - "us only"
+    - "usa only"
+    - "united states only"
+    - "north america only"
+    - "canada only"
+    - "uk only"
+    - "united kingdom only"
+    - "eu only"
+    - "europe only"
+    - "eea only"
+    - "latam only"
+    - "latin america only"
+    - "apac only"
+    - "australia only"
+    - "india only"
+    - "germany only"
+    - "france only"
+    - "brazil only"
+    - "mexico only"
+    - "philippines only"
+    - "poland only"
+    - "spain only"
+    - "us citizens only"
+    - "must be authorized to work in the us"
+    - "must reside in the united states"
+
+  # Set false if you only want Saudi Arabia + MENA/Lebanon-explicit remote (no generic global remote)
+  include_global_remote: true
+
+sources:
+  linkedin:
+    enabled: true
+    # Search combos run with polite delays; gracefully skipped on HTTP 429
+    queries:
+      - keywords: "Sales Manager"
+        location: "Saudi Arabia"
+        remote_only: false
+      - keywords: "Business Development"
+        location: "Saudi Arabia"
+        remote_only: false
+      - keywords: "Account Executive"
+        location: "Saudi Arabia"
+        remote_only: false
+      - keywords: "Marketing Manager"
+        location: "Saudi Arabia"
+        remote_only: false
+      - keywords: "Sales Business Development"
+        location: "Middle East"
+        remote_only: true
+      - keywords: "Growth Marketing"
+        location: "Lebanon"
+        remote_only: true
+    # Time filter in seconds: r86400 = last 24h, r604800 = last 7 days
+    time_window_seconds: 86400
+    request_delay_seconds: 3.0
+
+  remotive:
+    enabled: true
+    categories:
+      - "sales"
+      - "marketing"
+      - "business"
+
+  remoteok:
+    enabled: true
+    tags:
+      - "sales"
+      - "marketing"
+      - "growth"
+      - "business"
+
+  jobicy:
+    enabled: true
+    industries:
+      - "sales"
+      - "marketing"
+      - "business"
+    count: 50
+
+  himalayas:
+    enabled: true
+    limit: 50
+    max_pages: 2
+
+  weworkremotely:
+    enabled: true
+    feeds:
+      - "https://weworkremotely.com/categories/remote-sales-and-marketing-jobs.rss"
+      - "https://weworkremotely.com/categories/remote-management-and-finance-jobs.rss"
+
+  arbeitnow:
+    enabled: true
+    max_pages: 2
+
+  google_news_rss:
+    enabled: true
+    queries:
+      - '("Saudi Arabia" OR "Riyadh" OR "Jeddah") ("hiring" OR "job") ("sales" OR "business development" OR "account executive")'
+      - '("Saudi Arabia" OR "Riyadh") ("hiring" OR "career") ("marketing manager" OR "commercial director" OR "growth")'
+
+  # Optional ATS career boards (Greenhouse / Lever / Ashby) — add company slugs you want monitored directly
+  ats_boards:
+    greenhouse: []
+    lever: []
+    ashby: []
+
+  # Optional API-key-powered sources (automatically enabled when secrets exist in .env / GitHub Secrets)
+  optional_apis:
+    jsearch_enabled: true
+    adzuna_enabled: true
+    jooble_enabled: true
+    queries:
+      - "Sales Saudi Arabia"
+      - "Business Development Saudi Arabia"
+      - "Account Executive Saudi Arabia"
+      - "Marketing Manager Saudi Arabia"
+      - "Commercial Manager Riyadh"
+
+telegram:
+  enabled: true
+  disable_web_page_preview: true
+  # Send a short summary header when new matches are found
+  send_summary_header: true

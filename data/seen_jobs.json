@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T00:13:58+00:00",
-  "total_tracked": 119,
+  "updated_at": "2026-12-23T06:25:54+00:00",
+  "total_tracked": 127,
   "runs": [
     {
       "timestamp": "2026-12-22T20:11:40+00:00",
@@ -48,6 +48,29 @@
         "optional_apis": 0
       },
       "errors": []
+    },
+    {
+      "timestamp": "2026-12-23T06:25:54+00:00",
+      "fetched_total": 1697,
+      "matched_this_run": 103,
+      "new_matches": 8,
+      "alert_candidates": 8,
+      "telegram_sent": 8,
+      "telegram_configured": true,
+      "dry_run": false,
+      "sources": {
+        "linkedin": 55,
+        "remotive": 39,
+        "remoteok": 196,
+        "jobicy": 150,
+        "himalayas": 40,
+        "weworkremotely": 587,
+        "arbeitnow": 600,
+        "google_news_rss": 30,
+        "ats_boards": 0,
+        "optional_apis": 0
+      },
+      "errors": []
     }
   ],
   "jobs": {
@@ -75,7 +98,7 @@
       "discovered_at": "2026-12-22T20:11:15+00:00",
       "dedupe_key": "7264572c674ea493633a",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": true
     },
     "d968bbeee754d8235fc7": {
@@ -101,7 +124,7 @@
       "discovered_at": "2026-12-22T20:11:05+00:00",
       "dedupe_key": "d968bbeee754d8235fc7",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": true
     },
     "ece7be34caddf653f96f": {
@@ -127,7 +150,7 @@
       "discovered_at": "2026-12-22T20:11:05+00:00",
       "dedupe_key": "ece7be34caddf653f96f",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": true
     },
     "d68eb3e935082f50e88d": {
@@ -153,7 +176,7 @@
       "discovered_at": "2026-12-22T20:11:05+00:00",
       "dedupe_key": "d68eb3e935082f50e88d",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": true
     },
     "c0adb706b8fb0b04a4f4": {
@@ -179,7 +202,7 @@
       "discovered_at": "2026-12-22T20:11:05+00:00",
       "dedupe_key": "c0adb706b8fb0b04a4f4",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": true
     },
     "6ab62d244349c69a02bf": {
@@ -205,7 +228,7 @@
       "discovered_at": "2026-12-22T20:11:05+00:00",
       "dedupe_key": "6ab62d244349c69a02bf",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": true
     },
     "a1881ec609b765d84155": {
@@ -231,7 +254,7 @@
       "discovered_at": "2026-12-22T20:11:05+00:00",
       "dedupe_key": "a1881ec609b765d84155",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": true
     },
     "24e1b924ddc693f8e1b5": {
@@ -257,7 +280,7 @@
       "discovered_at": "2026-12-22T20:11:09+00:00",
       "dedupe_key": "24e1b924ddc693f8e1b5",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": true
     },
     "0a5d7f1b57b83e9823bc": {
@@ -283,7 +306,7 @@
       "discovered_at": "2026-12-22T20:11:09+00:00",
       "dedupe_key": "0a5d7f1b57b83e9823bc",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": true
     },
     "beef0a4f47318942a316": {
@@ -309,7 +332,7 @@
       "discovered_at": "2026-12-22T20:11:09+00:00",
       "dedupe_key": "beef0a4f47318942a316",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": true
     },
     "f1459d501071354e8762": {
@@ -335,7 +358,7 @@
       "discovered_at": "2026-12-22T20:11:12+00:00",
       "dedupe_key": "f1459d501071354e8762",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "14c28afa25920d523355": {
@@ -361,7 +384,7 @@
       "discovered_at": "2026-12-22T20:11:12+00:00",
       "dedupe_key": "14c28afa25920d523355",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "c54af3d2cdd82ce493da": {
@@ -413,7 +436,7 @@
       "discovered_at": "2026-12-22T20:11:19+00:00",
       "dedupe_key": "4754ebe307b627c43ef5",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "7030e87e1646568f23e9": {
@@ -439,7 +462,7 @@
       "discovered_at": "2026-12-22T20:11:19+00:00",
       "dedupe_key": "7030e87e1646568f23e9",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "26b20f8e05c7ba51f50b": {
@@ -491,7 +514,7 @@
       "discovered_at": "2026-12-22T20:11:15+00:00",
       "dedupe_key": "438b040e4be6a8a5956a",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "4f9a5f2369dc89df3e18": {
@@ -517,7 +540,7 @@
       "discovered_at": "2026-12-22T20:11:15+00:00",
       "dedupe_key": "4f9a5f2369dc89df3e18",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "741d119de3070cc20dda": {
@@ -597,6 +620,32 @@
       "first_seen_at": "2026-12-22T20:11:40+00:00",
       "last_seen_at": "2026-12-22T20:11:40+00:00",
       "notified": false
+    },
+    "9c13f0c4ad67072149c3": {
+      "title": "Business Development Lead - Europe Market",
+      "company": "Daam Outsourcing",
+      "location": "Cairo, Egypt",
+      "url": "https://eg.linkedin.com/jobs/view/business-development-lead-europe-market-at-daam-outsourcing-4500281925?position=8&pageNum=0&trackingId=TWUlpoQPse5oUND8sv6A7A%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2026-12-22",
+      "salary": "",
+      "job_type": "",
+      "remote": true,
+      "tags": [],
+      "score": 87,
+      "match_reasons": [
+        "Remote (MENA / Lebanon / EMEA)",
+        "Sales/BD (business development)",
+        "Seniority (lead)",
+        "Posted <3d ago"
+      ],
+      "region_bucket": "MENA / Lebanon Remote",
+      "discovered_at": "2026-12-23T06:25:38+00:00",
+      "dedupe_key": "9c13f0c4ad67072149c3",
+      "first_seen_at": "2026-12-23T06:25:54+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
+      "notified": true
     },
     "18b6a0791f03ef846ea3": {
       "title": "Business Development Manager",
@@ -682,6 +731,31 @@
       "last_seen_at": "2026-12-23T00:13:58+00:00",
       "notified": true
     },
+    "0717f7151c601f2da264": {
+      "title": "Medical Sales Representative",
+      "company": "Combuzz HR Solutions",
+      "location": "Jeddah, Makkah, Saudi Arabia",
+      "url": "https://sa.linkedin.com/jobs/view/medical-sales-representative-at-combuzz-hr-solutions-4505622405?position=9&pageNum=0&trackingId=IkteKg72YiGfuL%2Bjhq0jKA%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2026-12-23",
+      "salary": "",
+      "job_type": "",
+      "remote": false,
+      "tags": [],
+      "score": 84,
+      "match_reasons": [
+        "Saudi Arabia",
+        "Sales/BD (sales)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "Saudi Arabia",
+      "discovered_at": "2026-12-23T06:25:31+00:00",
+      "dedupe_key": "0717f7151c601f2da264",
+      "first_seen_at": "2026-12-23T06:25:54+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
+      "notified": true
+    },
     "e508d9a8648594760ac2": {
       "title": "Officer, School Partnerships",
       "company": "TutorCloud",
@@ -704,7 +778,7 @@
       "discovered_at": "2026-12-22T20:11:09+00:00",
       "dedupe_key": "e508d9a8648594760ac2",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "4e4a0ccf25e9bcb1be8f": {
@@ -729,7 +803,7 @@
       "discovered_at": "2026-12-22T20:11:09+00:00",
       "dedupe_key": "4e4a0ccf25e9bcb1be8f",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "1643e0ecc35d25545dac": {
@@ -754,7 +828,7 @@
       "discovered_at": "2026-12-22T20:11:09+00:00",
       "dedupe_key": "1643e0ecc35d25545dac",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "5b642e05bfc89c134fd6": {
@@ -804,7 +878,7 @@
       "discovered_at": "2026-12-22T20:11:09+00:00",
       "dedupe_key": "fd2bf14eecbf31520091",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-22T20:11:40+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "47c5bab84653049603c6": {
@@ -829,7 +903,7 @@
       "discovered_at": "2026-12-22T20:11:12+00:00",
       "dedupe_key": "47c5bab84653049603c6",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "90f75138d3685ad23d4b": {
@@ -854,7 +928,7 @@
       "discovered_at": "2026-12-22T20:11:12+00:00",
       "dedupe_key": "90f75138d3685ad23d4b",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "f1f395a730a1744b6e42": {
@@ -879,7 +953,7 @@
       "discovered_at": "2026-12-22T20:11:12+00:00",
       "dedupe_key": "f1f395a730a1744b6e42",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "18abc1782c6d02ff0096": {
@@ -904,7 +978,7 @@
       "discovered_at": "2026-12-22T20:11:12+00:00",
       "dedupe_key": "18abc1782c6d02ff0096",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "fde75b1d6d929a81b268": {
@@ -929,7 +1003,7 @@
       "discovered_at": "2026-12-22T20:11:12+00:00",
       "dedupe_key": "fde75b1d6d929a81b268",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "404448fa0a06e46d8b57": {
@@ -954,7 +1028,7 @@
       "discovered_at": "2026-12-22T20:11:12+00:00",
       "dedupe_key": "404448fa0a06e46d8b57",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "9f3d5b48300a2108e09b": {
@@ -982,6 +1056,32 @@
       "last_seen_at": "2026-12-22T20:11:40+00:00",
       "notified": false
     },
+    "4e7604c089d400644473": {
+      "title": "Head of Marketing",
+      "company": "Confidential",
+      "location": "Jeddah, Makkah, Saudi Arabia",
+      "url": "https://sa.linkedin.com/jobs/view/head-of-marketing-at-confidential-4505159870?position=4&pageNum=0&trackingId=Pt%2F%2FD%2FNFgXKWbSrZgLjQ0w%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2026-12-22",
+      "salary": "",
+      "job_type": "",
+      "remote": false,
+      "tags": [],
+      "score": 83,
+      "match_reasons": [
+        "Saudi Arabia",
+        "Growth/Mkt (marketing)",
+        "Seniority (head of)",
+        "Posted <3d ago"
+      ],
+      "region_bucket": "Saudi Arabia",
+      "discovered_at": "2026-12-23T06:25:34+00:00",
+      "dedupe_key": "4e7604c089d400644473",
+      "first_seen_at": "2026-12-23T06:25:54+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
+      "notified": true
+    },
     "5e61d6728b1e3dcc6d59": {
       "title": "Assistant Director of Marketing",
       "company": "Fairmont Hotels & Resorts",
@@ -1005,7 +1105,7 @@
       "discovered_at": "2026-12-23T00:13:37+00:00",
       "dedupe_key": "5e61d6728b1e3dcc6d59",
       "first_seen_at": "2026-12-23T00:13:58+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": true
     },
     "b108b847061598a09cd4": {
@@ -1059,7 +1159,7 @@
       "discovered_at": "2026-12-22T20:11:26+00:00",
       "dedupe_key": "745e0670ae5bfc7041b4",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "62427326d9a4c2e8782e": {
@@ -1087,7 +1187,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "62427326d9a4c2e8782e",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "6c33f4bb0086100ffad6": {
@@ -1115,7 +1215,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "6c33f4bb0086100ffad6",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "def5d36b086afd918823": {
@@ -1142,8 +1242,116 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "def5d36b086afd918823",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
+    },
+    "30989514b0f2c31fa86b": {
+      "title": "Sales Executive",
+      "company": "Muheel Facilities Management",
+      "location": "Riyadh, Riyadh, Saudi Arabia",
+      "url": "https://sa.linkedin.com/jobs/view/sales-executive-at-muheel-facilities-management-4502850670?position=10&pageNum=0&trackingId=dZdlmbJ34tgCwp1DzTUGDA%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2026-12-22",
+      "salary": "",
+      "job_type": "",
+      "remote": true,
+      "tags": [],
+      "score": 81,
+      "match_reasons": [
+        "Saudi Arabia (Remote)",
+        "Sales/BD (sales)",
+        "Posted <3d ago"
+      ],
+      "region_bucket": "Saudi Arabia",
+      "discovered_at": "2026-12-23T06:25:38+00:00",
+      "dedupe_key": "30989514b0f2c31fa86b",
+      "first_seen_at": "2026-12-23T06:25:54+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
+      "notified": true
+    },
+    "42998df738a4efe00e84": {
+      "title": "Sales Executive",
+      "company": "The HR Game",
+      "location": "Cairo, Cairo, Egypt",
+      "url": "https://eg.linkedin.com/jobs/view/sales-executive-at-the-hr-game-4505620700?position=1&pageNum=0&trackingId=QkqFGBLOv82PFN1nXxGPgA%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2026-12-23",
+      "salary": "",
+      "job_type": "",
+      "remote": true,
+      "tags": [],
+      "score": 80,
+      "match_reasons": [
+        "Remote (MENA / Lebanon / EMEA)",
+        "Sales/BD (sales)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "MENA / Lebanon Remote",
+      "discovered_at": "2026-12-23T06:25:38+00:00",
+      "dedupe_key": "42998df738a4efe00e84",
+      "first_seen_at": "2026-12-23T06:25:54+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
+      "notified": true
+    },
+    "35494c6113c8e2eddafa": {
+      "title": "BDE/Sales Executive - NetSuite ERP Sales (UAE)",
+      "company": "Dynasoft Cloud",
+      "location": "Dubai, United Arab Emirates",
+      "url": "https://ae.linkedin.com/jobs/view/bde-sales-executive-netsuite-erp-sales-uae-at-dynasoft-cloud-4503583316?position=9&pageNum=0&trackingId=1h%2FiVx7ec6W0XU1ilWTFHg%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2026-12-23",
+      "salary": "",
+      "job_type": "",
+      "remote": true,
+      "tags": [],
+      "score": 80,
+      "match_reasons": [
+        "Remote (MENA / Lebanon / EMEA)",
+        "Sales/BD (sales)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "MENA / Lebanon Remote",
+      "discovered_at": "2026-12-23T06:25:38+00:00",
+      "dedupe_key": "35494c6113c8e2eddafa",
+      "first_seen_at": "2026-12-23T06:25:54+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
+      "notified": true
+    },
+    "9d5a9cb7fcdb30fb3e88": {
+      "title": "Channel Sales Engineer - UAE",
+      "company": "ExtraHop Networks",
+      "location": "United Arab Emirates",
+      "url": "https://himalayas.app/companies/extrahop-networks/jobs/channel-sales-engineer-uae",
+      "source": "himalayas",
+      "description": "At ExtraHop, we’re on a mission to protect and empower the connected enterprise.",
+      "posted_at": "1798001484",
+      "salary": "",
+      "job_type": "Full Time",
+      "remote": true,
+      "tags": [
+        "Sales-Engineer",
+        "Channel-Sales-Engineer",
+        "Security-Sales-Engineer",
+        "Solutions-Engineer",
+        "Pre-Sales-Engineer",
+        "Sales",
+        "Developer"
+      ],
+      "score": 80,
+      "match_reasons": [
+        "Remote (MENA / Lebanon / EMEA)",
+        "Sales/BD (sales)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "MENA / Lebanon Remote",
+      "discovered_at": "2026-12-23T06:25:43+00:00",
+      "dedupe_key": "9d5a9cb7fcdb30fb3e88",
+      "first_seen_at": "2026-12-23T06:25:54+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
+      "notified": true
     },
     "2b9af5858ffc6d50d157": {
       "title": "Recruiter, Sales (EMEA) - German Speaking",
@@ -1169,7 +1377,7 @@
       "discovered_at": "2026-12-22T20:11:26+00:00",
       "dedupe_key": "2b9af5858ffc6d50d157",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "9eedcc726a3f78aa6fcc": {
@@ -1194,7 +1402,7 @@
       "discovered_at": "2026-12-22T20:11:19+00:00",
       "dedupe_key": "9eedcc726a3f78aa6fcc",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "f2bfe9f0511e8e4fc6be": {
@@ -1219,7 +1427,7 @@
       "discovered_at": "2026-12-22T20:11:19+00:00",
       "dedupe_key": "f2bfe9f0511e8e4fc6be",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "f54f4e1fdbeac8ec4589": {
@@ -1269,7 +1477,7 @@
       "discovered_at": "2026-12-22T20:11:19+00:00",
       "dedupe_key": "3ebb5ec8f08a0d1aa2d9",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "8b9e15514b436a7f1b37": {
@@ -1294,7 +1502,7 @@
       "discovered_at": "2026-12-22T20:11:19+00:00",
       "dedupe_key": "8b9e15514b436a7f1b37",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "08c8a32c03ab9e52633e": {
@@ -1321,7 +1529,7 @@
       "discovered_at": "2026-12-22T20:11:26+00:00",
       "dedupe_key": "08c8a32c03ab9e52633e",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "67853b21e12aee119f0e": {
@@ -1371,7 +1579,7 @@
       "discovered_at": "2026-12-22T20:11:05+00:00",
       "dedupe_key": "04376b42ed7cc09b7be3",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "3334fac332ea5d8c840f": {
@@ -1397,7 +1605,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "3334fac332ea5d8c840f",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "7ddf95a8aed9981bf68a": {
@@ -1524,7 +1732,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "69c79006d136c05eb52e",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "3ca89aef389e356c5c13": {
@@ -1551,7 +1759,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "3ca89aef389e356c5c13",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "5c01507db92adeb857e6": {
@@ -1659,7 +1867,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "0332b51c25a467dd9927",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "56aabd0c32eb80ba6f2f": {
@@ -1686,7 +1894,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "56aabd0c32eb80ba6f2f",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "3329e09c0f9147580e70": {
@@ -1713,7 +1921,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "3329e09c0f9147580e70",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "7365bef3ffffa75a8bc7": {
@@ -1740,7 +1948,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "7365bef3ffffa75a8bc7",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "8b6f315854a927f88457": {
@@ -1767,7 +1975,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "8b6f315854a927f88457",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "050944c70d06a239a5d3": {
@@ -1794,7 +2002,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "050944c70d06a239a5d3",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "1f9336e8a069ae12ec2f": {
@@ -1821,7 +2029,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "1f9336e8a069ae12ec2f",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "a7b9a384e29715571f97": {
@@ -1847,7 +2055,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "a7b9a384e29715571f97",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "edb3ac9479782a6e6287": {
@@ -1873,7 +2081,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "edb3ac9479782a6e6287",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "300a7b55ba91207b3344": {
@@ -1899,7 +2107,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "300a7b55ba91207b3344",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "41a2485c8ec3879e3345": {
@@ -1926,8 +2134,36 @@
       "discovered_at": "2026-12-22T20:11:26+00:00",
       "dedupe_key": "41a2485c8ec3879e3345",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
+    },
+    "5f40f35c4f907d5280a4": {
+      "title": "Associate Director, Customer Success",
+      "company": "Spring Health",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/spring-health/remote-associate-director-customer-success-109196",
+      "source": "arbeitnow",
+      "description": "Our mission: eliminating every barrier to mental health. Spring Health is a global mental health company on a mission to eliminate every barrier to mental health. We're building a world where getting support is simple, personal, and built around the person, so care can continue through every job, move, health plan, and life stage. Our AI-native platform helps us deliver personalized support across...",
+      "posted_at": "1797986412",
+      "salary": "",
+      "job_type": "Full Time",
+      "remote": true,
+      "tags": [
+        "Sales"
+      ],
+      "score": 68,
+      "match_reasons": [
+        "Remote (Global / Anywhere)",
+        "Commercial tag match",
+        "Seniority (director)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "Global Remote",
+      "discovered_at": "2026-12-23T06:25:44+00:00",
+      "dedupe_key": "5f40f35c4f907d5280a4",
+      "first_seen_at": "2026-12-23T06:25:54+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
+      "notified": true
     },
     "852f71f863d9207470ef": {
       "title": "Lifecycle Value Manager, Metca",
@@ -1953,7 +2189,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "852f71f863d9207470ef",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "3b274436cdb0075eada9": {
@@ -1985,7 +2221,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "3b274436cdb0075eada9",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "f343467d7089d4bc4a0b": {
@@ -2012,7 +2248,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "f343467d7089d4bc4a0b",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "b316d5819525669e24c8": {
@@ -2039,7 +2275,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "b316d5819525669e24c8",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "adce6ca17efab9343c44": {
@@ -2099,7 +2335,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "8c6a9f980b63f0cd20c0",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "94a10c50baa27da1342e": {
@@ -2126,7 +2362,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "94a10c50baa27da1342e",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "018e74a505dd1a0125cc": {
@@ -2153,7 +2389,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "018e74a505dd1a0125cc",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "c3ebac4fef93e509d197": {
@@ -2210,7 +2446,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "77b40dc9b2b0f440d266",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "2e88216835cf3d9e7c89": {
@@ -2236,7 +2472,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "2e88216835cf3d9e7c89",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "ea65f7872ff9b3554cab": {
@@ -2262,7 +2498,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "ea65f7872ff9b3554cab",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "432efcdae159a0bd5c5e": {
@@ -2288,7 +2524,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "432efcdae159a0bd5c5e",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "423db720649517a3e6eb": {
@@ -2314,7 +2550,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "423db720649517a3e6eb",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "4260e46c87cc84418801": {
@@ -2340,7 +2576,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "4260e46c87cc84418801",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "a00310e8befc895a546b": {
@@ -2423,7 +2659,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "f3ae598c35aa71fa78a8",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "c1349301cc8ad02c7829": {
@@ -2449,7 +2685,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "c1349301cc8ad02c7829",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "d1c530700462c1d1a9d8": {
@@ -2475,7 +2711,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "d1c530700462c1d1a9d8",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "241ee0af9b7f19b81ed8": {
@@ -2501,7 +2737,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "241ee0af9b7f19b81ed8",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "6c7216d120dfb5351b9d": {
@@ -2527,7 +2763,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "6c7216d120dfb5351b9d",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "a47818ef3866365abeb3": {
@@ -2553,7 +2789,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "a47818ef3866365abeb3",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "9327ddb5e055efbfbcb8": {
@@ -2579,7 +2815,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "9327ddb5e055efbfbcb8",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "53651428b9fccb41f26b": {
@@ -2605,7 +2841,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "53651428b9fccb41f26b",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "4b5798ce98f44c192d3e": {
@@ -2631,7 +2867,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "4b5798ce98f44c192d3e",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "08015a77206f45da8391": {
@@ -2657,7 +2893,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "08015a77206f45da8391",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "77ee5708eba9130b8ba3": {
@@ -2683,7 +2919,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "77ee5708eba9130b8ba3",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "b67a7fa403e7904af9c4": {
@@ -2709,7 +2945,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "b67a7fa403e7904af9c4",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "3c998ec880d8cf42781e": {
@@ -2735,7 +2971,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "3c998ec880d8cf42781e",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "9cad9f2684cee2cb4ad2": {
@@ -2761,7 +2997,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "9cad9f2684cee2cb4ad2",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "31d8f5090b7f65ef911d": {
@@ -2788,7 +3024,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "31d8f5090b7f65ef911d",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "0fc3eb3ab224dd742b58": {
@@ -2815,7 +3051,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "0fc3eb3ab224dd742b58",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "3bb4ae718e6b0c7644c6": {
@@ -2842,7 +3078,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "3bb4ae718e6b0c7644c6",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "b580b409fca22e1dbe06": {
@@ -2869,7 +3105,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "b580b409fca22e1dbe06",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "33b8438824b661d58706": {
@@ -2896,7 +3132,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "33b8438824b661d58706",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "729d2b9a17ab967bf3fa": {
@@ -2923,7 +3159,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "729d2b9a17ab967bf3fa",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "adee9d92cb5cd9981de8": {
@@ -2956,7 +3192,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "adee9d92cb5cd9981de8",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "51390780d5a49d82e4e5": {
@@ -2996,7 +3232,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "51390780d5a49d82e4e5",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "f5a4e56915e13d625532": {
@@ -3037,7 +3273,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "f5a4e56915e13d625532",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "eb686ec7a7e347e195c6": {
@@ -3063,7 +3299,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "eb686ec7a7e347e195c6",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "fdbb33590b570339caec": {
@@ -3090,7 +3326,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "fdbb33590b570339caec",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "e90d5f1ff30628d10fc4": {
@@ -3116,7 +3352,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "e90d5f1ff30628d10fc4",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "bc8909a347659da7c10d": {
@@ -3142,7 +3378,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "bc8909a347659da7c10d",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "ee7bf966c37d8df4f8c5": {
@@ -3168,7 +3404,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "ee7bf966c37d8df4f8c5",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "fbef70d6497a0f27042a": {
@@ -3194,7 +3430,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "fbef70d6497a0f27042a",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
     "b24d5a7e9a2e659eb7ba": {
@@ -3224,7 +3460,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "b24d5a7e9a2e659eb7ba",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     }
   }

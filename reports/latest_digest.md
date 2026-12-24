@@ -1,14 +1,18 @@
 # Saudi Arabia & Remote Sales Job Digest
 
-**Updated:** 2026-12-24 15:01 UTC  
-**Scanned:** 1671 listings across 10 sources  
-**Matched (tracked):** 197  
-**New this run:** 24  
-**Telegram alerts sent:** 15
+**Updated:** 2026-12-24 20:48 UTC  
+**Scanned:** 1648 listings across 10 sources  
+**Matched (tracked):** 205  
+**New this run:** 8  
+**Telegram alerts sent:** 8
 
 | Score | Bucket | Title | Company | Location | Source | Posted |
 |------:|--------|-------|---------|----------|--------|--------|
 | 100 | Saudi Arabia | [Cluster Director of Sales & Marketing](https://sa.linkedin.com/jobs/view/cluster-director-of-sales-marketing-at-hilton-4505423925?position=5&pageNum=0&trackingId=2hFFbcbGSPexnd4oI2g9JQ%3D%3D) | Hilton | Saudi Arabia | `linkedin` | 2026-12-22 |
+| 96 | Saudi Arabia | [Commercial Sales Manager](https://sa.linkedin.com/jobs/view/commercial-sales-manager-at-palo-alto-networks-4423663606?position=10&pageNum=0&trackingId=PbqKJtiMDJ0RH0vIybf6SA%3D%3D) | Palo Alto Networks | Riyadh, Riyadh, Saudi Arabia | `linkedin` | 2026-12-24 |
+| 96 | Saudi Arabia | [Senior Business Development Specialist](https://sa.linkedin.com/jobs/view/senior-business-development-specialist-at-confidential-4503897770?position=4&pageNum=0&trackingId=ZokKUSS7tAUK07F4hXZPgw%3D%3D) | Confidential | Riyadh, Saudi Arabia | `linkedin` | 2026-12-24 |
+| 96 | Saudi Arabia | [Account Manager](https://sa.linkedin.com/jobs/view/account-manager-at-hilti-saudi-arabia-4499909428?position=9&pageNum=0&trackingId=5vc1CZ%2FiH7%2FZWkmqd2C42w%3D%3D) | Hilti Saudi Arabia | Riyadh, Riyadh, Saudi Arabia | `linkedin` | 2026-12-24 |
+| 96 | Saudi Arabia | [Senior Business Development Specialist](https://sa.linkedin.com/jobs/view/senior-business-development-specialist-at-confidential-4503897770?position=10&pageNum=0&trackingId=seo131DqNQ%2FRpTFw358U%2Fg%3D%3D) | Confidential | Riyadh, Saudi Arabia | `linkedin` | 2026-12-24 |
 | 96 | Saudi Arabia | [Sales Manager - BES](https://sa.linkedin.com/jobs/view/sales-manager-bes-at-brenntag-4493290638?position=1&pageNum=0&trackingId=Ih7NcrqvdNpDoVt3o2sM1Q%3D%3D) | Brenntag | Jeddah, Makkah, Saudi Arabia | `linkedin` | 2026-12-24 |
 | 96 | Saudi Arabia | [Sales Manager – Combustion Services](https://sa.linkedin.com/jobs/view/sales-manager-%E2%80%93-combustion-services-at-koch-4478687094?position=4&pageNum=0&trackingId=Sso13kHvydautUr6zlB1yA%3D%3D) | Koch | Dammam, Eastern, Saudi Arabia | `linkedin` | 2026-12-24 |
 | 96 | Saudi Arabia | [Sr. Sales Manager New Apparatus (Saudi & Bahrain)](https://sa.linkedin.com/jobs/view/sr-sales-manager-new-apparatus-saudi-bahrain-at-ebara-elliott-energy-4503886983?position=10&pageNum=0&trackingId=IU60bHFSmy%2FNEpwKtUdz9Q%3D%3D) | Ebara Elliott Energy | Eastern Region | `linkedin` | 2026-12-24 |
@@ -64,7 +68,3 @@
 | 88 | Saudi Arabia | [Marketing and communication Manager](https://sa.linkedin.com/jobs/view/marketing-and-communication-manager-at-hilton-4497623862?position=3&pageNum=0&trackingId=3FPEezj48VukIF%2BCR2LfpQ%3D%3D) | Hilton | Jeddah, Makkah, Saudi Arabia | `linkedin` | 2026-12-24 |
 | 88 | Saudi Arabia | [Community Marketing Associate Manager](https://sa.linkedin.com/jobs/view/community-marketing-associate-manager-at-majid-al-futtaim-4504216333?position=10&pageNum=0&trackingId=8RnvhRjiaGoPbghT%2F0MPTA%3D%3D) | Majid Al Futtaim | Riyadh, Saudi Arabia | `linkedin` | 2026-12-24 |
 | 88 | Saudi Arabia | [Marketing Manager](https://sa.linkedin.com/jobs/view/marketing-manager-at-manga-productions-misk-foundation-4502820678?position=1&pageNum=0&trackingId=GROZgJxEBJRCrRdAYiPJJA%3D%3D) | Manga Productions (Misk Foundation) | Riyadh, Saudi Arabia | `linkedin` | 2026-12-22 |
-| 88 | Saudi Arabia | [Digital Marketing Manager](https://sa.linkedin.com/jobs/view/digital-marketing-manager-at-four-seasons-hotels-resorts-saudi-arabia-4496345269?position=2&pageNum=0&trackingId=KoCRwcbuM4KJsnX4F%2FCzbg%3D%3D) | Four Seasons Hotels & Resorts, Saudi Arabia | Riyadh, Riyadh, Saudi Arabia | `linkedin` | 2026-12-22 |
-| 88 | Saudi Arabia | [Trade Marketing Manager - Saudi Arabia](https://sa.linkedin.com/jobs/view/trade-marketing-manager-saudi-arabia-at-essilorluxottica-4498578267?position=3&pageNum=0&trackingId=RhJmt620lketkH%2BlKjmzKg%3D%3D) | EssilorLuxottica | Jiddah, Makkah, Saudi Arabia | `linkedin` | 2026-12-22 |
-| 88 | Saudi Arabia | [Head of Marketing](https://sa.linkedin.com/jobs/view/head-of-marketing-at-confidential-4505159870?position=4&pageNum=0&trackingId=gUxePDee3kI1f4nn5ZdRYQ%3D%3D) | Confidential | Jeddah, Makkah, Saudi Arabia | `linkedin` | 2026-12-22 |
-| 88 | Saudi Arabia | [LSS META Growth Director](https://sa.linkedin.com/jobs/view/lss-meta-growth-director-at-honeywell-technologies-4505173439?position=9&pageNum=0&trackingId=WIZ%2BBsePEVfrbepYuQhwpg%3D%3D) | Honeywell Technologies | Saudi Arabia | `linkedin` | 2026-12-22 |

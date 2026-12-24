@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T15:01:01+00:00",
-  "total_tracked": 197,
+  "updated_at": "2026-12-24T20:48:43+00:00",
+  "total_tracked": 205,
   "runs": [
     {
       "timestamp": "2026-12-22T20:11:40+00:00",
@@ -186,6 +186,29 @@
         "optional_apis": 0
       },
       "errors": []
+    },
+    {
+      "timestamp": "2026-12-24T20:48:43+00:00",
+      "fetched_total": 1648,
+      "matched_this_run": 65,
+      "new_matches": 8,
+      "alert_candidates": 8,
+      "telegram_sent": 8,
+      "telegram_configured": true,
+      "dry_run": false,
+      "sources": {
+        "linkedin": 32,
+        "remotive": 36,
+        "remoteok": 197,
+        "jobicy": 150,
+        "himalayas": 40,
+        "weworkremotely": 563,
+        "arbeitnow": 600,
+        "google_news_rss": 30,
+        "ats_boards": 0,
+        "optional_apis": 0
+      },
+      "errors": []
     }
   ],
   "jobs": {
@@ -216,6 +239,110 @@
       "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": true
     },
+    "0f53a8f3c65d28faeeb8": {
+      "title": "Commercial Sales Manager",
+      "company": "Palo Alto Networks",
+      "location": "Riyadh, Riyadh, Saudi Arabia",
+      "url": "https://sa.linkedin.com/jobs/view/commercial-sales-manager-at-palo-alto-networks-4423663606?position=10&pageNum=0&trackingId=PbqKJtiMDJ0RH0vIybf6SA%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2026-12-24",
+      "salary": "",
+      "job_type": "",
+      "remote": false,
+      "tags": [],
+      "score": 96,
+      "match_reasons": [
+        "Saudi Arabia",
+        "Sales/BD (sales)",
+        "Seniority (manager)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "Saudi Arabia",
+      "discovered_at": "2026-12-24T20:48:13+00:00",
+      "dedupe_key": "0f53a8f3c65d28faeeb8",
+      "first_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "notified": true
+    },
+    "52af72b1223d6c7e5f07": {
+      "title": "Senior Business Development Specialist",
+      "company": "Confidential",
+      "location": "Riyadh, Saudi Arabia",
+      "url": "https://sa.linkedin.com/jobs/view/senior-business-development-specialist-at-confidential-4503897770?position=4&pageNum=0&trackingId=ZokKUSS7tAUK07F4hXZPgw%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2026-12-24",
+      "salary": "",
+      "job_type": "",
+      "remote": false,
+      "tags": [],
+      "score": 96,
+      "match_reasons": [
+        "Saudi Arabia",
+        "Sales/BD (business development)",
+        "Seniority (senior)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "Saudi Arabia",
+      "discovered_at": "2026-12-24T20:48:16+00:00",
+      "dedupe_key": "52af72b1223d6c7e5f07",
+      "first_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "notified": true
+    },
+    "adb62621ed4b6b940ad7": {
+      "title": "Account Manager",
+      "company": "Hilti Saudi Arabia",
+      "location": "Riyadh, Riyadh, Saudi Arabia",
+      "url": "https://sa.linkedin.com/jobs/view/account-manager-at-hilti-saudi-arabia-4499909428?position=9&pageNum=0&trackingId=5vc1CZ%2FiH7%2FZWkmqd2C42w%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2026-12-24",
+      "salary": "",
+      "job_type": "",
+      "remote": false,
+      "tags": [],
+      "score": 96,
+      "match_reasons": [
+        "Saudi Arabia",
+        "Sales/BD (account manager)",
+        "Seniority (manager)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "Saudi Arabia",
+      "discovered_at": "2026-12-24T20:48:19+00:00",
+      "dedupe_key": "adb62621ed4b6b940ad7",
+      "first_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "notified": true
+    },
+    "c6a12a3daa84449f6bba": {
+      "title": "Senior Business Development Specialist",
+      "company": "Confidential",
+      "location": "Riyadh, Saudi Arabia",
+      "url": "https://sa.linkedin.com/jobs/view/senior-business-development-specialist-at-confidential-4503897770?position=10&pageNum=0&trackingId=seo131DqNQ%2FRpTFw358U%2Fg%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2026-12-24",
+      "salary": "",
+      "job_type": "",
+      "remote": false,
+      "tags": [],
+      "score": 96,
+      "match_reasons": [
+        "Saudi Arabia",
+        "Sales/BD (business development)",
+        "Seniority (senior)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "Saudi Arabia",
+      "discovered_at": "2026-12-24T20:48:19+00:00",
+      "dedupe_key": "c6a12a3daa84449f6bba",
+      "first_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "notified": true
+    },
     "a999063028e581dc52a8": {
       "title": "Sales Manager - BES",
       "company": "Brenntag",
@@ -239,7 +366,7 @@
       "discovered_at": "2026-12-24T15:00:20+00:00",
       "dedupe_key": "a999063028e581dc52a8",
       "first_seen_at": "2026-12-24T15:01:01+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": true
     },
     "ebef73c365bd607d52e5": {
@@ -265,7 +392,7 @@
       "discovered_at": "2026-12-24T15:00:20+00:00",
       "dedupe_key": "ebef73c365bd607d52e5",
       "first_seen_at": "2026-12-24T15:01:01+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": true
     },
     "e12d6a17d497d420c1ca": {
@@ -317,7 +444,7 @@
       "discovered_at": "2026-12-24T15:00:24+00:00",
       "dedupe_key": "05522f1b4611ccbf309a",
       "first_seen_at": "2026-12-24T15:01:01+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": true
     },
     "155262de0cd4ba75b555": {
@@ -343,7 +470,7 @@
       "discovered_at": "2026-12-24T15:00:24+00:00",
       "dedupe_key": "155262de0cd4ba75b555",
       "first_seen_at": "2026-12-24T15:01:01+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": true
     },
     "c908992983091fc84ca4": {
@@ -395,7 +522,7 @@
       "discovered_at": "2026-12-24T15:00:24+00:00",
       "dedupe_key": "40b8ecff66e0a8188494",
       "first_seen_at": "2026-12-24T15:01:01+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": true
     },
     "e9329c93a0b318394aa9": {
@@ -421,7 +548,7 @@
       "discovered_at": "2026-12-24T15:00:27+00:00",
       "dedupe_key": "e9329c93a0b318394aa9",
       "first_seen_at": "2026-12-24T15:01:01+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": true
     },
     "34ca8cdc7e1c04ff0732": {
@@ -499,7 +626,7 @@
       "discovered_at": "2026-12-24T07:08:29+00:00",
       "dedupe_key": "e00bce72cf2a6c7e6e35",
       "first_seen_at": "2026-12-24T07:09:00+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": true
     },
     "ca1d55f7806e6810348c": {
@@ -525,7 +652,7 @@
       "discovered_at": "2026-12-24T07:08:29+00:00",
       "dedupe_key": "ca1d55f7806e6810348c",
       "first_seen_at": "2026-12-24T07:09:00+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": true
     },
     "4fa8643df58388c30db5": {
@@ -1201,7 +1328,7 @@
       "discovered_at": "2026-12-24T15:00:24+00:00",
       "dedupe_key": "3cbf01b26b818ccb79e0",
       "first_seen_at": "2026-12-24T15:01:01+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": true
     },
     "ebe5811d1a6d830e02bd": {
@@ -1886,6 +2013,81 @@
       "last_seen_at": "2026-12-23T00:13:58+00:00",
       "notified": true
     },
+    "b71b3dcf1609a50ce662": {
+      "title": "Business Development Specialist",
+      "company": "Women First Jobs",
+      "location": "Riyadh, Saudi Arabia",
+      "url": "https://sa.linkedin.com/jobs/view/business-development-specialist-at-women-first-jobs-4503893808?position=7&pageNum=0&trackingId=c%2BHZd7y1SQhHkb8bW2kRGQ%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2026-12-24",
+      "salary": "",
+      "job_type": "",
+      "remote": false,
+      "tags": [],
+      "score": 84,
+      "match_reasons": [
+        "Saudi Arabia",
+        "Sales/BD (business development)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "Saudi Arabia",
+      "discovered_at": "2026-12-24T20:48:16+00:00",
+      "dedupe_key": "b71b3dcf1609a50ce662",
+      "first_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "notified": true
+    },
+    "411c18f79088579c69d5": {
+      "title": "Associate Account Executive",
+      "company": "ARIS",
+      "location": "Riyadh, Riyadh, Saudi Arabia",
+      "url": "https://sa.linkedin.com/jobs/view/associate-account-executive-at-aris-4506301350?position=10&pageNum=0&trackingId=wWawFy4%2FYHL4PHbyfDgZtA%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2026-12-24",
+      "salary": "",
+      "job_type": "",
+      "remote": false,
+      "tags": [],
+      "score": 84,
+      "match_reasons": [
+        "Saudi Arabia",
+        "Sales/BD (account executive)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "Saudi Arabia",
+      "discovered_at": "2026-12-24T20:48:16+00:00",
+      "dedupe_key": "411c18f79088579c69d5",
+      "first_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "notified": true
+    },
+    "e5b10db144bb918ef962": {
+      "title": "Account Executive Expert",
+      "company": "SAP",
+      "location": "Riyadh, Riyadh, Saudi Arabia",
+      "url": "https://sa.linkedin.com/jobs/view/account-executive-expert-at-sap-4495499859?position=6&pageNum=0&trackingId=1Wz95wc9YcR9exAxXgEMfg%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2026-12-24",
+      "salary": "",
+      "job_type": "",
+      "remote": false,
+      "tags": [],
+      "score": 84,
+      "match_reasons": [
+        "Saudi Arabia",
+        "Sales/BD (account executive)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "Saudi Arabia",
+      "discovered_at": "2026-12-24T20:48:19+00:00",
+      "dedupe_key": "e5b10db144bb918ef962",
+      "first_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "notified": true
+    },
     "538b5864bf5ed72ab5c2": {
       "title": "Sales Supervisor FS - Riyadh",
       "company": "MBRF",
@@ -1908,7 +2110,7 @@
       "discovered_at": "2026-12-24T15:00:20+00:00",
       "dedupe_key": "538b5864bf5ed72ab5c2",
       "first_seen_at": "2026-12-24T15:01:01+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": false
     },
     "1c22d6b02b0fc8c802c6": {
@@ -1933,7 +2135,7 @@
       "discovered_at": "2026-12-24T15:00:24+00:00",
       "dedupe_key": "1c22d6b02b0fc8c802c6",
       "first_seen_at": "2026-12-24T15:01:01+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": false
     },
     "83bf300036ada3e71342": {
@@ -1958,7 +2160,7 @@
       "discovered_at": "2026-12-24T07:08:36+00:00",
       "dedupe_key": "83bf300036ada3e71342",
       "first_seen_at": "2026-12-24T07:09:00+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": true
     },
     "56de5ce820c22b22a290": {
@@ -1983,7 +2185,7 @@
       "discovered_at": "2026-12-24T00:40:25+00:00",
       "dedupe_key": "56de5ce820c22b22a290",
       "first_seen_at": "2026-12-24T00:40:51+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": true
     },
     "7e389f2efb1a21ec1c31": {
@@ -2010,7 +2212,7 @@
       "discovered_at": "2026-12-23T20:06:55+00:00",
       "dedupe_key": "7e389f2efb1a21ec1c31",
       "first_seen_at": "2026-12-23T20:07:13+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": true
     },
     "d3b23bee8e7118379a0c": {
@@ -2335,7 +2537,7 @@
       "discovered_at": "2026-12-22T20:11:12+00:00",
       "dedupe_key": "90f75138d3685ad23d4b",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": false
     },
     "f1f395a730a1744b6e42": {
@@ -2674,7 +2876,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "6c33f4bb0086100ffad6",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": false
     },
     "def5d36b086afd918823": {
@@ -2701,7 +2903,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "def5d36b086afd918823",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": false
     },
     "30989514b0f2c31fa86b": {
@@ -2988,7 +3190,7 @@
       "discovered_at": "2026-12-22T20:11:26+00:00",
       "dedupe_key": "2b9af5858ffc6d50d157",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": false
     },
     "9eedcc726a3f78aa6fcc": {
@@ -3556,7 +3758,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "0332b51c25a467dd9927",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": false
     },
     "56aabd0c32eb80ba6f2f": {
@@ -3583,7 +3785,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "56aabd0c32eb80ba6f2f",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": false
     },
     "3329e09c0f9147580e70": {
@@ -3610,7 +3812,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "3329e09c0f9147580e70",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": false
     },
     "7365bef3ffffa75a8bc7": {
@@ -3637,7 +3839,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "7365bef3ffffa75a8bc7",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": false
     },
     "8b6f315854a927f88457": {
@@ -3664,7 +3866,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "8b6f315854a927f88457",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": false
     },
     "050944c70d06a239a5d3": {
@@ -3691,7 +3893,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "050944c70d06a239a5d3",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": false
     },
     "1f9336e8a069ae12ec2f": {
@@ -3718,7 +3920,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "1f9336e8a069ae12ec2f",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": false
     },
     "b422a67a0a96882546a1": {
@@ -3749,7 +3951,7 @@
       "discovered_at": "2026-12-24T15:00:42+00:00",
       "dedupe_key": "b422a67a0a96882546a1",
       "first_seen_at": "2026-12-24T15:01:01+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": false
     },
     "4039812e3e787e489dbf": {
@@ -3860,7 +4062,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "a7b9a384e29715571f97",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": false
     },
     "edb3ac9479782a6e6287": {
@@ -3886,7 +4088,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "edb3ac9479782a6e6287",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": false
     },
     "300a7b55ba91207b3344": {
@@ -3912,7 +4114,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "300a7b55ba91207b3344",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": false
     },
     "41a2485c8ec3879e3345": {
@@ -4000,7 +4202,7 @@
       "discovered_at": "2026-12-24T15:00:43+00:00",
       "dedupe_key": "353299df1ebccbaa9350",
       "first_seen_at": "2026-12-24T15:01:01+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": false
     },
     "5f40f35c4f907d5280a4": {
@@ -4055,7 +4257,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "852f71f863d9207470ef",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": false
     },
     "3b274436cdb0075eada9": {
@@ -4087,7 +4289,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "3b274436cdb0075eada9",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": false
     },
     "f343467d7089d4bc4a0b": {
@@ -4201,7 +4403,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "8c6a9f980b63f0cd20c0",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": false
     },
     "94a10c50baa27da1342e": {
@@ -4228,7 +4430,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "94a10c50baa27da1342e",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": false
     },
     "018e74a505dd1a0125cc": {
@@ -4255,7 +4457,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "018e74a505dd1a0125cc",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": false
     },
     "c3ebac4fef93e509d197": {
@@ -4343,7 +4545,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "77b40dc9b2b0f440d266",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": false
     },
     "2e88216835cf3d9e7c89": {
@@ -4556,7 +4758,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "f3ae598c35aa71fa78a8",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": false
     },
     "c1349301cc8ad02c7829": {
@@ -4660,7 +4862,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "6c7216d120dfb5351b9d",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": false
     },
     "a47818ef3866365abeb3": {
@@ -4686,7 +4888,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "a47818ef3866365abeb3",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": false
     },
     "9327ddb5e055efbfbcb8": {
@@ -4712,7 +4914,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "9327ddb5e055efbfbcb8",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": false
     },
     "53651428b9fccb41f26b": {
@@ -4738,7 +4940,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "53651428b9fccb41f26b",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": false
     },
     "4b5798ce98f44c192d3e": {
@@ -4764,7 +4966,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "4b5798ce98f44c192d3e",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": false
     },
     "08015a77206f45da8391": {
@@ -4790,7 +4992,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "08015a77206f45da8391",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": false
     },
     "77ee5708eba9130b8ba3": {
@@ -4816,7 +5018,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "77ee5708eba9130b8ba3",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": false
     },
     "b67a7fa403e7904af9c4": {
@@ -4842,7 +5044,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "b67a7fa403e7904af9c4",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": false
     },
     "3c998ec880d8cf42781e": {
@@ -4868,7 +5070,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "3c998ec880d8cf42781e",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": false
     },
     "9cad9f2684cee2cb4ad2": {
@@ -4894,7 +5096,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "9cad9f2684cee2cb4ad2",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": false
     },
     "31d8f5090b7f65ef911d": {
@@ -4975,7 +5177,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "3bb4ae718e6b0c7644c6",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": false
     },
     "b580b409fca22e1dbe06": {
@@ -5002,7 +5204,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "b580b409fca22e1dbe06",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": false
     },
     "33b8438824b661d58706": {
@@ -5029,7 +5231,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "33b8438824b661d58706",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": false
     },
     "729d2b9a17ab967bf3fa": {
@@ -5056,7 +5258,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "729d2b9a17ab967bf3fa",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": false
     },
     "adee9d92cb5cd9981de8": {
@@ -5089,7 +5291,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "adee9d92cb5cd9981de8",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": false
     },
     "43809d864dd8248505ea": {
@@ -5154,6 +5356,36 @@
       "first_seen_at": "2026-12-24T15:01:01+00:00",
       "last_seen_at": "2026-12-24T15:01:01+00:00",
       "notified": false
+    },
+    "cb0f7e095375478fec53": {
+      "title": "Work from Home CSR Needed Urgently $6k Monthly",
+      "company": "LaBottega USA",
+      "location": "Worldwide",
+      "url": "https://remoteOK.com/remote-jobs/remote-work-from-home-csr-needed-urgently-6k-monthly-labottega-usa-1139468",
+      "source": "remoteok",
+      "description": "DO NOT APPLY IF YOU ARE NOT CURRENTLY LIVING IN THE UNITED STATES OF AMERICA. DO NOT APPLY IF YOU ARE NOT CURRENTLY LIVING IN THE UNITED STATES OF AMERICA. La Bottega USA is looking for a customer-oriented service representative that is available to work from home FT or PT. The target is to ensure excellent service standards, respond efficiently to customer inquiries and maintain high customer sat...",
+      "posted_at": "2026-12-23T16:19:41+00:00",
+      "salary": "$200,000–$240,000/yr",
+      "job_type": "",
+      "remote": true,
+      "tags": [
+        "sales",
+        "customer support",
+        "virtual assistant"
+      ],
+      "score": 55,
+      "match_reasons": [
+        "Remote (Global / Anywhere)",
+        "Commercial tag match",
+        "Salary listed",
+        "Posted <3d ago"
+      ],
+      "region_bucket": "Global Remote",
+      "discovered_at": "2026-12-24T20:48:29+00:00",
+      "dedupe_key": "cb0f7e095375478fec53",
+      "first_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "notified": true
     },
     "51390780d5a49d82e4e5": {
       "title": "Field Marketing Associate",
@@ -5286,7 +5518,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "fdbb33590b570339caec",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": false
     },
     "e90d5f1ff30628d10fc4": {
@@ -5338,7 +5570,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "bc8909a347659da7c10d",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": false
     },
     "ee7bf966c37d8df4f8c5": {
@@ -5364,7 +5596,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "ee7bf966c37d8df4f8c5",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": false
     },
     "fbef70d6497a0f27042a": {
@@ -5390,7 +5622,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "fbef70d6497a0f27042a",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": false
     },
     "b24d5a7e9a2e659eb7ba": {
@@ -5420,7 +5652,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "b24d5a7e9a2e659eb7ba",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": false
     }
   }

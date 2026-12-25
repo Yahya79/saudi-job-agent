@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T07:57:20+00:00",
-  "total_tracked": 227,
+  "updated_at": "2026-12-25T15:36:56+00:00",
+  "total_tracked": 250,
   "runs": [
     {
       "timestamp": "2026-12-22T20:11:40+00:00",
@@ -255,6 +255,29 @@
         "optional_apis": 0
       },
       "errors": []
+    },
+    {
+      "timestamp": "2026-12-25T15:36:56+00:00",
+      "fetched_total": 1666,
+      "matched_this_run": 78,
+      "new_matches": 23,
+      "alert_candidates": 15,
+      "telegram_sent": 15,
+      "telegram_configured": true,
+      "dry_run": false,
+      "sources": {
+        "linkedin": 52,
+        "remotive": 36,
+        "remoteok": 198,
+        "jobicy": 150,
+        "himalayas": 40,
+        "weworkremotely": 560,
+        "arbeitnow": 600,
+        "google_news_rss": 30,
+        "ats_boards": 0,
+        "optional_apis": 0
+      },
+      "errors": []
     }
   ],
   "jobs": {
@@ -312,6 +335,188 @@
       "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": true
     },
+    "f37f8df670e2d8239fab": {
+      "title": "Senior Business Development Representative",
+      "company": "Kafaratplus | كفرات بلس",
+      "location": "Riyadh, Riyadh, Saudi Arabia",
+      "url": "https://sa.linkedin.com/jobs/view/senior-business-development-representative-at-kafaratplus-%D9%83%D9%81%D8%B1%D8%A7%D8%AA-%D8%A8%D9%84%D8%B3-4504267158?position=7&pageNum=0&trackingId=GuFv%2FhzyczZ%2FOrCT0kQC6w%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2026-12-25",
+      "salary": "",
+      "job_type": "",
+      "remote": true,
+      "tags": [],
+      "score": 98,
+      "match_reasons": [
+        "Saudi Arabia (Remote)",
+        "Sales/BD (business development)",
+        "Seniority (senior)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "Saudi Arabia",
+      "discovered_at": "2026-12-25T15:36:30+00:00",
+      "dedupe_key": "f37f8df670e2d8239fab",
+      "first_seen_at": "2026-12-25T15:36:56+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
+      "notified": true
+    },
+    "8a4dde6f1502ede4fefb": {
+      "title": "Female- Area Sales Manager",
+      "company": "Apparel Group",
+      "location": "Saudi Arabia",
+      "url": "https://sa.linkedin.com/jobs/view/female-area-sales-manager-at-apparel-group-4443263860?position=1&pageNum=0&trackingId=fPNwRATVGCz6QUiysOeLlw%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2026-12-25",
+      "salary": "",
+      "job_type": "",
+      "remote": false,
+      "tags": [],
+      "score": 96,
+      "match_reasons": [
+        "Saudi Arabia",
+        "Sales/BD (sales)",
+        "Seniority (manager)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "Saudi Arabia",
+      "discovered_at": "2026-12-25T15:36:16+00:00",
+      "dedupe_key": "8a4dde6f1502ede4fefb",
+      "first_seen_at": "2026-12-25T15:36:56+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
+      "notified": true
+    },
+    "7ade8c770490dbeadc64": {
+      "title": "Senior Solution Sales Expert - HCM/SuccessFactors",
+      "company": "SAP",
+      "location": "Riyadh, Riyadh, Saudi Arabia",
+      "url": "https://sa.linkedin.com/jobs/view/senior-solution-sales-expert-hcm-successfactors-at-sap-4472939528?position=7&pageNum=0&trackingId=vVXaMCt%2F3UKwRu5ToG9EAA%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2026-12-25",
+      "salary": "",
+      "job_type": "",
+      "remote": false,
+      "tags": [],
+      "score": 96,
+      "match_reasons": [
+        "Saudi Arabia",
+        "Sales/BD (sales)",
+        "Seniority (senior)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "Saudi Arabia",
+      "discovered_at": "2026-12-25T15:36:16+00:00",
+      "dedupe_key": "7ade8c770490dbeadc64",
+      "first_seen_at": "2026-12-25T15:36:56+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
+      "notified": true
+    },
+    "994e8dd49e877dbb3c34": {
+      "title": "Key Account Manager",
+      "company": "Signify",
+      "location": "Riyadh, Riyadh, Saudi Arabia",
+      "url": "https://sa.linkedin.com/jobs/view/key-account-manager-at-signify-4482461461?position=9&pageNum=0&trackingId=8G3fZ6nwI3w6%2BSJTdyCyYA%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2026-12-25",
+      "salary": "",
+      "job_type": "",
+      "remote": false,
+      "tags": [],
+      "score": 96,
+      "match_reasons": [
+        "Saudi Arabia",
+        "Sales/BD (account manager)",
+        "Seniority (manager)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "Saudi Arabia",
+      "discovered_at": "2026-12-25T15:36:16+00:00",
+      "dedupe_key": "994e8dd49e877dbb3c34",
+      "first_seen_at": "2026-12-25T15:36:56+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
+      "notified": true
+    },
+    "26ade5fe68db8476f52e": {
+      "title": "Senior Commercial Account Executive - BFSI/ Riyadh",
+      "company": "Veeam Software",
+      "location": "Riyadh, Riyadh, Saudi Arabia",
+      "url": "https://sa.linkedin.com/jobs/view/senior-commercial-account-executive-bfsi-riyadh-at-veeam-software-4497315435?position=5&pageNum=0&trackingId=XMdjObmCLR1BT2iIbLODOQ%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2026-12-25",
+      "salary": "",
+      "job_type": "",
+      "remote": false,
+      "tags": [],
+      "score": 96,
+      "match_reasons": [
+        "Saudi Arabia",
+        "Sales/BD (account executive)",
+        "Seniority (senior)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "Saudi Arabia",
+      "discovered_at": "2026-12-25T15:36:20+00:00",
+      "dedupe_key": "26ade5fe68db8476f52e",
+      "first_seen_at": "2026-12-25T15:36:56+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
+      "notified": true
+    },
+    "55af9194d29cb257cd08": {
+      "title": "Senior Enterprise Account Executive - Central Gov/ Riyadh",
+      "company": "Veeam Software",
+      "location": "Riyadh, Riyadh, Saudi Arabia",
+      "url": "https://sa.linkedin.com/jobs/view/senior-enterprise-account-executive-central-gov-riyadh-at-veeam-software-4497301787?position=4&pageNum=0&trackingId=%2BpyXASn90X16lNI5gHLSqw%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2026-12-25",
+      "salary": "",
+      "job_type": "",
+      "remote": false,
+      "tags": [],
+      "score": 96,
+      "match_reasons": [
+        "Saudi Arabia",
+        "Sales/BD (account executive)",
+        "Seniority (senior)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "Saudi Arabia",
+      "discovered_at": "2026-12-25T15:36:23+00:00",
+      "dedupe_key": "55af9194d29cb257cd08",
+      "first_seen_at": "2026-12-25T15:36:56+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
+      "notified": true
+    },
+    "32a331eb163148c8b255": {
+      "title": "Senior Account Executive",
+      "company": "SAP",
+      "location": "Riyadh, Riyadh, Saudi Arabia",
+      "url": "https://sa.linkedin.com/jobs/view/senior-account-executive-at-sap-4495707471?position=6&pageNum=0&trackingId=6%2BGGhJU2FYdO3knvahMfpQ%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2026-12-25",
+      "salary": "",
+      "job_type": "",
+      "remote": false,
+      "tags": [],
+      "score": 96,
+      "match_reasons": [
+        "Saudi Arabia",
+        "Sales/BD (account executive)",
+        "Seniority (senior)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "Saudi Arabia",
+      "discovered_at": "2026-12-25T15:36:23+00:00",
+      "dedupe_key": "32a331eb163148c8b255",
+      "first_seen_at": "2026-12-25T15:36:56+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
+      "notified": true
+    },
     "40a4e60db9ab01fcd76f": {
       "title": "Account Manager - Metrology - Saudi Arabia",
       "company": "SHINING 3D",
@@ -361,7 +566,7 @@
       "discovered_at": "2026-12-24T20:48:13+00:00",
       "dedupe_key": "0f53a8f3c65d28faeeb8",
       "first_seen_at": "2026-12-24T20:48:43+00:00",
-      "last_seen_at": "2026-12-25T07:57:20+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": true
     },
     "52af72b1223d6c7e5f07": {
@@ -413,7 +618,7 @@
       "discovered_at": "2026-12-24T20:48:19+00:00",
       "dedupe_key": "adb62621ed4b6b940ad7",
       "first_seen_at": "2026-12-24T20:48:43+00:00",
-      "last_seen_at": "2026-12-25T07:57:20+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": true
     },
     "c6a12a3daa84449f6bba": {
@@ -569,7 +774,7 @@
       "discovered_at": "2026-12-24T15:00:24+00:00",
       "dedupe_key": "155262de0cd4ba75b555",
       "first_seen_at": "2026-12-24T15:01:01+00:00",
-      "last_seen_at": "2026-12-25T07:57:20+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": true
     },
     "c908992983091fc84ca4": {
@@ -1430,6 +1635,84 @@
       "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": true
     },
+    "b9ef7d4fafd5ef871ec2": {
+      "title": "Business Development Manager",
+      "company": "Mamo",
+      "location": "Dubai, Dubai, United Arab Emirates",
+      "url": "https://ae.linkedin.com/jobs/view/business-development-manager-at-mamo-4505238681?position=1&pageNum=0&trackingId=SVwAY3P4Jtn0LOMc%2BgeESA%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2026-12-25",
+      "salary": "",
+      "job_type": "",
+      "remote": true,
+      "tags": [],
+      "score": 92,
+      "match_reasons": [
+        "Remote (MENA / Lebanon / EMEA)",
+        "Sales/BD (business development)",
+        "Seniority (manager)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "MENA / Lebanon Remote",
+      "discovered_at": "2026-12-25T15:36:30+00:00",
+      "dedupe_key": "b9ef7d4fafd5ef871ec2",
+      "first_seen_at": "2026-12-25T15:36:56+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
+      "notified": true
+    },
+    "39331abc08afba2c953d": {
+      "title": "Business Development Director",
+      "company": "Parsons Corporation",
+      "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+      "url": "https://ae.linkedin.com/jobs/view/business-development-director-at-parsons-corporation-4490097348?position=6&pageNum=0&trackingId=7t%2Bkc97UYKLdsBEhQABkJw%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2026-12-25",
+      "salary": "",
+      "job_type": "",
+      "remote": true,
+      "tags": [],
+      "score": 92,
+      "match_reasons": [
+        "Remote (MENA / Lebanon / EMEA)",
+        "Sales/BD (business development)",
+        "Seniority (director)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "MENA / Lebanon Remote",
+      "discovered_at": "2026-12-25T15:36:30+00:00",
+      "dedupe_key": "39331abc08afba2c953d",
+      "first_seen_at": "2026-12-25T15:36:56+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
+      "notified": true
+    },
+    "5f9ea473b49f82c3b281": {
+      "title": "Sales Manager",
+      "company": "Airpack International FZE",
+      "location": "Dubai, Dubai, United Arab Emirates",
+      "url": "https://ae.linkedin.com/jobs/view/sales-manager-at-airpack-international-fze-4505226998?position=9&pageNum=0&trackingId=0fmGPEykvH%2FHHQ7%2Fw%2F8%2FXQ%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2026-12-25",
+      "salary": "",
+      "job_type": "",
+      "remote": true,
+      "tags": [],
+      "score": 92,
+      "match_reasons": [
+        "Remote (MENA / Lebanon / EMEA)",
+        "Sales/BD (sales)",
+        "Seniority (manager)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "MENA / Lebanon Remote",
+      "discovered_at": "2026-12-25T15:36:30+00:00",
+      "dedupe_key": "5f9ea473b49f82c3b281",
+      "first_seen_at": "2026-12-25T15:36:56+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
+      "notified": true
+    },
     "751936268d53d1b992c7": {
       "title": "Business Development Manager",
       "company": "Adwc Group",
@@ -1637,6 +1920,84 @@
       "first_seen_at": "2026-12-22T20:11:40+00:00",
       "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
+    },
+    "4629e627ccd0998df532": {
+      "title": "Cluster Director of Sales – Swissôtel Makkah & Swissôtel Al Maqam (Saudi National)",
+      "company": "Swissôtel Hotels & Resorts",
+      "location": "Mecca, Makkah, Saudi Arabia",
+      "url": "https://sa.linkedin.com/jobs/view/cluster-director-of-sales-%E2%80%93-swiss%C3%B4tel-makkah-swiss%C3%B4tel-al-maqam-saudi-national-at-swiss%C3%B4tel-hotels-resorts-4505210798?position=6&pageNum=0&trackingId=RZdFnA2gkY0zr6is99EdDQ%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2026-12-24",
+      "salary": "",
+      "job_type": "",
+      "remote": false,
+      "tags": [],
+      "score": 91,
+      "match_reasons": [
+        "Saudi Arabia",
+        "Sales/BD (sales)",
+        "Seniority (director)",
+        "Posted <3d ago"
+      ],
+      "region_bucket": "Saudi Arabia",
+      "discovered_at": "2026-12-25T15:36:16+00:00",
+      "dedupe_key": "4629e627ccd0998df532",
+      "first_seen_at": "2026-12-25T15:36:56+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
+      "notified": true
+    },
+    "55508b1154d2c886544f": {
+      "title": "Senior Account Manager - Banking & Financial Services",
+      "company": "Cognizant",
+      "location": "Riyadh Region",
+      "url": "https://sa.linkedin.com/jobs/view/senior-account-manager-banking-financial-services-at-cognizant-4497303944?position=9&pageNum=0&trackingId=lKuyYUjna9s2GwwLTEtKxA%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2026-12-24",
+      "salary": "",
+      "job_type": "",
+      "remote": false,
+      "tags": [],
+      "score": 91,
+      "match_reasons": [
+        "Saudi Arabia",
+        "Sales/BD (account manager)",
+        "Seniority (manager)",
+        "Posted <3d ago"
+      ],
+      "region_bucket": "Saudi Arabia",
+      "discovered_at": "2026-12-25T15:36:20+00:00",
+      "dedupe_key": "55508b1154d2c886544f",
+      "first_seen_at": "2026-12-25T15:36:56+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
+      "notified": true
+    },
+    "08a635b056afe7f700c6": {
+      "title": "CoFounder & Chief Commercial Officer (CCO)",
+      "company": "SeekCars International",
+      "location": "Riyadh, Saudi Arabia",
+      "url": "https://sa.linkedin.com/jobs/view/cofounder-chief-commercial-officer-cco-at-seekcars-international-4506189895?position=6&pageNum=0&trackingId=H3EXXeOa8vgk%2F%2BTCHJPqTQ%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2026-12-24",
+      "salary": "",
+      "job_type": "",
+      "remote": false,
+      "tags": [],
+      "score": 91,
+      "match_reasons": [
+        "Saudi Arabia",
+        "Sales/BD (commercial)",
+        "Seniority (chief commercial)",
+        "Posted <3d ago"
+      ],
+      "region_bucket": "Saudi Arabia",
+      "discovered_at": "2026-12-25T15:36:27+00:00",
+      "dedupe_key": "08a635b056afe7f700c6",
+      "first_seen_at": "2026-12-25T15:36:56+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
+      "notified": true
     },
     "401858e9aa171c8c3149": {
       "title": "Senior Business Development Specialist",
@@ -1870,6 +2231,58 @@
       "dedupe_key": "26b20f8e05c7ba51f50b",
       "first_seen_at": "2026-12-23T00:13:58+00:00",
       "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "notified": true
+    },
+    "deeba6fb2140604397ef": {
+      "title": "Field Marketing Manager – MEA",
+      "company": "Teradata",
+      "location": "Riyadh, Riyadh, Saudi Arabia",
+      "url": "https://sa.linkedin.com/jobs/view/field-marketing-manager-%E2%80%93-mea-at-teradata-4497324427?position=1&pageNum=0&trackingId=%2B9KHlaxrV%2BBknKb6Hhz%2FLQ%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2026-12-25",
+      "salary": "",
+      "job_type": "",
+      "remote": false,
+      "tags": [],
+      "score": 88,
+      "match_reasons": [
+        "Saudi Arabia",
+        "Growth/Mkt (marketing)",
+        "Seniority (manager)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "Saudi Arabia",
+      "discovered_at": "2026-12-25T15:36:27+00:00",
+      "dedupe_key": "deeba6fb2140604397ef",
+      "first_seen_at": "2026-12-25T15:36:56+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
+      "notified": true
+    },
+    "316026dcf34b50203080": {
+      "title": "Franchise Marketing Assoc Manager",
+      "company": "PepsiCo",
+      "location": "Riyadh, Riyadh, Saudi Arabia",
+      "url": "https://sa.linkedin.com/jobs/view/franchise-marketing-assoc-manager-at-pepsico-4495707796?position=2&pageNum=0&trackingId=GpKtIMvDsc%2Bou5iauC2Xvw%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2026-12-25",
+      "salary": "",
+      "job_type": "",
+      "remote": false,
+      "tags": [],
+      "score": 88,
+      "match_reasons": [
+        "Saudi Arabia",
+        "Growth/Mkt (marketing)",
+        "Seniority (manager)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "Saudi Arabia",
+      "discovered_at": "2026-12-25T15:36:27+00:00",
+      "dedupe_key": "316026dcf34b50203080",
+      "first_seen_at": "2026-12-25T15:36:56+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": true
     },
     "9f08b9b8b212acf72f53": {
@@ -2139,6 +2552,32 @@
       "last_seen_at": "2026-12-22T20:11:40+00:00",
       "notified": false
     },
+    "291e39943fc54e15e9ff": {
+      "title": "Sales Manager",
+      "company": "Concentrix",
+      "location": "Dubai, Dubai, United Arab Emirates",
+      "url": "https://ae.linkedin.com/jobs/view/sales-manager-at-concentrix-4495450014?position=8&pageNum=0&trackingId=8%2F6b1FbyY763imqPQhN8jA%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2026-12-24",
+      "salary": "",
+      "job_type": "",
+      "remote": true,
+      "tags": [],
+      "score": 87,
+      "match_reasons": [
+        "Remote (MENA / Lebanon / EMEA)",
+        "Sales/BD (sales)",
+        "Seniority (manager)",
+        "Posted <3d ago"
+      ],
+      "region_bucket": "MENA / Lebanon Remote",
+      "discovered_at": "2026-12-25T15:36:30+00:00",
+      "dedupe_key": "291e39943fc54e15e9ff",
+      "first_seen_at": "2026-12-25T15:36:56+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
+      "notified": false
+    },
     "e8dec72039addf9d0a5f": {
       "title": "Senior Outdoor Sales Executive – Tourism Services",
       "company": "AbouSamra Travel",
@@ -2327,6 +2766,81 @@
       "last_seen_at": "2026-12-23T00:13:58+00:00",
       "notified": true
     },
+    "563adfb134110f963df8": {
+      "title": "Founding Account Executive, KSA",
+      "company": "Telnyx",
+      "location": "Riyadh, Riyadh, Saudi Arabia",
+      "url": "https://sa.linkedin.com/jobs/view/founding-account-executive-ksa-at-telnyx-4464641840?position=8&pageNum=0&trackingId=FvmqAaI92nm4f2kDgRjPTA%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2026-12-25",
+      "salary": "",
+      "job_type": "",
+      "remote": false,
+      "tags": [],
+      "score": 84,
+      "match_reasons": [
+        "Saudi Arabia",
+        "Sales/BD (account executive)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "Saudi Arabia",
+      "discovered_at": "2026-12-25T15:36:20+00:00",
+      "dedupe_key": "563adfb134110f963df8",
+      "first_seen_at": "2026-12-25T15:36:56+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
+      "notified": false
+    },
+    "0c3cbf32f5baef922ab6": {
+      "title": "Sales Executive FS - Riyadh",
+      "company": "MBRF",
+      "location": "Riyadh, Riyadh, Saudi Arabia",
+      "url": "https://sa.linkedin.com/jobs/view/sales-executive-fs-riyadh-at-mbrf-4464337685?position=5&pageNum=0&trackingId=%2FyzHv6WwOGe9CFbri31Daw%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2026-12-25",
+      "salary": "",
+      "job_type": "",
+      "remote": false,
+      "tags": [],
+      "score": 84,
+      "match_reasons": [
+        "Saudi Arabia",
+        "Sales/BD (sales)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "Saudi Arabia",
+      "discovered_at": "2026-12-25T15:36:23+00:00",
+      "dedupe_key": "0c3cbf32f5baef922ab6",
+      "first_seen_at": "2026-12-25T15:36:56+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
+      "notified": false
+    },
+    "009a9dbc130f84687367": {
+      "title": "Sales Executive",
+      "company": "American Specialty Foods Co",
+      "location": "Jeddah, Makkah, Saudi Arabia",
+      "url": "https://sa.linkedin.com/jobs/view/sales-executive-at-american-specialty-foods-co-4504260594?position=7&pageNum=0&trackingId=VmBQhmlMq3NKy8NswsaM8A%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2026-12-25",
+      "salary": "",
+      "job_type": "",
+      "remote": false,
+      "tags": [],
+      "score": 84,
+      "match_reasons": [
+        "Saudi Arabia",
+        "Sales/BD (sales)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "Saudi Arabia",
+      "discovered_at": "2026-12-25T15:36:23+00:00",
+      "dedupe_key": "009a9dbc130f84687367",
+      "first_seen_at": "2026-12-25T15:36:56+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
+      "notified": false
+    },
     "0cdf3a1f0051eb7f42f1": {
       "title": "Account Executive",
       "company": "Madi International",
@@ -2349,7 +2863,7 @@
       "discovered_at": "2026-12-25T07:56:48+00:00",
       "dedupe_key": "0cdf3a1f0051eb7f42f1",
       "first_seen_at": "2026-12-25T07:57:20+00:00",
-      "last_seen_at": "2026-12-25T07:57:20+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": true
     },
     "b71b3dcf1609a50ce662": {
@@ -2399,7 +2913,7 @@
       "discovered_at": "2026-12-24T20:48:16+00:00",
       "dedupe_key": "411c18f79088579c69d5",
       "first_seen_at": "2026-12-24T20:48:43+00:00",
-      "last_seen_at": "2026-12-25T07:57:20+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": true
     },
     "e5b10db144bb918ef962": {
@@ -2424,7 +2938,7 @@
       "discovered_at": "2026-12-24T20:48:19+00:00",
       "dedupe_key": "e5b10db144bb918ef962",
       "first_seen_at": "2026-12-24T20:48:43+00:00",
-      "last_seen_at": "2026-12-25T07:57:20+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": true
     },
     "538b5864bf5ed72ab5c2": {
@@ -2551,7 +3065,7 @@
       "discovered_at": "2026-12-23T20:06:55+00:00",
       "dedupe_key": "7e389f2efb1a21ec1c31",
       "first_seen_at": "2026-12-23T20:07:13+00:00",
-      "last_seen_at": "2026-12-25T01:08:40+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": true
     },
     "d3b23bee8e7118379a0c": {
@@ -3004,6 +3518,32 @@
       "last_seen_at": "2026-12-22T20:11:40+00:00",
       "notified": false
     },
+    "18b6f51610e76b42f650": {
+      "title": "Assistant Manager - Marketing",
+      "company": "Grand Hyatt",
+      "location": "Al Khobar, Eastern, Saudi Arabia",
+      "url": "https://sa.linkedin.com/jobs/view/assistant-manager-marketing-at-grand-hyatt-4506185765?position=10&pageNum=0&trackingId=p2UmWlxGmBlG%2FYOgGqhThg%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2026-12-24",
+      "salary": "",
+      "job_type": "",
+      "remote": false,
+      "tags": [],
+      "score": 83,
+      "match_reasons": [
+        "Saudi Arabia",
+        "Growth/Mkt (marketing)",
+        "Seniority (manager)",
+        "Posted <3d ago"
+      ],
+      "region_bucket": "Saudi Arabia",
+      "discovered_at": "2026-12-25T15:36:27+00:00",
+      "dedupe_key": "18b6f51610e76b42f650",
+      "first_seen_at": "2026-12-25T15:36:56+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
+      "notified": false
+    },
     "de55f14551d34efc4a96": {
       "title": "Senior Product Marketing Manager",
       "company": "Canonical",
@@ -3215,7 +3755,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "6c33f4bb0086100ffad6",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-25T07:57:20+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": false
     },
     "def5d36b086afd918823": {
@@ -3270,6 +3810,33 @@
       "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": true
     },
+    "0ff8fa6f613eb7d2d96f": {
+      "title": "EMEA Account Executive",
+      "company": "Deepgram",
+      "location": "EMEA",
+      "url": "https://jobicy.com/jobs/171450-emea-account-executive-2",
+      "source": "jobicy",
+      "description": "Company Overview Deepgram is bringing the world’s most natural interface, voice, to the technology we use every day. Our speech models and real-time infrastructure power AI systems that keep up with the way people actually speak. More than 5,000 organizations run conversational voice AI on Deepgram in production, including Twilio, Cloudflare, Sierra, Decagon, Vapi, Cresta,…",
+      "posted_at": "2026-12-25T08:20:27+00:00",
+      "salary": "",
+      "job_type": "Full-Time",
+      "remote": true,
+      "tags": [
+        "Sales"
+      ],
+      "score": 80,
+      "match_reasons": [
+        "Remote (MENA / Lebanon / EMEA)",
+        "Sales/BD (account executive)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "MENA / Lebanon Remote",
+      "discovered_at": "2026-12-25T15:36:36+00:00",
+      "dedupe_key": "0ff8fa6f613eb7d2d96f",
+      "first_seen_at": "2026-12-25T15:36:56+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
+      "notified": false
+    },
     "5ec85a89d96c88aa283c": {
       "title": "Account Executive - Outbound Partnership Integrations",
       "company": "saas.group",
@@ -3294,7 +3861,7 @@
       "discovered_at": "2026-12-25T07:57:00+00:00",
       "dedupe_key": "5ec85a89d96c88aa283c",
       "first_seen_at": "2026-12-25T07:57:20+00:00",
-      "last_seen_at": "2026-12-25T07:57:20+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": true
     },
     "29681f1397cc2a0b0409": {
@@ -3319,7 +3886,7 @@
       "discovered_at": "2026-12-25T07:56:54+00:00",
       "dedupe_key": "29681f1397cc2a0b0409",
       "first_seen_at": "2026-12-25T07:57:20+00:00",
-      "last_seen_at": "2026-12-25T07:57:20+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": true
     },
     "fcbb925ddbe43e76098f": {
@@ -3344,7 +3911,7 @@
       "discovered_at": "2026-12-25T07:56:54+00:00",
       "dedupe_key": "fcbb925ddbe43e76098f",
       "first_seen_at": "2026-12-25T07:57:20+00:00",
-      "last_seen_at": "2026-12-25T07:57:20+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": true
     },
     "64fc48bfbac0f38ac88b": {
@@ -3606,7 +4173,7 @@
       "discovered_at": "2026-12-22T20:11:26+00:00",
       "dedupe_key": "2b9af5858ffc6d50d157",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-25T07:57:20+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": false
     },
     "9eedcc726a3f78aa6fcc": {
@@ -3912,6 +4479,31 @@
       "last_seen_at": "2026-12-23T14:13:42+00:00",
       "notified": false
     },
+    "250c4ec7b7f0d5b3e6b6": {
+      "title": "Sales Executive – Advertising & Media",
+      "company": "Prime HUB",
+      "location": "Masqaţ, Oman",
+      "url": "https://om.linkedin.com/jobs/view/sales-executive-%E2%80%93-advertising-media-at-prime-hub-4504222841?position=10&pageNum=0&trackingId=xQnqed7X8KRo704lBo%2FagA%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2026-12-24",
+      "salary": "",
+      "job_type": "",
+      "remote": true,
+      "tags": [],
+      "score": 75,
+      "match_reasons": [
+        "Remote (MENA / Lebanon / EMEA)",
+        "Sales/BD (sales)",
+        "Posted <3d ago"
+      ],
+      "region_bucket": "MENA / Lebanon Remote",
+      "discovered_at": "2026-12-25T15:36:30+00:00",
+      "dedupe_key": "250c4ec7b7f0d5b3e6b6",
+      "first_seen_at": "2026-12-25T15:36:56+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
+      "notified": false
+    },
     "e3a6db9fc195aede1a42": {
       "title": "Business Development Executive",
       "company": "Sasquatch Advertising ME",
@@ -4112,7 +4704,7 @@
       "discovered_at": "2026-12-25T07:57:02+00:00",
       "dedupe_key": "0e71ce318e93656776af",
       "first_seen_at": "2026-12-25T07:57:20+00:00",
-      "last_seen_at": "2026-12-25T07:57:20+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": true
     },
     "2ceefd7fe83603ba93c5": {
@@ -4302,7 +4894,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "0332b51c25a467dd9927",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-25T07:57:20+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": false
     },
     "56aabd0c32eb80ba6f2f": {
@@ -4329,7 +4921,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "56aabd0c32eb80ba6f2f",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-25T07:57:20+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": false
     },
     "3329e09c0f9147580e70": {
@@ -4356,7 +4948,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "3329e09c0f9147580e70",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-25T07:57:20+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": false
     },
     "7365bef3ffffa75a8bc7": {
@@ -4383,7 +4975,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "7365bef3ffffa75a8bc7",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-25T07:57:20+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": false
     },
     "8b6f315854a927f88457": {
@@ -4410,7 +5002,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "8b6f315854a927f88457",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-25T07:57:20+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": false
     },
     "050944c70d06a239a5d3": {
@@ -4437,7 +5029,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "050944c70d06a239a5d3",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-25T07:57:20+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": false
     },
     "1f9336e8a069ae12ec2f": {
@@ -4464,7 +5056,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "1f9336e8a069ae12ec2f",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-25T07:57:20+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": false
     },
     "ac2a59bc6582b0b4345d": {
@@ -4489,8 +5081,35 @@
       "discovered_at": "2026-12-25T01:08:20+00:00",
       "dedupe_key": "ac2a59bc6582b0b4345d",
       "first_seen_at": "2026-12-25T01:08:40+00:00",
-      "last_seen_at": "2026-12-25T07:57:20+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": true
+    },
+    "a4ddb9797fdd317074a0": {
+      "title": "Business Development Representative",
+      "company": "Canonical",
+      "location": "Anywhere",
+      "url": "https://jobicy.com/jobs/171502-business-development-representative-32",
+      "source": "jobicy",
+      "description": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders…",
+      "posted_at": "2026-12-25T12:15:38+00:00",
+      "salary": "",
+      "job_type": "Full-Time",
+      "remote": true,
+      "tags": [
+        "Business Development"
+      ],
+      "score": 70,
+      "match_reasons": [
+        "Remote (Global / Anywhere)",
+        "Sales/BD (business development)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "Global Remote",
+      "discovered_at": "2026-12-25T15:36:36+00:00",
+      "dedupe_key": "a4ddb9797fdd317074a0",
+      "first_seen_at": "2026-12-25T15:36:56+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
+      "notified": false
     },
     "b422a67a0a96882546a1": {
       "title": "Sales Development Representative (SDR) – Fintech",
@@ -4520,7 +5139,7 @@
       "discovered_at": "2026-12-24T15:00:42+00:00",
       "dedupe_key": "b422a67a0a96882546a1",
       "first_seen_at": "2026-12-24T15:01:01+00:00",
-      "last_seen_at": "2026-12-25T07:57:20+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": false
     },
     "4039812e3e787e489dbf": {
@@ -4631,7 +5250,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "a7b9a384e29715571f97",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-25T07:57:20+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": false
     },
     "edb3ac9479782a6e6287": {
@@ -4683,7 +5302,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "300a7b55ba91207b3344",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-25T07:57:20+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": false
     },
     "41a2485c8ec3879e3345": {
@@ -4738,7 +5357,7 @@
       "discovered_at": "2026-12-25T07:56:59+00:00",
       "dedupe_key": "a51eca9c9b5bed333de8",
       "first_seen_at": "2026-12-25T07:57:20+00:00",
-      "last_seen_at": "2026-12-25T07:57:20+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": true
     },
     "ac8cb7dcbdab48fb0f59": {
@@ -4799,7 +5418,7 @@
       "discovered_at": "2026-12-24T15:00:43+00:00",
       "dedupe_key": "353299df1ebccbaa9350",
       "first_seen_at": "2026-12-24T15:01:01+00:00",
-      "last_seen_at": "2026-12-25T07:57:20+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": false
     },
     "5f40f35c4f907d5280a4": {
@@ -4854,7 +5473,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "852f71f863d9207470ef",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-25T07:57:20+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": false
     },
     "3b274436cdb0075eada9": {
@@ -4886,7 +5505,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "3b274436cdb0075eada9",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-25T07:57:20+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": false
     },
     "f343467d7089d4bc4a0b": {
@@ -5000,7 +5619,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "8c6a9f980b63f0cd20c0",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-25T07:57:20+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": false
     },
     "94a10c50baa27da1342e": {
@@ -5027,7 +5646,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "94a10c50baa27da1342e",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-25T07:57:20+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": false
     },
     "018e74a505dd1a0125cc": {
@@ -5054,7 +5673,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "018e74a505dd1a0125cc",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-25T07:57:20+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": false
     },
     "c3ebac4fef93e509d197": {
@@ -5112,7 +5731,7 @@
       "discovered_at": "2026-12-25T01:08:28+00:00",
       "dedupe_key": "51ca188407c395881224",
       "first_seen_at": "2026-12-25T01:08:40+00:00",
-      "last_seen_at": "2026-12-25T07:57:20+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": true
     },
     "d5c5bb8aa014c7b20b8f": {
@@ -5170,7 +5789,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "77b40dc9b2b0f440d266",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-25T07:57:20+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": false
     },
     "2e88216835cf3d9e7c89": {
@@ -5383,7 +6002,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "f3ae598c35aa71fa78a8",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-25T07:57:20+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": false
     },
     "c1349301cc8ad02c7829": {
@@ -5487,7 +6106,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "6c7216d120dfb5351b9d",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-25T07:57:20+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": false
     },
     "a47818ef3866365abeb3": {
@@ -5513,7 +6132,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "a47818ef3866365abeb3",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-25T07:57:20+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": false
     },
     "9327ddb5e055efbfbcb8": {
@@ -5539,7 +6158,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "9327ddb5e055efbfbcb8",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-25T07:57:20+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": false
     },
     "53651428b9fccb41f26b": {
@@ -5565,7 +6184,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "53651428b9fccb41f26b",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-25T07:57:20+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": false
     },
     "4b5798ce98f44c192d3e": {
@@ -5591,7 +6210,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "4b5798ce98f44c192d3e",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-25T07:57:20+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": false
     },
     "08015a77206f45da8391": {
@@ -5617,7 +6236,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "08015a77206f45da8391",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-25T07:57:20+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": false
     },
     "77ee5708eba9130b8ba3": {
@@ -5643,7 +6262,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "77ee5708eba9130b8ba3",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-25T07:57:20+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": false
     },
     "b67a7fa403e7904af9c4": {
@@ -5669,7 +6288,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "b67a7fa403e7904af9c4",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-25T07:57:20+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": false
     },
     "3c998ec880d8cf42781e": {
@@ -5695,7 +6314,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "3c998ec880d8cf42781e",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-25T07:57:20+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": false
     },
     "9cad9f2684cee2cb4ad2": {
@@ -5721,7 +6340,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "9cad9f2684cee2cb4ad2",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-25T07:57:20+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": false
     },
     "31d8f5090b7f65ef911d": {
@@ -5802,7 +6421,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "3bb4ae718e6b0c7644c6",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-25T07:57:20+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": false
     },
     "b580b409fca22e1dbe06": {
@@ -5829,7 +6448,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "b580b409fca22e1dbe06",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-25T07:57:20+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": false
     },
     "33b8438824b661d58706": {
@@ -5856,7 +6475,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "33b8438824b661d58706",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-25T07:57:20+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": false
     },
     "729d2b9a17ab967bf3fa": {
@@ -5883,7 +6502,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "729d2b9a17ab967bf3fa",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-25T07:57:20+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": false
     },
     "adee9d92cb5cd9981de8": {
@@ -5916,7 +6535,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "adee9d92cb5cd9981de8",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-25T07:57:20+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": false
     },
     "43809d864dd8248505ea": {
@@ -6009,7 +6628,7 @@
       "discovered_at": "2026-12-24T20:48:29+00:00",
       "dedupe_key": "cb0f7e095375478fec53",
       "first_seen_at": "2026-12-24T20:48:43+00:00",
-      "last_seen_at": "2026-12-25T07:57:20+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": true
     },
     "51390780d5a49d82e4e5": {
@@ -6143,7 +6762,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "fdbb33590b570339caec",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-25T07:57:20+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": false
     },
     "e90d5f1ff30628d10fc4": {
@@ -6195,7 +6814,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "bc8909a347659da7c10d",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-25T07:57:20+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": false
     },
     "ee7bf966c37d8df4f8c5": {
@@ -6221,7 +6840,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "ee7bf966c37d8df4f8c5",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-25T07:57:20+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": false
     },
     "fbef70d6497a0f27042a": {
@@ -6247,7 +6866,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "fbef70d6497a0f27042a",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-25T07:57:20+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": false
     },
     "b24d5a7e9a2e659eb7ba": {
@@ -6277,7 +6896,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "b24d5a7e9a2e659eb7ba",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-25T07:57:20+00:00",
+      "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": false
     }
   }

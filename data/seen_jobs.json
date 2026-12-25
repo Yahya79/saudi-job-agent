@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T20:48:43+00:00",
-  "total_tracked": 205,
+  "updated_at": "2026-12-25T01:08:40+00:00",
+  "total_tracked": 212,
   "runs": [
     {
       "timestamp": "2026-12-22T20:11:40+00:00",
@@ -209,6 +209,29 @@
         "optional_apis": 0
       },
       "errors": []
+    },
+    {
+      "timestamp": "2026-12-25T01:08:40+00:00",
+      "fetched_total": 1650,
+      "matched_this_run": 66,
+      "new_matches": 7,
+      "alert_candidates": 7,
+      "telegram_sent": 7,
+      "telegram_configured": true,
+      "dry_run": false,
+      "sources": {
+        "linkedin": 32,
+        "remotive": 36,
+        "remoteok": 198,
+        "jobicy": 150,
+        "himalayas": 40,
+        "weworkremotely": 564,
+        "arbeitnow": 600,
+        "google_news_rss": 30,
+        "ats_boards": 0,
+        "optional_apis": 0
+      },
+      "errors": []
     }
   ],
   "jobs": {
@@ -239,6 +262,32 @@
       "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": true
     },
+    "40a4e60db9ab01fcd76f": {
+      "title": "Account Manager - Metrology - Saudi Arabia",
+      "company": "SHINING 3D",
+      "location": "Saudi Arabia",
+      "url": "https://sa.linkedin.com/jobs/view/account-manager-metrology-saudi-arabia-at-shining-3d-4446038390?position=10&pageNum=0&trackingId=M%2BbkbGEt%2F%2BTecH0dB7W85Q%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2026-12-25",
+      "salary": "",
+      "job_type": "",
+      "remote": false,
+      "tags": [],
+      "score": 96,
+      "match_reasons": [
+        "Saudi Arabia",
+        "Sales/BD (account manager)",
+        "Seniority (manager)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "Saudi Arabia",
+      "discovered_at": "2026-12-25T01:08:17+00:00",
+      "dedupe_key": "40a4e60db9ab01fcd76f",
+      "first_seen_at": "2026-12-25T01:08:40+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
+      "notified": true
+    },
     "0f53a8f3c65d28faeeb8": {
       "title": "Commercial Sales Manager",
       "company": "Palo Alto Networks",
@@ -262,7 +311,7 @@
       "discovered_at": "2026-12-24T20:48:13+00:00",
       "dedupe_key": "0f53a8f3c65d28faeeb8",
       "first_seen_at": "2026-12-24T20:48:43+00:00",
-      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": true
     },
     "52af72b1223d6c7e5f07": {
@@ -314,7 +363,7 @@
       "discovered_at": "2026-12-24T20:48:19+00:00",
       "dedupe_key": "adb62621ed4b6b940ad7",
       "first_seen_at": "2026-12-24T20:48:43+00:00",
-      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": true
     },
     "c6a12a3daa84449f6bba": {
@@ -366,7 +415,7 @@
       "discovered_at": "2026-12-24T15:00:20+00:00",
       "dedupe_key": "a999063028e581dc52a8",
       "first_seen_at": "2026-12-24T15:01:01+00:00",
-      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": true
     },
     "ebef73c365bd607d52e5": {
@@ -392,7 +441,7 @@
       "discovered_at": "2026-12-24T15:00:20+00:00",
       "dedupe_key": "ebef73c365bd607d52e5",
       "first_seen_at": "2026-12-24T15:01:01+00:00",
-      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": true
     },
     "e12d6a17d497d420c1ca": {
@@ -418,7 +467,7 @@
       "discovered_at": "2026-12-24T15:00:20+00:00",
       "dedupe_key": "e12d6a17d497d420c1ca",
       "first_seen_at": "2026-12-24T15:01:01+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": true
     },
     "05522f1b4611ccbf309a": {
@@ -470,7 +519,7 @@
       "discovered_at": "2026-12-24T15:00:24+00:00",
       "dedupe_key": "155262de0cd4ba75b555",
       "first_seen_at": "2026-12-24T15:01:01+00:00",
-      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": true
     },
     "c908992983091fc84ca4": {
@@ -548,7 +597,7 @@
       "discovered_at": "2026-12-24T15:00:27+00:00",
       "dedupe_key": "e9329c93a0b318394aa9",
       "first_seen_at": "2026-12-24T15:01:01+00:00",
-      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": true
     },
     "34ca8cdc7e1c04ff0732": {
@@ -626,7 +675,7 @@
       "discovered_at": "2026-12-24T07:08:29+00:00",
       "dedupe_key": "e00bce72cf2a6c7e6e35",
       "first_seen_at": "2026-12-24T07:09:00+00:00",
-      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": true
     },
     "ca1d55f7806e6810348c": {
@@ -652,7 +701,7 @@
       "discovered_at": "2026-12-24T07:08:29+00:00",
       "dedupe_key": "ca1d55f7806e6810348c",
       "first_seen_at": "2026-12-24T07:09:00+00:00",
-      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": true
     },
     "4fa8643df58388c30db5": {
@@ -1513,6 +1562,58 @@
       "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
+    "650a9dbb70a45ee7af4b": {
+      "title": "Senior Business Development Manager",
+      "company": "Insights KSA",
+      "location": "Riyadh, Saudi Arabia",
+      "url": "https://sa.linkedin.com/jobs/view/senior-business-development-manager-at-insights-ksa-4503884745?position=10&pageNum=0&trackingId=RWrbtFJIOobSFSer%2BwVFHA%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2026-12-24",
+      "salary": "",
+      "job_type": "",
+      "remote": false,
+      "tags": [],
+      "score": 91,
+      "match_reasons": [
+        "Saudi Arabia",
+        "Sales/BD (business development)",
+        "Seniority (manager)",
+        "Posted <3d ago"
+      ],
+      "region_bucket": "Saudi Arabia",
+      "discovered_at": "2026-12-25T01:08:10+00:00",
+      "dedupe_key": "650a9dbb70a45ee7af4b",
+      "first_seen_at": "2026-12-25T01:08:40+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
+      "notified": true
+    },
+    "8ff1c3dfe42a528a8a6e": {
+      "title": "Senior Business Development Specialist",
+      "company": "Confidential",
+      "location": "Riyadh, Saudi Arabia",
+      "url": "https://sa.linkedin.com/jobs/view/senior-business-development-specialist-at-confidential-4503897770?position=9&pageNum=0&trackingId=YrRDni4ChCKRnNdyTHh0Tg%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2026-12-24",
+      "salary": "",
+      "job_type": "",
+      "remote": false,
+      "tags": [],
+      "score": 91,
+      "match_reasons": [
+        "Saudi Arabia",
+        "Sales/BD (business development)",
+        "Seniority (senior)",
+        "Posted <3d ago"
+      ],
+      "region_bucket": "Saudi Arabia",
+      "discovered_at": "2026-12-25T01:08:17+00:00",
+      "dedupe_key": "8ff1c3dfe42a528a8a6e",
+      "first_seen_at": "2026-12-25T01:08:40+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
+      "notified": true
+    },
     "aa129eee6f83fc0da345": {
       "title": "Commercial Manager",
       "company": "Confidential",
@@ -1643,6 +1744,39 @@
       "last_seen_at": "2026-12-23T00:13:58+00:00",
       "notified": true
     },
+    "9f08b9b8b212acf72f53": {
+      "title": "Senior Marketing Manager",
+      "company": "Hire Hangar",
+      "location": "Argentina, Belize, Bolivia, Colombia, Dominican Republic, Egypt, Guatemala, Honduras, Mexico, Paraguay, Peru, Philippines, South Africa",
+      "url": "https://himalayas.app/companies/hire-hangar/jobs/senior-marketing-manager-2734673583",
+      "source": "himalayas",
+      "description": "Join Hire Hangar and work with fast-growing global companies while building a long-term career.",
+      "posted_at": "1798159799",
+      "salary": "1500–3000 USD monthly",
+      "job_type": "Contractor",
+      "remote": true,
+      "tags": [
+        "Marketing-Manager",
+        "Marketing-Management",
+        "Marketing",
+        "Marketing-Executive",
+        "Marketing"
+      ],
+      "score": 88,
+      "match_reasons": [
+        "Remote (MENA / Lebanon / EMEA)",
+        "Growth/Mkt (marketing)",
+        "Seniority (manager)",
+        "Salary listed",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "MENA / Lebanon Remote",
+      "discovered_at": "2026-12-25T01:08:30+00:00",
+      "dedupe_key": "9f08b9b8b212acf72f53",
+      "first_seen_at": "2026-12-25T01:08:40+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
+      "notified": true
+    },
     "8292875188bcad58a196": {
       "title": "Marketing & Development Manager",
       "company": "DRM Trading Group | مجموعة درم للتجارة",
@@ -1666,7 +1800,7 @@
       "discovered_at": "2026-12-24T15:00:30+00:00",
       "dedupe_key": "8292875188bcad58a196",
       "first_seen_at": "2026-12-24T15:01:01+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": true
     },
     "98623fba7ce925a17372": {
@@ -1692,7 +1826,7 @@
       "discovered_at": "2026-12-24T15:00:30+00:00",
       "dedupe_key": "98623fba7ce925a17372",
       "first_seen_at": "2026-12-24T15:01:01+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": true
     },
     "f0a3484439872a979b52": {
@@ -1718,7 +1852,7 @@
       "discovered_at": "2026-12-24T15:00:30+00:00",
       "dedupe_key": "f0a3484439872a979b52",
       "first_seen_at": "2026-12-24T15:01:01+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": true
     },
     "4904fbc32ae10c207d0e": {
@@ -1744,7 +1878,7 @@
       "discovered_at": "2026-12-24T15:00:30+00:00",
       "dedupe_key": "4904fbc32ae10c207d0e",
       "first_seen_at": "2026-12-24T15:01:01+00:00",
-      "last_seen_at": "2026-12-24T15:01:01+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": true
     },
     "438b040e4be6a8a5956a": {
@@ -2060,7 +2194,7 @@
       "discovered_at": "2026-12-24T20:48:16+00:00",
       "dedupe_key": "411c18f79088579c69d5",
       "first_seen_at": "2026-12-24T20:48:43+00:00",
-      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": true
     },
     "e5b10db144bb918ef962": {
@@ -2085,7 +2219,7 @@
       "discovered_at": "2026-12-24T20:48:19+00:00",
       "dedupe_key": "e5b10db144bb918ef962",
       "first_seen_at": "2026-12-24T20:48:43+00:00",
-      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": true
     },
     "538b5864bf5ed72ab5c2": {
@@ -2110,7 +2244,7 @@
       "discovered_at": "2026-12-24T15:00:20+00:00",
       "dedupe_key": "538b5864bf5ed72ab5c2",
       "first_seen_at": "2026-12-24T15:01:01+00:00",
-      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": false
     },
     "1c22d6b02b0fc8c802c6": {
@@ -2160,7 +2294,7 @@
       "discovered_at": "2026-12-24T07:08:36+00:00",
       "dedupe_key": "83bf300036ada3e71342",
       "first_seen_at": "2026-12-24T07:09:00+00:00",
-      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": true
     },
     "56de5ce820c22b22a290": {
@@ -2212,7 +2346,7 @@
       "discovered_at": "2026-12-23T20:06:55+00:00",
       "dedupe_key": "7e389f2efb1a21ec1c31",
       "first_seen_at": "2026-12-23T20:07:13+00:00",
-      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": true
     },
     "d3b23bee8e7118379a0c": {
@@ -2876,7 +3010,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "6c33f4bb0086100ffad6",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": false
     },
     "def5d36b086afd918823": {
@@ -3190,7 +3324,7 @@
       "discovered_at": "2026-12-22T20:11:26+00:00",
       "dedupe_key": "2b9af5858ffc6d50d157",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": false
     },
     "9eedcc726a3f78aa6fcc": {
@@ -3344,6 +3478,31 @@
       "first_seen_at": "2026-12-22T20:11:40+00:00",
       "last_seen_at": "2026-12-23T14:13:42+00:00",
       "notified": false
+    },
+    "c0a0a6b95cb1421cc754": {
+      "title": "Outdoor Sales Executive",
+      "company": "Zofeur",
+      "location": "Riyadh, Saudi Arabia",
+      "url": "https://sa.linkedin.com/jobs/view/outdoor-sales-executive-at-zofeur-4503896500?position=1&pageNum=0&trackingId=Rt2LD3aoTdX%2F9ge6JPif4A%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2026-12-24",
+      "salary": "",
+      "job_type": "",
+      "remote": false,
+      "tags": [],
+      "score": 79,
+      "match_reasons": [
+        "Saudi Arabia",
+        "Sales/BD (sales)",
+        "Posted <3d ago"
+      ],
+      "region_bucket": "Saudi Arabia",
+      "discovered_at": "2026-12-25T01:08:17+00:00",
+      "dedupe_key": "c0a0a6b95cb1421cc754",
+      "first_seen_at": "2026-12-25T01:08:40+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
+      "notified": true
     },
     "6be9a093005866a86ad2": {
       "title": "Embedded Devices Software Solution Sales - All Roles",
@@ -3758,7 +3917,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "0332b51c25a467dd9927",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": false
     },
     "56aabd0c32eb80ba6f2f": {
@@ -3785,7 +3944,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "56aabd0c32eb80ba6f2f",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": false
     },
     "3329e09c0f9147580e70": {
@@ -3812,7 +3971,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "3329e09c0f9147580e70",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": false
     },
     "7365bef3ffffa75a8bc7": {
@@ -3839,7 +3998,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "7365bef3ffffa75a8bc7",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": false
     },
     "8b6f315854a927f88457": {
@@ -3866,7 +4025,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "8b6f315854a927f88457",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": false
     },
     "050944c70d06a239a5d3": {
@@ -3893,7 +4052,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "050944c70d06a239a5d3",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": false
     },
     "1f9336e8a069ae12ec2f": {
@@ -3920,8 +4079,33 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "1f9336e8a069ae12ec2f",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": false
+    },
+    "ac2a59bc6582b0b4345d": {
+      "title": "AsstMgr-Marketing",
+      "company": "Marriott International",
+      "location": "Mecca, Makkah, Saudi Arabia",
+      "url": "https://sa.linkedin.com/jobs/view/asstmgr-marketing-at-marriott-international-4505210374?position=9&pageNum=0&trackingId=%2BKUA5l1Tz3VxURTuIgFFuw%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2026-12-24",
+      "salary": "",
+      "job_type": "",
+      "remote": false,
+      "tags": [],
+      "score": 71,
+      "match_reasons": [
+        "Saudi Arabia",
+        "Growth/Mkt (marketing)",
+        "Posted <3d ago"
+      ],
+      "region_bucket": "Saudi Arabia",
+      "discovered_at": "2026-12-25T01:08:20+00:00",
+      "dedupe_key": "ac2a59bc6582b0b4345d",
+      "first_seen_at": "2026-12-25T01:08:40+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
+      "notified": true
     },
     "b422a67a0a96882546a1": {
       "title": "Sales Development Representative (SDR) – Fintech",
@@ -3951,7 +4135,7 @@
       "discovered_at": "2026-12-24T15:00:42+00:00",
       "dedupe_key": "b422a67a0a96882546a1",
       "first_seen_at": "2026-12-24T15:01:01+00:00",
-      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": false
     },
     "4039812e3e787e489dbf": {
@@ -4062,7 +4246,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "a7b9a384e29715571f97",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": false
     },
     "edb3ac9479782a6e6287": {
@@ -4114,7 +4298,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "300a7b55ba91207b3344",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": false
     },
     "41a2485c8ec3879e3345": {
@@ -4202,7 +4386,7 @@
       "discovered_at": "2026-12-24T15:00:43+00:00",
       "dedupe_key": "353299df1ebccbaa9350",
       "first_seen_at": "2026-12-24T15:01:01+00:00",
-      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": false
     },
     "5f40f35c4f907d5280a4": {
@@ -4257,7 +4441,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "852f71f863d9207470ef",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": false
     },
     "3b274436cdb0075eada9": {
@@ -4289,7 +4473,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "3b274436cdb0075eada9",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": false
     },
     "f343467d7089d4bc4a0b": {
@@ -4403,7 +4587,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "8c6a9f980b63f0cd20c0",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": false
     },
     "94a10c50baa27da1342e": {
@@ -4430,7 +4614,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "94a10c50baa27da1342e",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": false
     },
     "018e74a505dd1a0125cc": {
@@ -4457,7 +4641,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "018e74a505dd1a0125cc",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": false
     },
     "c3ebac4fef93e509d197": {
@@ -4489,6 +4673,34 @@
       "first_seen_at": "2026-12-22T20:11:40+00:00",
       "last_seen_at": "2026-12-22T20:11:40+00:00",
       "notified": false
+    },
+    "51ca188407c395881224": {
+      "title": "Creative Director",
+      "company": "Lattice",
+      "location": "Worldwide",
+      "url": "https://remoteOK.com/remote-jobs/remote-creative-director-lattice-1139491",
+      "source": "remoteok",
+      "description": "This is Marketing at Lattice We're looking for a Creative Director to shape Lattice's creative vision and expression as we redefine business performance for a world of people and AI. You'll bring our strategy to life through distinctive brand identities, compelling storytelling, and exceptional creative experiences. You're equal parts creative visionary, storyteller, and hands-on builder, with a s...",
+      "posted_at": "2026-12-24T01:00:21+00:00",
+      "salary": "",
+      "job_type": "",
+      "remote": true,
+      "tags": [
+        "marketing"
+      ],
+      "score": 63,
+      "match_reasons": [
+        "Remote (Global / Anywhere)",
+        "Commercial tag match",
+        "Seniority (director)",
+        "Posted <3d ago"
+      ],
+      "region_bucket": "Global Remote",
+      "discovered_at": "2026-12-25T01:08:28+00:00",
+      "dedupe_key": "51ca188407c395881224",
+      "first_seen_at": "2026-12-25T01:08:40+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
+      "notified": true
     },
     "d5c5bb8aa014c7b20b8f": {
       "title": "Marketing Intern",
@@ -4545,7 +4757,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "77b40dc9b2b0f440d266",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": false
     },
     "2e88216835cf3d9e7c89": {
@@ -4758,7 +4970,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "f3ae598c35aa71fa78a8",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": false
     },
     "c1349301cc8ad02c7829": {
@@ -4862,7 +5074,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "6c7216d120dfb5351b9d",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": false
     },
     "a47818ef3866365abeb3": {
@@ -4888,7 +5100,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "a47818ef3866365abeb3",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": false
     },
     "9327ddb5e055efbfbcb8": {
@@ -4914,7 +5126,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "9327ddb5e055efbfbcb8",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": false
     },
     "53651428b9fccb41f26b": {
@@ -4940,7 +5152,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "53651428b9fccb41f26b",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": false
     },
     "4b5798ce98f44c192d3e": {
@@ -4966,7 +5178,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "4b5798ce98f44c192d3e",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": false
     },
     "08015a77206f45da8391": {
@@ -4992,7 +5204,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "08015a77206f45da8391",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": false
     },
     "77ee5708eba9130b8ba3": {
@@ -5018,7 +5230,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "77ee5708eba9130b8ba3",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": false
     },
     "b67a7fa403e7904af9c4": {
@@ -5044,7 +5256,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "b67a7fa403e7904af9c4",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": false
     },
     "3c998ec880d8cf42781e": {
@@ -5070,7 +5282,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "3c998ec880d8cf42781e",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": false
     },
     "9cad9f2684cee2cb4ad2": {
@@ -5096,7 +5308,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "9cad9f2684cee2cb4ad2",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": false
     },
     "31d8f5090b7f65ef911d": {
@@ -5177,7 +5389,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "3bb4ae718e6b0c7644c6",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": false
     },
     "b580b409fca22e1dbe06": {
@@ -5204,7 +5416,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "b580b409fca22e1dbe06",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": false
     },
     "33b8438824b661d58706": {
@@ -5231,7 +5443,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "33b8438824b661d58706",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": false
     },
     "729d2b9a17ab967bf3fa": {
@@ -5258,7 +5470,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "729d2b9a17ab967bf3fa",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": false
     },
     "adee9d92cb5cd9981de8": {
@@ -5291,7 +5503,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "adee9d92cb5cd9981de8",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": false
     },
     "43809d864dd8248505ea": {
@@ -5384,7 +5596,7 @@
       "discovered_at": "2026-12-24T20:48:29+00:00",
       "dedupe_key": "cb0f7e095375478fec53",
       "first_seen_at": "2026-12-24T20:48:43+00:00",
-      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": true
     },
     "51390780d5a49d82e4e5": {
@@ -5518,7 +5730,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "fdbb33590b570339caec",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": false
     },
     "e90d5f1ff30628d10fc4": {
@@ -5570,7 +5782,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "bc8909a347659da7c10d",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": false
     },
     "ee7bf966c37d8df4f8c5": {
@@ -5596,7 +5808,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "ee7bf966c37d8df4f8c5",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": false
     },
     "fbef70d6497a0f27042a": {
@@ -5622,7 +5834,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "fbef70d6497a0f27042a",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": false
     },
     "b24d5a7e9a2e659eb7ba": {
@@ -5652,7 +5864,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "b24d5a7e9a2e659eb7ba",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "last_seen_at": "2026-12-25T01:08:40+00:00",
       "notified": false
     }
   }

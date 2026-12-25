@@ -1,14 +1,15 @@
 # Saudi Arabia & Remote Sales Job Digest
 
-**Updated:** 2026-12-24 20:48 UTC  
-**Scanned:** 1648 listings across 10 sources  
-**Matched (tracked):** 205  
-**New this run:** 8  
-**Telegram alerts sent:** 8
+**Updated:** 2026-12-25 01:08 UTC  
+**Scanned:** 1650 listings across 10 sources  
+**Matched (tracked):** 212  
+**New this run:** 7  
+**Telegram alerts sent:** 7
 
 | Score | Bucket | Title | Company | Location | Source | Posted |
 |------:|--------|-------|---------|----------|--------|--------|
 | 100 | Saudi Arabia | [Cluster Director of Sales & Marketing](https://sa.linkedin.com/jobs/view/cluster-director-of-sales-marketing-at-hilton-4505423925?position=5&pageNum=0&trackingId=2hFFbcbGSPexnd4oI2g9JQ%3D%3D) | Hilton | Saudi Arabia | `linkedin` | 2026-12-22 |
+| 96 | Saudi Arabia | [Account Manager - Metrology - Saudi Arabia](https://sa.linkedin.com/jobs/view/account-manager-metrology-saudi-arabia-at-shining-3d-4446038390?position=10&pageNum=0&trackingId=M%2BbkbGEt%2F%2BTecH0dB7W85Q%3D%3D) | SHINING 3D | Saudi Arabia | `linkedin` | 2026-12-25 |
 | 96 | Saudi Arabia | [Commercial Sales Manager](https://sa.linkedin.com/jobs/view/commercial-sales-manager-at-palo-alto-networks-4423663606?position=10&pageNum=0&trackingId=PbqKJtiMDJ0RH0vIybf6SA%3D%3D) | Palo Alto Networks | Riyadh, Riyadh, Saudi Arabia | `linkedin` | 2026-12-24 |
 | 96 | Saudi Arabia | [Senior Business Development Specialist](https://sa.linkedin.com/jobs/view/senior-business-development-specialist-at-confidential-4503897770?position=4&pageNum=0&trackingId=ZokKUSS7tAUK07F4hXZPgw%3D%3D) | Confidential | Riyadh, Saudi Arabia | `linkedin` | 2026-12-24 |
 | 96 | Saudi Arabia | [Account Manager](https://sa.linkedin.com/jobs/view/account-manager-at-hilti-saudi-arabia-4499909428?position=9&pageNum=0&trackingId=5vc1CZ%2FiH7%2FZWkmqd2C42w%3D%3D) | Hilti Saudi Arabia | Riyadh, Riyadh, Saudi Arabia | `linkedin` | 2026-12-24 |
@@ -58,6 +59,8 @@
 | 92 | MENA / Lebanon Remote | [Sales Manager, New Business (Qatar & Lower Gulf)](https://qa.linkedin.com/jobs/view/sales-manager-new-business-qatar-lower-gulf-at-criteo-4481204793?position=8&pageNum=0&trackingId=mFgY8NQ%2BoMbWs91doR9FOQ%3D%3D) | Criteo | Doha, Doha, Qatar | `linkedin` | 2026-12-23 |
 | 92 | MENA / Lebanon Remote | [Partner Sales Manager - IHV Alliances](https://om.linkedin.com/jobs/view/partner-sales-manager-ihv-alliances-at-canonical-4487440878?position=4&pageNum=0&trackingId=p2IzZ51x6l3heONMf0TI6w%3D%3D) | Canonical | Muscat, Masqaţ, Oman | `linkedin` | 2026-12-22 |
 | 92 | MENA / Lebanon Remote | [Senior Sales Executive - Freight Forwarding](https://eg.linkedin.com/jobs/view/senior-sales-executive-freight-forwarding-at-hr-hired-4503160827?position=6&pageNum=0&trackingId=8rJZMMJXGrqLa6sDhxUQ2w%3D%3D) | HR Hired | Qesm 2nd Nasser City, Cairo, Egypt | `linkedin` | 2026-12-22 |
+| 91 | Saudi Arabia | [Senior Business Development Manager](https://sa.linkedin.com/jobs/view/senior-business-development-manager-at-insights-ksa-4503884745?position=10&pageNum=0&trackingId=RWrbtFJIOobSFSer%2BwVFHA%3D%3D) | Insights KSA | Riyadh, Saudi Arabia | `linkedin` | 2026-12-24 |
+| 91 | Saudi Arabia | [Senior Business Development Specialist](https://sa.linkedin.com/jobs/view/senior-business-development-specialist-at-confidential-4503897770?position=9&pageNum=0&trackingId=YrRDni4ChCKRnNdyTHh0Tg%3D%3D) | Confidential | Riyadh, Saudi Arabia | `linkedin` | 2026-12-24 |
 | 91 | Saudi Arabia | [Commercial Manager](https://sa.linkedin.com/jobs/view/commercial-manager-at-confidential-4503807376?position=2&pageNum=0&trackingId=E0feNoYTj1LuPsyGW0HERg%3D%3D) | Confidential | Riyadh, Saudi Arabia | `linkedin` | 2026-12-23 |
 | 91 | Saudi Arabia | [Commercial Manager](https://sa.linkedin.com/jobs/view/commercial-manager-at-confidential-4503807376?position=1&pageNum=0&trackingId=WcvB0X%2F9O6LwI3xNztt4fg%3D%3D) | Confidential | Riyadh, Saudi Arabia | `linkedin` | 2026-12-23 |
 | 91 | Saudi Arabia | [Junior Account Manager (Red Hat)](https://sa.linkedin.com/jobs/view/junior-account-manager-red-hat-at-ibm-4503806315?position=7&pageNum=0&trackingId=tnOXnkkTyxpAv7xRe%2BqCSw%3D%3D) | IBM | Riyadh, Riyadh, Saudi Arabia | `linkedin` | 2026-12-23 |
@@ -65,6 +68,3 @@
 | 91 | Saudi Arabia | [Business Development Manager](https://sa.linkedin.com/jobs/view/business-development-manager-at-ajnihat-alnajah-group-of-companies-4503508174?position=2&pageNum=0&trackingId=iHA66PfiNlelSWT%2FkZqClw%3D%3D) | Ajnihat Alnajah Group of Companies | Riyadh, Saudi Arabia | `linkedin` | 2026-12-22 |
 | 88 | Saudi Arabia | [Marketing & Development Manager](https://sa.linkedin.com/jobs/view/marketing-development-manager-at-drm-trading-group-%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9-%D8%AF%D8%B1%D9%85-%D9%84%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-4504211144?position=1&pageNum=0&trackingId=dyzQ8sOb9b%2BdJi18zfbgUQ%3D%3D) | DRM Trading Group \| مجموعة درم للتجارة | Riyadh, Saudi Arabia | `linkedin` | 2026-12-24 |
 | 88 | Saudi Arabia | [مدير التسويق](https://sa.linkedin.com/jobs/view/%D9%85%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%AA%D8%B3%D9%88%D9%8A%D9%82-at-halaaljazera-4487102203?position=2&pageNum=0&trackingId=2z0ygrHcvTEQ4bLOFzqqbA%3D%3D) | HalaAljazera | Buraydah, Al Qasim, Saudi Arabia | `linkedin` | 2026-12-24 |
-| 88 | Saudi Arabia | [Marketing and communication Manager](https://sa.linkedin.com/jobs/view/marketing-and-communication-manager-at-hilton-4497623862?position=3&pageNum=0&trackingId=3FPEezj48VukIF%2BCR2LfpQ%3D%3D) | Hilton | Jeddah, Makkah, Saudi Arabia | `linkedin` | 2026-12-24 |
-| 88 | Saudi Arabia | [Community Marketing Associate Manager](https://sa.linkedin.com/jobs/view/community-marketing-associate-manager-at-majid-al-futtaim-4504216333?position=10&pageNum=0&trackingId=8RnvhRjiaGoPbghT%2F0MPTA%3D%3D) | Majid Al Futtaim | Riyadh, Saudi Arabia | `linkedin` | 2026-12-24 |
-| 88 | Saudi Arabia | [Marketing Manager](https://sa.linkedin.com/jobs/view/marketing-manager-at-manga-productions-misk-foundation-4502820678?position=1&pageNum=0&trackingId=GROZgJxEBJRCrRdAYiPJJA%3D%3D) | Manga Productions (Misk Foundation) | Riyadh, Saudi Arabia | `linkedin` | 2026-12-22 |

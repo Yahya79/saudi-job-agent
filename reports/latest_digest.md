@@ -1,10 +1,10 @@
 # Saudi Arabia & Remote Sales Job Digest
 
-**Updated:** 2026-12-26 01:30 UTC  
-**Scanned:** 1645 listings across 10 sources  
+**Updated:** 2026-12-26 07:46 UTC  
+**Scanned:** 1640 listings across 10 sources  
 **Matched (tracked):** 250  
-**New this run:** 8  
-**Telegram alerts sent:** 8
+**New this run:** 6  
+**Telegram alerts sent:** 6
 
 | Score | Bucket | Title | Company | Location | Source | Posted |
 |------:|--------|-------|---------|----------|--------|--------|
@@ -60,6 +60,7 @@
 | 96 | Saudi Arabia | [Senior Sales Executive](https://sa.linkedin.com/jobs/view/senior-sales-executive-at-nucleus-software-4505416214?position=9&pageNum=0&trackingId=1aoYmAsJ%2FIqVOOt7%2FxBjlw%3D%3D) | Nucleus Software | Riyadh Region | `linkedin` | 2026-12-22 |
 | 96 | Saudi Arabia | [Commercial Manager](https://sa.linkedin.com/jobs/view/commercial-manager-at-hilton-4496396136?position=8&pageNum=0&trackingId=JNMl%2BQNDV%2BxwNKXFkw%2F2pw%3D%3D) | Hilton | Saudi Arabia | `linkedin` | 2026-12-22 |
 | 94 | Saudi Arabia | [Business Development & Marketing Specialist](https://sa.linkedin.com/jobs/view/business-development-marketing-specialist-at-fnrco-4506144603?position=7&pageNum=0&trackingId=TdbGfeuzSqwyQhNNR6V7dA%3D%3D) | FNRCO | Riyadh, Saudi Arabia | `linkedin` | 2026-12-24 |
+| 92 | MENA / Lebanon Remote | [Data Partnerships Manager (Remote)](https://ae.linkedin.com/jobs/view/data-partnerships-manager-remote-at-crewlia-4504977364?position=9&pageNum=0&trackingId=o3Ik3%2BCPSCRB9CqTguak9Q%3D%3D) | Crewlia | United Arab Emirates | `linkedin` | 2026-12-26 |
 | 92 | MENA / Lebanon Remote | [Business Development Manager](https://ae.linkedin.com/jobs/view/business-development-manager-at-mamo-4505238681?position=1&pageNum=0&trackingId=SVwAY3P4Jtn0LOMc%2BgeESA%3D%3D) | Mamo | Dubai, Dubai, United Arab Emirates | `linkedin` | 2026-12-25 |
 | 92 | MENA / Lebanon Remote | [Business Development Director](https://ae.linkedin.com/jobs/view/business-development-director-at-parsons-corporation-4490097348?position=6&pageNum=0&trackingId=7t%2Bkc97UYKLdsBEhQABkJw%3D%3D) | Parsons Corporation | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | `linkedin` | 2026-12-25 |
 | 92 | MENA / Lebanon Remote | [Sales Manager](https://ae.linkedin.com/jobs/view/sales-manager-at-airpack-international-fze-4505226998?position=9&pageNum=0&trackingId=0fmGPEykvH%2FHHQ7%2Fw%2F8%2FXQ%3D%3D) | Airpack International FZE | Dubai, Dubai, United Arab Emirates | `linkedin` | 2026-12-25 |
@@ -67,4 +68,3 @@
 | 92 | MENA / Lebanon Remote | [Assistant Manager - Direct Sales](https://om.linkedin.com/jobs/view/assistant-manager-direct-sales-at-oman-qatar-insurance-company-4503871881?position=1&pageNum=0&trackingId=jaSRqpskZweD%2B%2Ff%2B%2Bx%2BMeg%3D%3D) | Oman Qatar Insurance Company | Masqaţ, Oman | `linkedin` | 2026-12-24 |
 | 92 | MENA / Lebanon Remote | [Business Development Manager – Cybersecurity & IT Services](https://qa.linkedin.com/jobs/view/business-development-manager-%E2%80%93-cybersecurity-it-services-at-el-abb-holding-4505958041?position=10&pageNum=0&trackingId=NBNCvtTMBzym0MKIfmY8mw%3D%3D) | El Abb Holding | Doha, Qatar | `linkedin` | 2026-12-24 |
 | 92 | MENA / Lebanon Remote | [Business Development Manager, Autonomous Systems](https://ae.linkedin.com/jobs/view/business-development-manager-autonomous-systems-at-aspire-technology-4503826641?position=7&pageNum=0&trackingId=s7cK55GqJLc1hY4qEIcGwg%3D%3D) | Aspire Technology | Abu Dhabi Emirate, United Arab Emirates | `linkedin` | 2026-12-23 |
-| 92 | MENA / Lebanon Remote | [Business Development Manager](https://qa.linkedin.com/jobs/view/business-development-manager-at-global-helicopter-company-4503576786?position=6&pageNum=0&trackingId=Yqh0aihWVhlwDGHRyG5yeg%3D%3D) | Global Helicopter Company | Doha, Qatar | `linkedin` | 2026-12-23 |

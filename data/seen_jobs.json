@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T01:30:43+00:00",
-  "total_tracked": 259,
+  "updated_at": "2026-12-26T07:46:50+00:00",
+  "total_tracked": 265,
   "runs": [
     {
       "timestamp": "2026-12-22T20:11:40+00:00",
@@ -324,6 +324,29 @@
         "optional_apis": 0
       },
       "errors": []
+    },
+    {
+      "timestamp": "2026-12-26T07:46:50+00:00",
+      "fetched_total": 1640,
+      "matched_this_run": 59,
+      "new_matches": 6,
+      "alert_candidates": 6,
+      "telegram_sent": 6,
+      "telegram_configured": true,
+      "dry_run": false,
+      "sources": {
+        "linkedin": 49,
+        "remotive": 36,
+        "remoteok": 199,
+        "jobicy": 150,
+        "himalayas": 40,
+        "weworkremotely": 536,
+        "arbeitnow": 600,
+        "google_news_rss": 30,
+        "ats_boards": 0,
+        "optional_apis": 0
+      },
+      "errors": []
     }
   ],
   "jobs": {
@@ -404,7 +427,7 @@
       "discovered_at": "2026-12-25T15:36:30+00:00",
       "dedupe_key": "f37f8df670e2d8239fab",
       "first_seen_at": "2026-12-25T15:36:56+00:00",
-      "last_seen_at": "2026-12-26T01:30:43+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
       "notified": true
     },
     "8a4dde6f1502ede4fefb": {
@@ -456,7 +479,7 @@
       "discovered_at": "2026-12-25T15:36:16+00:00",
       "dedupe_key": "7ade8c770490dbeadc64",
       "first_seen_at": "2026-12-25T15:36:56+00:00",
-      "last_seen_at": "2026-12-26T01:30:43+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
       "notified": true
     },
     "994e8dd49e877dbb3c34": {
@@ -482,7 +505,7 @@
       "discovered_at": "2026-12-25T15:36:16+00:00",
       "dedupe_key": "994e8dd49e877dbb3c34",
       "first_seen_at": "2026-12-25T15:36:56+00:00",
-      "last_seen_at": "2026-12-26T01:30:43+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
       "notified": true
     },
     "26ade5fe68db8476f52e": {
@@ -508,7 +531,7 @@
       "discovered_at": "2026-12-25T15:36:20+00:00",
       "dedupe_key": "26ade5fe68db8476f52e",
       "first_seen_at": "2026-12-25T15:36:56+00:00",
-      "last_seen_at": "2026-12-26T01:30:43+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
       "notified": true
     },
     "55af9194d29cb257cd08": {
@@ -534,7 +557,7 @@
       "discovered_at": "2026-12-25T15:36:23+00:00",
       "dedupe_key": "55af9194d29cb257cd08",
       "first_seen_at": "2026-12-25T15:36:56+00:00",
-      "last_seen_at": "2026-12-26T01:30:43+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
       "notified": true
     },
     "32a331eb163148c8b255": {
@@ -560,7 +583,7 @@
       "discovered_at": "2026-12-25T15:36:23+00:00",
       "dedupe_key": "32a331eb163148c8b255",
       "first_seen_at": "2026-12-25T15:36:56+00:00",
-      "last_seen_at": "2026-12-26T01:30:43+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
       "notified": true
     },
     "40a4e60db9ab01fcd76f": {
@@ -820,7 +843,7 @@
       "discovered_at": "2026-12-24T15:00:24+00:00",
       "dedupe_key": "155262de0cd4ba75b555",
       "first_seen_at": "2026-12-24T15:01:01+00:00",
-      "last_seen_at": "2026-12-26T01:30:43+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
       "notified": true
     },
     "c908992983091fc84ca4": {
@@ -1681,6 +1704,32 @@
       "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": true
     },
+    "81eb599ca5b65f66ac94": {
+      "title": "Data Partnerships Manager (Remote)",
+      "company": "Crewlia",
+      "location": "United Arab Emirates",
+      "url": "https://ae.linkedin.com/jobs/view/data-partnerships-manager-remote-at-crewlia-4504977364?position=9&pageNum=0&trackingId=o3Ik3%2BCPSCRB9CqTguak9Q%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2026-12-26",
+      "salary": "",
+      "job_type": "",
+      "remote": true,
+      "tags": [],
+      "score": 92,
+      "match_reasons": [
+        "Remote (MENA / Lebanon / EMEA)",
+        "Sales/BD (partnerships)",
+        "Seniority (manager)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "MENA / Lebanon Remote",
+      "discovered_at": "2026-12-26T07:46:34+00:00",
+      "dedupe_key": "81eb599ca5b65f66ac94",
+      "first_seen_at": "2026-12-26T07:46:50+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
+      "notified": true
+    },
     "b9ef7d4fafd5ef871ec2": {
       "title": "Business Development Manager",
       "company": "Mamo",
@@ -1730,7 +1779,7 @@
       "discovered_at": "2026-12-25T15:36:30+00:00",
       "dedupe_key": "39331abc08afba2c953d",
       "first_seen_at": "2026-12-25T15:36:56+00:00",
-      "last_seen_at": "2026-12-26T01:30:43+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
       "notified": true
     },
     "5f9ea473b49f82c3b281": {
@@ -2302,7 +2351,7 @@
       "discovered_at": "2026-12-25T15:36:27+00:00",
       "dedupe_key": "deeba6fb2140604397ef",
       "first_seen_at": "2026-12-25T15:36:56+00:00",
-      "last_seen_at": "2026-12-26T01:30:43+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
       "notified": true
     },
     "316026dcf34b50203080": {
@@ -2328,7 +2377,7 @@
       "discovered_at": "2026-12-25T15:36:27+00:00",
       "dedupe_key": "316026dcf34b50203080",
       "first_seen_at": "2026-12-25T15:36:56+00:00",
-      "last_seen_at": "2026-12-25T21:10:51+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
       "notified": true
     },
     "9f08b9b8b212acf72f53": {
@@ -2621,7 +2670,7 @@
       "discovered_at": "2026-12-26T01:30:26+00:00",
       "dedupe_key": "ad21d78be66811445939",
       "first_seen_at": "2026-12-26T01:30:43+00:00",
-      "last_seen_at": "2026-12-26T01:30:43+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
       "notified": true
     },
     "f6e78286fc5419862855": {
@@ -2886,7 +2935,7 @@
       "discovered_at": "2026-12-25T15:36:20+00:00",
       "dedupe_key": "563adfb134110f963df8",
       "first_seen_at": "2026-12-25T15:36:56+00:00",
-      "last_seen_at": "2026-12-26T01:30:43+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
       "notified": false
     },
     "0c3cbf32f5baef922ab6": {
@@ -2911,7 +2960,7 @@
       "discovered_at": "2026-12-25T15:36:23+00:00",
       "dedupe_key": "0c3cbf32f5baef922ab6",
       "first_seen_at": "2026-12-25T15:36:56+00:00",
-      "last_seen_at": "2026-12-26T01:30:43+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
       "notified": false
     },
     "009a9dbc130f84687367": {
@@ -3163,7 +3212,7 @@
       "discovered_at": "2026-12-23T20:06:55+00:00",
       "dedupe_key": "7e389f2efb1a21ec1c31",
       "first_seen_at": "2026-12-23T20:07:13+00:00",
-      "last_seen_at": "2026-12-26T01:30:43+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
       "notified": true
     },
     "d3b23bee8e7118379a0c": {
@@ -3797,7 +3846,7 @@
       "discovered_at": "2026-12-25T21:10:48+00:00",
       "dedupe_key": "a0a79d7589b9498d3b81",
       "first_seen_at": "2026-12-25T21:10:51+00:00",
-      "last_seen_at": "2026-12-26T01:30:43+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
       "notified": true
     },
     "745e0670ae5bfc7041b4": {
@@ -3881,7 +3930,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "6c33f4bb0086100ffad6",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-26T01:30:43+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
       "notified": false
     },
     "def5d36b086afd918823": {
@@ -3934,6 +3983,58 @@
       "dedupe_key": "30989514b0f2c31fa86b",
       "first_seen_at": "2026-12-23T06:25:54+00:00",
       "last_seen_at": "2026-12-23T06:25:54+00:00",
+      "notified": true
+    },
+    "18dd5ee1cfb9d8d4a591": {
+      "title": "Enterprise Account Executive",
+      "company": "Kong Inc.",
+      "location": "UAE",
+      "url": "https://jobicy.com/jobs/171728-enterprise-account-executive-59",
+      "source": "jobicy",
+      "description": "Help the world move AI. At Kong, we're building the connectivity layer that brings AI, APIs, and applications together. Our work helps organizations innovate faster, more securely, and more efficiently. We're looking for people who think boldly, lead with purpose, and want to make an impact. If you're ready to take on meaningful challenges, do…",
+      "posted_at": "2026-12-26T04:20:56+00:00",
+      "salary": "",
+      "job_type": "Full-Time",
+      "remote": true,
+      "tags": [
+        "Sales"
+      ],
+      "score": 80,
+      "match_reasons": [
+        "Remote (MENA / Lebanon / EMEA)",
+        "Sales/BD (account executive)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "MENA / Lebanon Remote",
+      "discovered_at": "2026-12-26T07:46:40+00:00",
+      "dedupe_key": "18dd5ee1cfb9d8d4a591",
+      "first_seen_at": "2026-12-26T07:46:50+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
+      "notified": true
+    },
+    "c9bec36e099fa291149a": {
+      "title": "Female Sales Executive F/B",
+      "company": "White Roastery",
+      "location": "Kuwait City, Al Asimah, Kuwait",
+      "url": "https://kw.linkedin.com/jobs/view/female-sales-executive-f-b-at-white-roastery-4504280938?position=7&pageNum=0&trackingId=18mm5z%2FqWbau0xM3RFargw%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2026-12-26",
+      "salary": "",
+      "job_type": "",
+      "remote": true,
+      "tags": [],
+      "score": 80,
+      "match_reasons": [
+        "Remote (MENA / Lebanon / EMEA)",
+        "Sales/BD (sales)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "MENA / Lebanon Remote",
+      "discovered_at": "2026-12-26T07:46:34+00:00",
+      "dedupe_key": "c9bec36e099fa291149a",
+      "first_seen_at": "2026-12-26T07:46:50+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
       "notified": true
     },
     "0ff8fa6f613eb7d2d96f": {
@@ -4299,7 +4400,7 @@
       "discovered_at": "2026-12-22T20:11:26+00:00",
       "dedupe_key": "2b9af5858ffc6d50d157",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-26T01:30:43+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
       "notified": false
     },
     "9eedcc726a3f78aa6fcc": {
@@ -4476,7 +4577,7 @@
       "discovered_at": "2026-12-26T01:30:19+00:00",
       "dedupe_key": "dfc5e9d55f2ae66473ed",
       "first_seen_at": "2026-12-26T01:30:43+00:00",
-      "last_seen_at": "2026-12-26T01:30:43+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
       "notified": true
     },
     "c0a0a6b95cb1421cc754": {
@@ -4629,6 +4730,31 @@
       "first_seen_at": "2026-12-22T20:11:40+00:00",
       "last_seen_at": "2026-12-23T14:13:42+00:00",
       "notified": false
+    },
+    "8e490859c19ad70f3ae9": {
+      "title": "Business Development Specialist",
+      "company": "RAQEB | Customer Experience Platform",
+      "location": "Cairo, Cairo, Egypt",
+      "url": "https://eg.linkedin.com/jobs/view/business-development-specialist-at-raqeb-customer-experience-platform-4504282090?position=10&pageNum=0&trackingId=C28wZbtQhnhRUzJuBwVX%2Bw%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2026-12-25",
+      "salary": "",
+      "job_type": "",
+      "remote": true,
+      "tags": [],
+      "score": 75,
+      "match_reasons": [
+        "Remote (MENA / Lebanon / EMEA)",
+        "Sales/BD (business development)",
+        "Posted <3d ago"
+      ],
+      "region_bucket": "MENA / Lebanon Remote",
+      "discovered_at": "2026-12-26T07:46:34+00:00",
+      "dedupe_key": "8e490859c19ad70f3ae9",
+      "first_seen_at": "2026-12-26T07:46:50+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
+      "notified": true
     },
     "1e80ac6f1369fb79440c": {
       "title": "Sales Executive – B2B & B2C (Travel)",
@@ -4880,7 +5006,7 @@
       "discovered_at": "2026-12-25T07:57:02+00:00",
       "dedupe_key": "0e71ce318e93656776af",
       "first_seen_at": "2026-12-25T07:57:20+00:00",
-      "last_seen_at": "2026-12-26T01:30:43+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
       "notified": true
     },
     "2ceefd7fe83603ba93c5": {
@@ -5070,7 +5196,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "0332b51c25a467dd9927",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-26T01:30:43+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
       "notified": false
     },
     "56aabd0c32eb80ba6f2f": {
@@ -5097,7 +5223,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "56aabd0c32eb80ba6f2f",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-26T01:30:43+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
       "notified": false
     },
     "3329e09c0f9147580e70": {
@@ -5124,7 +5250,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "3329e09c0f9147580e70",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-26T01:30:43+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
       "notified": false
     },
     "7365bef3ffffa75a8bc7": {
@@ -5151,7 +5277,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "7365bef3ffffa75a8bc7",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-26T01:30:43+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
       "notified": false
     },
     "8b6f315854a927f88457": {
@@ -5178,7 +5304,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "8b6f315854a927f88457",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-26T01:30:43+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
       "notified": false
     },
     "050944c70d06a239a5d3": {
@@ -5260,6 +5386,34 @@
       "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": true
     },
+    "16426565e3f0b803deeb": {
+      "title": "Account Executive, Commercial - Public Accounts",
+      "company": "veeamsoftware",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/veeamsoftware/remote-account-executive-commercial-public-accounts-330483",
+      "source": "arbeitnow",
+      "description": "Veeam is the Data and AI Trust Company, specializing in helping organizations ensure their data and AI are fully understood, secured, and resilient to enable the acceleration of safe AI at scale. As the market leader in both data resilience and data security posture management, Veeam is built for the convergence of identity, data, security, and AI risk. Headquartered in Seattle with offices in mor...",
+      "posted_at": "1798257319",
+      "salary": "",
+      "job_type": "",
+      "remote": true,
+      "tags": [
+        "Field Sales",
+        "Central 1000030"
+      ],
+      "score": 70,
+      "match_reasons": [
+        "Remote (Global / Anywhere)",
+        "Sales/BD (account executive)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "Global Remote",
+      "discovered_at": "2026-12-26T07:46:41+00:00",
+      "dedupe_key": "16426565e3f0b803deeb",
+      "first_seen_at": "2026-12-26T07:46:50+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
+      "notified": true
+    },
     "39a628b899c3d687b865": {
       "title": "Strategic Pursuits Account Executive, DACH",
       "company": "gitlab",
@@ -5284,7 +5438,7 @@
       "discovered_at": "2026-12-26T01:30:32+00:00",
       "dedupe_key": "39a628b899c3d687b865",
       "first_seen_at": "2026-12-26T01:30:43+00:00",
-      "last_seen_at": "2026-12-26T01:30:43+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
       "notified": true
     },
     "ff324d2fa2056135ff8b": {
@@ -5311,7 +5465,7 @@
       "discovered_at": "2026-12-26T01:30:32+00:00",
       "dedupe_key": "ff324d2fa2056135ff8b",
       "first_seen_at": "2026-12-26T01:30:43+00:00",
-      "last_seen_at": "2026-12-26T01:30:43+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
       "notified": true
     },
     "a4ddb9797fdd317074a0": {
@@ -5338,7 +5492,7 @@
       "discovered_at": "2026-12-25T15:36:36+00:00",
       "dedupe_key": "a4ddb9797fdd317074a0",
       "first_seen_at": "2026-12-25T15:36:56+00:00",
-      "last_seen_at": "2026-12-26T01:30:43+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
       "notified": false
     },
     "b422a67a0a96882546a1": {
@@ -5369,7 +5523,7 @@
       "discovered_at": "2026-12-24T15:00:42+00:00",
       "dedupe_key": "b422a67a0a96882546a1",
       "first_seen_at": "2026-12-24T15:01:01+00:00",
-      "last_seen_at": "2026-12-26T01:30:43+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
       "notified": false
     },
     "4039812e3e787e489dbf": {
@@ -5480,7 +5634,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "a7b9a384e29715571f97",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-26T01:30:43+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
       "notified": false
     },
     "edb3ac9479782a6e6287": {
@@ -5532,7 +5686,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "300a7b55ba91207b3344",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-26T01:30:43+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
       "notified": false
     },
     "41a2485c8ec3879e3345": {
@@ -5587,7 +5741,7 @@
       "discovered_at": "2026-12-25T07:56:59+00:00",
       "dedupe_key": "a51eca9c9b5bed333de8",
       "first_seen_at": "2026-12-25T07:57:20+00:00",
-      "last_seen_at": "2026-12-26T01:30:43+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
       "notified": true
     },
     "ac8cb7dcbdab48fb0f59": {
@@ -5703,7 +5857,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "852f71f863d9207470ef",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-26T01:30:43+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
       "notified": false
     },
     "3b274436cdb0075eada9": {
@@ -5735,7 +5889,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "3b274436cdb0075eada9",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-26T01:30:43+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
       "notified": false
     },
     "98ac4e23e84021e41367": {
@@ -5880,7 +6034,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "8c6a9f980b63f0cd20c0",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-26T01:30:43+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
       "notified": false
     },
     "94a10c50baa27da1342e": {
@@ -5907,7 +6061,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "94a10c50baa27da1342e",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-26T01:30:43+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
       "notified": false
     },
     "018e74a505dd1a0125cc": {
@@ -5992,7 +6146,7 @@
       "discovered_at": "2026-12-25T01:08:28+00:00",
       "dedupe_key": "51ca188407c395881224",
       "first_seen_at": "2026-12-25T01:08:40+00:00",
-      "last_seen_at": "2026-12-26T01:30:43+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
       "notified": true
     },
     "d5c5bb8aa014c7b20b8f": {
@@ -6050,7 +6204,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "77b40dc9b2b0f440d266",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-26T01:30:43+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
       "notified": false
     },
     "2bd078d1bc70f5fa89df": {
@@ -6078,7 +6232,7 @@
       "discovered_at": "2026-12-26T01:30:32+00:00",
       "dedupe_key": "2bd078d1bc70f5fa89df",
       "first_seen_at": "2026-12-26T01:30:43+00:00",
-      "last_seen_at": "2026-12-26T01:30:43+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
       "notified": true
     },
     "2e88216835cf3d9e7c89": {
@@ -6291,7 +6445,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "f3ae598c35aa71fa78a8",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-26T01:30:43+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
       "notified": false
     },
     "c1349301cc8ad02c7829": {
@@ -6395,7 +6549,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "6c7216d120dfb5351b9d",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-26T01:30:43+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
       "notified": false
     },
     "a47818ef3866365abeb3": {
@@ -6421,7 +6575,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "a47818ef3866365abeb3",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-26T01:30:43+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
       "notified": false
     },
     "9327ddb5e055efbfbcb8": {
@@ -6447,7 +6601,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "9327ddb5e055efbfbcb8",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-26T01:30:43+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
       "notified": false
     },
     "53651428b9fccb41f26b": {
@@ -6473,7 +6627,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "53651428b9fccb41f26b",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-26T01:30:43+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
       "notified": false
     },
     "4b5798ce98f44c192d3e": {
@@ -6499,7 +6653,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "4b5798ce98f44c192d3e",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-26T01:30:43+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
       "notified": false
     },
     "08015a77206f45da8391": {
@@ -6710,7 +6864,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "3bb4ae718e6b0c7644c6",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-26T01:30:43+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
       "notified": false
     },
     "b580b409fca22e1dbe06": {
@@ -6737,7 +6891,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "b580b409fca22e1dbe06",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-26T01:30:43+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
       "notified": false
     },
     "33b8438824b661d58706": {
@@ -6764,7 +6918,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "33b8438824b661d58706",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-26T01:30:43+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
       "notified": false
     },
     "729d2b9a17ab967bf3fa": {
@@ -6791,7 +6945,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "729d2b9a17ab967bf3fa",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-26T01:30:43+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
       "notified": false
     },
     "adee9d92cb5cd9981de8": {
@@ -6824,8 +6978,35 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "adee9d92cb5cd9981de8",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-26T01:30:43+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
       "notified": false
+    },
+    "8e73b2b9c5a506d3b148": {
+      "title": "AI Process Forward Deployed Engineer",
+      "company": "Camunda",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-ai-process-forward-deployed-engineer-62163",
+      "source": "arbeitnow",
+      "description": "Camunda is the enterprise platform for agentic orchestration , enabling organizations to coordinate AI agents, people, and systems across complex, end-to-end business processes. With built-in governance, auditability, and human oversight, Camunda gives enterprises the control they need to move AI from pilots to production — safely and at scale. Trusted by over 700 organizations worldwide , includi...",
+      "posted_at": "1798256420",
+      "salary": "",
+      "job_type": "Full Time",
+      "remote": true,
+      "tags": [
+        "Sales"
+      ],
+      "score": 56,
+      "match_reasons": [
+        "Remote (Global / Anywhere)",
+        "Commercial tag match",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "Global Remote",
+      "discovered_at": "2026-12-26T07:46:41+00:00",
+      "dedupe_key": "8e73b2b9c5a506d3b148",
+      "first_seen_at": "2026-12-26T07:46:50+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
+      "notified": true
     },
     "43809d864dd8248505ea": {
       "title": "Social Media Management Intern",
@@ -6917,7 +7098,7 @@
       "discovered_at": "2026-12-24T20:48:29+00:00",
       "dedupe_key": "cb0f7e095375478fec53",
       "first_seen_at": "2026-12-24T20:48:43+00:00",
-      "last_seen_at": "2026-12-26T01:30:43+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
       "notified": true
     },
     "51390780d5a49d82e4e5": {
@@ -7051,7 +7232,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "fdbb33590b570339caec",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-26T01:30:43+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
       "notified": false
     },
     "e90d5f1ff30628d10fc4": {
@@ -7155,7 +7336,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "fbef70d6497a0f27042a",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-26T01:30:43+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
       "notified": false
     },
     "b24d5a7e9a2e659eb7ba": {
@@ -7185,7 +7366,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "b24d5a7e9a2e659eb7ba",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-26T01:30:43+00:00",
+      "last_seen_at": "2026-12-26T07:46:50+00:00",
       "notified": false
     }
   }

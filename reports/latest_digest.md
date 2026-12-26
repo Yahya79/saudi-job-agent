@@ -1,16 +1,19 @@
 # Saudi Arabia & Remote Sales Job Digest
 
-**Updated:** 2026-12-26 07:46 UTC  
-**Scanned:** 1640 listings across 10 sources  
+**Updated:** 2026-12-26 14:45 UTC  
+**Scanned:** 1632 listings across 10 sources  
 **Matched (tracked):** 250  
-**New this run:** 6  
-**Telegram alerts sent:** 6
+**New this run:** 16  
+**Telegram alerts sent:** 15
 
 | Score | Bucket | Title | Company | Location | Source | Posted |
 |------:|--------|-------|---------|----------|--------|--------|
 | 100 | Saudi Arabia | [Sales Marketing Manager](https://sa.linkedin.com/jobs/view/sales-marketing-manager-at-agilegrid-solutions-4506339203?position=5&pageNum=0&trackingId=uCzw1n%2B8EM2anJRz4TxJ7g%3D%3D) | AgileGrid Solutions | Saudi Arabia | `linkedin` | 2026-12-25 |
 | 100 | Saudi Arabia | [Cluster Director of Sales & Marketing](https://sa.linkedin.com/jobs/view/cluster-director-of-sales-marketing-at-hilton-4505423925?position=5&pageNum=0&trackingId=2hFFbcbGSPexnd4oI2g9JQ%3D%3D) | Hilton | Saudi Arabia | `linkedin` | 2026-12-22 |
+| 98 | Saudi Arabia | [Business Development Manager](https://sa.linkedin.com/jobs/view/business-development-manager-at-hellence-4504294779?position=8&pageNum=0&trackingId=J%2F4DNugTPBD6Zx3XSnhS3A%3D%3D) | HELLENCE | Jiddah, Makkah, Saudi Arabia | `linkedin` | 2026-12-26 |
 | 98 | Saudi Arabia | [Senior Business Development Representative](https://sa.linkedin.com/jobs/view/senior-business-development-representative-at-kafaratplus-%D9%83%D9%81%D8%B1%D8%A7%D8%AA-%D8%A8%D9%84%D8%B3-4504267158?position=7&pageNum=0&trackingId=GuFv%2FhzyczZ%2FOrCT0kQC6w%3D%3D) | Kafaratplus \| كفرات بلس | Riyadh, Riyadh, Saudi Arabia | `linkedin` | 2026-12-25 |
+| 96 | Saudi Arabia | [Vice President of Sales - KSA](https://sa.linkedin.com/jobs/view/vice-president-of-sales-ksa-at-cognition-4428502119?position=4&pageNum=0&trackingId=CG127bNnm6fpVujfzfUuCw%3D%3D) | Cognition | Riyadh, Riyadh, Saudi Arabia | `linkedin` | 2026-12-26 |
+| 96 | Saudi Arabia | [Senior Account Executive, LE, GTS](https://sa.linkedin.com/jobs/view/senior-account-executive-le-gts-at-gartner-4408956656?position=10&pageNum=0&trackingId=ZxohaQkKYNBk7%2Fmqnwv20A%3D%3D) | Gartner | Riyadh, Riyadh, Saudi Arabia | `linkedin` | 2026-12-26 |
 | 96 | Saudi Arabia | [Female- Area Sales Manager](https://sa.linkedin.com/jobs/view/female-area-sales-manager-at-apparel-group-4443263860?position=1&pageNum=0&trackingId=fPNwRATVGCz6QUiysOeLlw%3D%3D) | Apparel Group | Saudi Arabia | `linkedin` | 2026-12-25 |
 | 96 | Saudi Arabia | [Senior Solution Sales Expert - HCM/SuccessFactors](https://sa.linkedin.com/jobs/view/senior-solution-sales-expert-hcm-successfactors-at-sap-4472939528?position=7&pageNum=0&trackingId=vVXaMCt%2F3UKwRu5ToG9EAA%3D%3D) | SAP | Riyadh, Riyadh, Saudi Arabia | `linkedin` | 2026-12-25 |
 | 96 | Saudi Arabia | [Key Account Manager](https://sa.linkedin.com/jobs/view/key-account-manager-at-signify-4482461461?position=9&pageNum=0&trackingId=8G3fZ6nwI3w6%2BSJTdyCyYA%3D%3D) | Signify | Riyadh, Riyadh, Saudi Arabia | `linkedin` | 2026-12-25 |
@@ -59,12 +62,9 @@
 | 96 | Saudi Arabia | [Major Account Manager](https://sa.linkedin.com/jobs/view/major-account-manager-at-arista-networks-4504482453?position=8&pageNum=0&trackingId=fr8R7hQ%2FAKtSuQ2GkVfnMA%3D%3D) | Arista Networks | Riyadh, Riyadh, Saudi Arabia | `linkedin` | 2026-12-22 |
 | 96 | Saudi Arabia | [Senior Sales Executive](https://sa.linkedin.com/jobs/view/senior-sales-executive-at-nucleus-software-4505416214?position=9&pageNum=0&trackingId=1aoYmAsJ%2FIqVOOt7%2FxBjlw%3D%3D) | Nucleus Software | Riyadh Region | `linkedin` | 2026-12-22 |
 | 96 | Saudi Arabia | [Commercial Manager](https://sa.linkedin.com/jobs/view/commercial-manager-at-hilton-4496396136?position=8&pageNum=0&trackingId=JNMl%2BQNDV%2BxwNKXFkw%2F2pw%3D%3D) | Hilton | Saudi Arabia | `linkedin` | 2026-12-22 |
+| 94 | Saudi Arabia | [Marketing & Sales Consultant](https://sa.linkedin.com/jobs/view/marketing-sales-consultant-at-ideolux-4505270975?position=2&pageNum=0&trackingId=i0phq10134W2XZb4gh9XEg%3D%3D) | Ideolux | Riyadh, Riyadh, Saudi Arabia | `linkedin` | 2026-12-26 |
 | 94 | Saudi Arabia | [Business Development & Marketing Specialist](https://sa.linkedin.com/jobs/view/business-development-marketing-specialist-at-fnrco-4506144603?position=7&pageNum=0&trackingId=TdbGfeuzSqwyQhNNR6V7dA%3D%3D) | FNRCO | Riyadh, Saudi Arabia | `linkedin` | 2026-12-24 |
+| 92 | MENA / Lebanon Remote | [Area Sales Manager- Muscat, Oman](https://om.linkedin.com/jobs/view/area-sales-manager-muscat-oman-at-siemens-4481102447?position=6&pageNum=0&trackingId=GiEVvlFDQhSxzllIqoTq3Q%3D%3D) | Siemens | Muscat, Masqaţ, Oman | `linkedin` | 2026-12-26 |
+| 92 | MENA / Lebanon Remote | [Sales Account Manager-6th of October](https://eg.linkedin.com/jobs/view/sales-account-manager-6th-of-october-at-dubizzle-egypt-4498517623?position=9&pageNum=0&trackingId=kol3xM3O35Jf7qYbgc1yeA%3D%3D) | dubizzle Egypt | Cairo, Cairo, Egypt | `linkedin` | 2026-12-26 |
 | 92 | MENA / Lebanon Remote | [Data Partnerships Manager (Remote)](https://ae.linkedin.com/jobs/view/data-partnerships-manager-remote-at-crewlia-4504977364?position=9&pageNum=0&trackingId=o3Ik3%2BCPSCRB9CqTguak9Q%3D%3D) | Crewlia | United Arab Emirates | `linkedin` | 2026-12-26 |
 | 92 | MENA / Lebanon Remote | [Business Development Manager](https://ae.linkedin.com/jobs/view/business-development-manager-at-mamo-4505238681?position=1&pageNum=0&trackingId=SVwAY3P4Jtn0LOMc%2BgeESA%3D%3D) | Mamo | Dubai, Dubai, United Arab Emirates | `linkedin` | 2026-12-25 |
-| 92 | MENA / Lebanon Remote | [Business Development Director](https://ae.linkedin.com/jobs/view/business-development-director-at-parsons-corporation-4490097348?position=6&pageNum=0&trackingId=7t%2Bkc97UYKLdsBEhQABkJw%3D%3D) | Parsons Corporation | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | `linkedin` | 2026-12-25 |
-| 92 | MENA / Lebanon Remote | [Sales Manager](https://ae.linkedin.com/jobs/view/sales-manager-at-airpack-international-fze-4505226998?position=9&pageNum=0&trackingId=0fmGPEykvH%2FHHQ7%2Fw%2F8%2FXQ%3D%3D) | Airpack International FZE | Dubai, Dubai, United Arab Emirates | `linkedin` | 2026-12-25 |
-| 92 | MENA / Lebanon Remote | [Business Development Manager](https://ae.linkedin.com/jobs/view/business-development-manager-at-adwc-group-4504260112?position=8&pageNum=0&trackingId=fmEFM0Y8PNtlVtBl64m94g%3D%3D) | Adwc Group | Dubai, Dubai, United Arab Emirates | `linkedin` | 2026-12-25 |
-| 92 | MENA / Lebanon Remote | [Assistant Manager - Direct Sales](https://om.linkedin.com/jobs/view/assistant-manager-direct-sales-at-oman-qatar-insurance-company-4503871881?position=1&pageNum=0&trackingId=jaSRqpskZweD%2B%2Ff%2B%2Bx%2BMeg%3D%3D) | Oman Qatar Insurance Company | Masqaţ, Oman | `linkedin` | 2026-12-24 |
-| 92 | MENA / Lebanon Remote | [Business Development Manager – Cybersecurity & IT Services](https://qa.linkedin.com/jobs/view/business-development-manager-%E2%80%93-cybersecurity-it-services-at-el-abb-holding-4505958041?position=10&pageNum=0&trackingId=NBNCvtTMBzym0MKIfmY8mw%3D%3D) | El Abb Holding | Doha, Qatar | `linkedin` | 2026-12-24 |
-| 92 | MENA / Lebanon Remote | [Business Development Manager, Autonomous Systems](https://ae.linkedin.com/jobs/view/business-development-manager-autonomous-systems-at-aspire-technology-4503826641?position=7&pageNum=0&trackingId=s7cK55GqJLc1hY4qEIcGwg%3D%3D) | Aspire Technology | Abu Dhabi Emirate, United Arab Emirates | `linkedin` | 2026-12-23 |

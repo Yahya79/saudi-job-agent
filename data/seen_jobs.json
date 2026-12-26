@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T19:19:24+00:00",
-  "total_tracked": 288,
+  "updated_at": "2026-12-26T22:57:08+00:00",
+  "total_tracked": 290,
   "runs": [
     {
       "timestamp": "2026-12-22T20:11:40+00:00",
@@ -393,6 +393,29 @@
         "optional_apis": 0
       },
       "errors": []
+    },
+    {
+      "timestamp": "2026-12-26T22:57:08+00:00",
+      "fetched_total": 1616,
+      "matched_this_run": 53,
+      "new_matches": 2,
+      "alert_candidates": 2,
+      "telegram_sent": 2,
+      "telegram_configured": true,
+      "dry_run": false,
+      "sources": {
+        "linkedin": 39,
+        "remotive": 33,
+        "remoteok": 199,
+        "jobicy": 150,
+        "himalayas": 40,
+        "weworkremotely": 525,
+        "arbeitnow": 600,
+        "google_news_rss": 30,
+        "ats_boards": 0,
+        "optional_apis": 0
+      },
+      "errors": []
     }
   ],
   "jobs": {
@@ -473,7 +496,7 @@
       "discovered_at": "2026-12-26T14:44:38+00:00",
       "dedupe_key": "0e80588e4d72e7d5359e",
       "first_seen_at": "2026-12-26T14:45:04+00:00",
-      "last_seen_at": "2026-12-26T19:19:24+00:00",
+      "last_seen_at": "2026-12-26T22:57:08+00:00",
       "notified": true
     },
     "f37f8df670e2d8239fab": {
@@ -525,7 +548,7 @@
       "discovered_at": "2026-12-26T19:18:45+00:00",
       "dedupe_key": "fb27cdf1235464db7226",
       "first_seen_at": "2026-12-26T19:19:24+00:00",
-      "last_seen_at": "2026-12-26T19:19:24+00:00",
+      "last_seen_at": "2026-12-26T22:57:08+00:00",
       "notified": true
     },
     "529858a14daf21dc0ec3": {
@@ -551,7 +574,7 @@
       "discovered_at": "2026-12-26T19:18:45+00:00",
       "dedupe_key": "529858a14daf21dc0ec3",
       "first_seen_at": "2026-12-26T19:19:24+00:00",
-      "last_seen_at": "2026-12-26T19:19:24+00:00",
+      "last_seen_at": "2026-12-26T22:57:08+00:00",
       "notified": true
     },
     "b9bbf427fe806bc605a1": {
@@ -577,7 +600,7 @@
       "discovered_at": "2026-12-26T19:18:45+00:00",
       "dedupe_key": "b9bbf427fe806bc605a1",
       "first_seen_at": "2026-12-26T19:19:24+00:00",
-      "last_seen_at": "2026-12-26T19:19:24+00:00",
+      "last_seen_at": "2026-12-26T22:57:08+00:00",
       "notified": true
     },
     "fd80ee79ba1bbac4a5de": {
@@ -603,7 +626,7 @@
       "discovered_at": "2026-12-26T14:44:25+00:00",
       "dedupe_key": "fd80ee79ba1bbac4a5de",
       "first_seen_at": "2026-12-26T14:45:04+00:00",
-      "last_seen_at": "2026-12-26T19:19:24+00:00",
+      "last_seen_at": "2026-12-26T22:57:08+00:00",
       "notified": true
     },
     "79e2fbb5b9919c79617f": {
@@ -1903,7 +1926,7 @@
       "discovered_at": "2026-12-26T14:44:28+00:00",
       "dedupe_key": "04b327d1f562289be782",
       "first_seen_at": "2026-12-26T14:45:04+00:00",
-      "last_seen_at": "2026-12-26T19:19:24+00:00",
+      "last_seen_at": "2026-12-26T22:57:08+00:00",
       "notified": true
     },
     "3cbf01b26b818ccb79e0": {
@@ -1955,7 +1978,7 @@
       "discovered_at": "2026-12-26T19:18:59+00:00",
       "dedupe_key": "59bbae925b6d56db70c1",
       "first_seen_at": "2026-12-26T19:19:24+00:00",
-      "last_seen_at": "2026-12-26T19:19:24+00:00",
+      "last_seen_at": "2026-12-26T22:57:08+00:00",
       "notified": true
     },
     "3cb8aa9313ece2ac9e44": {
@@ -1981,7 +2004,7 @@
       "discovered_at": "2026-12-26T14:44:38+00:00",
       "dedupe_key": "3cb8aa9313ece2ac9e44",
       "first_seen_at": "2026-12-26T14:45:04+00:00",
-      "last_seen_at": "2026-12-26T19:19:24+00:00",
+      "last_seen_at": "2026-12-26T22:57:08+00:00",
       "notified": true
     },
     "dc35189256e6afd43f28": {
@@ -2007,7 +2030,7 @@
       "discovered_at": "2026-12-26T14:44:38+00:00",
       "dedupe_key": "dc35189256e6afd43f28",
       "first_seen_at": "2026-12-26T14:45:04+00:00",
-      "last_seen_at": "2026-12-26T19:19:24+00:00",
+      "last_seen_at": "2026-12-26T22:57:08+00:00",
       "notified": true
     },
     "481ab4c536eb720862eb": {
@@ -2690,7 +2713,7 @@
       "discovered_at": "2026-12-26T14:44:25+00:00",
       "dedupe_key": "512190e297b508794bd9",
       "first_seen_at": "2026-12-26T14:45:04+00:00",
-      "last_seen_at": "2026-12-26T19:19:24+00:00",
+      "last_seen_at": "2026-12-26T22:57:08+00:00",
       "notified": true
     },
     "bb71772cf05e4f2e8534": {
@@ -3294,7 +3317,7 @@
       "discovered_at": "2026-12-26T14:44:38+00:00",
       "dedupe_key": "c842a4f7ec68b1ae85a2",
       "first_seen_at": "2026-12-26T14:45:04+00:00",
-      "last_seen_at": "2026-12-26T19:19:24+00:00",
+      "last_seen_at": "2026-12-26T22:57:08+00:00",
       "notified": true
     },
     "4307d6d8b397b023e9f2": {
@@ -3426,7 +3449,7 @@
       "discovered_at": "2026-12-26T14:44:28+00:00",
       "dedupe_key": "75fcc6c0aeb28e6a70ea",
       "first_seen_at": "2026-12-26T14:45:04+00:00",
-      "last_seen_at": "2026-12-26T19:19:24+00:00",
+      "last_seen_at": "2026-12-26T22:57:08+00:00",
       "notified": true
     },
     "64045545f6cd8475e1d5": {
@@ -3451,7 +3474,7 @@
       "discovered_at": "2026-12-26T14:44:28+00:00",
       "dedupe_key": "64045545f6cd8475e1d5",
       "first_seen_at": "2026-12-26T14:45:04+00:00",
-      "last_seen_at": "2026-12-26T14:45:04+00:00",
+      "last_seen_at": "2026-12-26T22:57:08+00:00",
       "notified": true
     },
     "a00fc29e68f538f026a0": {
@@ -3476,7 +3499,7 @@
       "discovered_at": "2026-12-26T14:44:28+00:00",
       "dedupe_key": "a00fc29e68f538f026a0",
       "first_seen_at": "2026-12-26T14:45:04+00:00",
-      "last_seen_at": "2026-12-26T19:19:24+00:00",
+      "last_seen_at": "2026-12-26T22:57:08+00:00",
       "notified": true
     },
     "82af89132978cb6d96e3": {
@@ -3803,7 +3826,7 @@
       "discovered_at": "2026-12-23T20:06:55+00:00",
       "dedupe_key": "7e389f2efb1a21ec1c31",
       "first_seen_at": "2026-12-23T20:07:13+00:00",
-      "last_seen_at": "2026-12-26T19:19:24+00:00",
+      "last_seen_at": "2026-12-26T22:57:08+00:00",
       "notified": true
     },
     "d3b23bee8e7118379a0c": {
@@ -4412,6 +4435,34 @@
       "last_seen_at": "2026-12-23T00:13:58+00:00",
       "notified": true
     },
+    "9b12f1b4602556ea3ea1": {
+      "title": "Senior Sales Engineer - Majors (UK/Nordics/Netherlands)",
+      "company": "Datadog",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/datadog/remote-senior-sales-engineer-majors-uk-nordics-netherlands-25968",
+      "source": "arbeitnow",
+      "description": "As a Senior Enterprise Sales Engineer, you’ll serve as a trusted technical advisor and strategic partner to both customers and Sales. You’ll lead complex technical evaluations, align solutions to business outcomes, and help shape deal strategy in high-impact opportunities. This role goes beyond delivering demos - you’ll own the evaluation experience end-to-end, influence key stakeholders, and help...",
+      "posted_at": "1798311320",
+      "salary": "",
+      "job_type": "",
+      "remote": true,
+      "tags": [
+        "Enterprise Sales Engineering"
+      ],
+      "score": 82,
+      "match_reasons": [
+        "Remote (Global / Anywhere)",
+        "Sales/BD (sales)",
+        "Seniority (senior)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "Global Remote",
+      "discovered_at": "2026-12-26T22:57:03+00:00",
+      "dedupe_key": "9b12f1b4602556ea3ea1",
+      "first_seen_at": "2026-12-26T22:57:08+00:00",
+      "last_seen_at": "2026-12-26T22:57:08+00:00",
+      "notified": true
+    },
     "a0a79d7589b9498d3b81": {
       "title": "Sales Manager im Außendienst (m/w/d) 100% Remote",
       "company": "MY Humancapital GmbH",
@@ -4437,7 +4488,7 @@
       "discovered_at": "2026-12-25T21:10:48+00:00",
       "dedupe_key": "a0a79d7589b9498d3b81",
       "first_seen_at": "2026-12-25T21:10:51+00:00",
-      "last_seen_at": "2026-12-26T19:19:24+00:00",
+      "last_seen_at": "2026-12-26T22:57:08+00:00",
       "notified": true
     },
     "745e0670ae5bfc7041b4": {
@@ -4521,7 +4572,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "6c33f4bb0086100ffad6",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-26T19:19:24+00:00",
+      "last_seen_at": "2026-12-26T22:57:08+00:00",
       "notified": false
     },
     "def5d36b086afd918823": {
@@ -4598,7 +4649,7 @@
       "discovered_at": "2026-12-26T14:44:38+00:00",
       "dedupe_key": "92cc361b7ff51af68d8d",
       "first_seen_at": "2026-12-26T14:45:04+00:00",
-      "last_seen_at": "2026-12-26T19:19:24+00:00",
+      "last_seen_at": "2026-12-26T22:57:08+00:00",
       "notified": true
     },
     "18dd5ee1cfb9d8d4a591": {
@@ -4625,7 +4676,7 @@
       "discovered_at": "2026-12-26T07:46:40+00:00",
       "dedupe_key": "18dd5ee1cfb9d8d4a591",
       "first_seen_at": "2026-12-26T07:46:50+00:00",
-      "last_seen_at": "2026-12-26T19:19:24+00:00",
+      "last_seen_at": "2026-12-26T22:57:08+00:00",
       "notified": true
     },
     "c9bec36e099fa291149a": {
@@ -4650,7 +4701,7 @@
       "discovered_at": "2026-12-26T07:46:34+00:00",
       "dedupe_key": "c9bec36e099fa291149a",
       "first_seen_at": "2026-12-26T07:46:50+00:00",
-      "last_seen_at": "2026-12-26T19:19:24+00:00",
+      "last_seen_at": "2026-12-26T22:57:08+00:00",
       "notified": true
     },
     "0ff8fa6f613eb7d2d96f": {
@@ -5016,7 +5067,7 @@
       "discovered_at": "2026-12-22T20:11:26+00:00",
       "dedupe_key": "2b9af5858ffc6d50d157",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-26T19:19:24+00:00",
+      "last_seen_at": "2026-12-26T22:57:08+00:00",
       "notified": false
     },
     "9eedcc726a3f78aa6fcc": {
@@ -5597,6 +5648,42 @@
       "last_seen_at": "2026-12-22T20:11:40+00:00",
       "notified": false
     },
+    "3cd9a9e38b63648bc3cb": {
+      "title": "Digital Sales & Business Executive (US Market)",
+      "company": "RepairCoreX",
+      "location": "Worldwide",
+      "url": "https://himalayas.app/companies/repaircorex/jobs/digital-sales-business-executive-us-market",
+      "source": "himalayas",
+      "description": "Worldwide applicants welcome. You can apply from anywhere in the world.",
+      "posted_at": "1798317645",
+      "salary": "2000–2200 USD monthly",
+      "job_type": "Full Time",
+      "remote": true,
+      "tags": [
+        "Digital-Sales-Executive",
+        "B2B-Digital-Sales-Specialist",
+        "Digital-Sales-Representative",
+        "Digital-Sales-Specialist",
+        "Digital-Account-Executive",
+        "Sales-Executive",
+        "Account-Executive",
+        "Business-Development-Executive",
+        "Sales"
+      ],
+      "score": 74,
+      "match_reasons": [
+        "Remote (Global / Anywhere)",
+        "Sales/BD (sales)",
+        "Salary listed",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "Global Remote",
+      "discovered_at": "2026-12-26T22:57:02+00:00",
+      "dedupe_key": "3cd9a9e38b63648bc3cb",
+      "first_seen_at": "2026-12-26T22:57:08+00:00",
+      "last_seen_at": "2026-12-26T22:57:08+00:00",
+      "notified": true
+    },
     "0e71ce318e93656776af": {
       "title": "Junior Campaign Manager, Influencer Marketing, CPG (Freelance, German Based)",
       "company": "Kyra",
@@ -5622,7 +5709,7 @@
       "discovered_at": "2026-12-25T07:57:02+00:00",
       "dedupe_key": "0e71ce318e93656776af",
       "first_seen_at": "2026-12-25T07:57:20+00:00",
-      "last_seen_at": "2026-12-26T19:19:24+00:00",
+      "last_seen_at": "2026-12-26T22:57:08+00:00",
       "notified": true
     },
     "2ceefd7fe83603ba93c5": {
@@ -5812,7 +5899,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "0332b51c25a467dd9927",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-26T19:19:24+00:00",
+      "last_seen_at": "2026-12-26T22:57:08+00:00",
       "notified": false
     },
     "56aabd0c32eb80ba6f2f": {
@@ -5839,7 +5926,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "56aabd0c32eb80ba6f2f",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-26T19:19:24+00:00",
+      "last_seen_at": "2026-12-26T22:57:08+00:00",
       "notified": false
     },
     "3329e09c0f9147580e70": {
@@ -5866,7 +5953,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "3329e09c0f9147580e70",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-26T19:19:24+00:00",
+      "last_seen_at": "2026-12-26T22:57:08+00:00",
       "notified": false
     },
     "7365bef3ffffa75a8bc7": {
@@ -5893,7 +5980,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "7365bef3ffffa75a8bc7",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-26T19:19:24+00:00",
+      "last_seen_at": "2026-12-26T22:57:08+00:00",
       "notified": false
     },
     "8b6f315854a927f88457": {
@@ -6027,7 +6114,7 @@
       "discovered_at": "2026-12-26T07:46:41+00:00",
       "dedupe_key": "16426565e3f0b803deeb",
       "first_seen_at": "2026-12-26T07:46:50+00:00",
-      "last_seen_at": "2026-12-26T19:19:24+00:00",
+      "last_seen_at": "2026-12-26T22:57:08+00:00",
       "notified": true
     },
     "39a628b899c3d687b865": {
@@ -6054,7 +6141,7 @@
       "discovered_at": "2026-12-26T01:30:32+00:00",
       "dedupe_key": "39a628b899c3d687b865",
       "first_seen_at": "2026-12-26T01:30:43+00:00",
-      "last_seen_at": "2026-12-26T19:19:24+00:00",
+      "last_seen_at": "2026-12-26T22:57:08+00:00",
       "notified": true
     },
     "ff324d2fa2056135ff8b": {
@@ -6081,7 +6168,7 @@
       "discovered_at": "2026-12-26T01:30:32+00:00",
       "dedupe_key": "ff324d2fa2056135ff8b",
       "first_seen_at": "2026-12-26T01:30:43+00:00",
-      "last_seen_at": "2026-12-26T19:19:24+00:00",
+      "last_seen_at": "2026-12-26T22:57:08+00:00",
       "notified": true
     },
     "a4ddb9797fdd317074a0": {
@@ -6108,7 +6195,7 @@
       "discovered_at": "2026-12-25T15:36:36+00:00",
       "dedupe_key": "a4ddb9797fdd317074a0",
       "first_seen_at": "2026-12-25T15:36:56+00:00",
-      "last_seen_at": "2026-12-26T19:19:24+00:00",
+      "last_seen_at": "2026-12-26T22:57:08+00:00",
       "notified": false
     },
     "b422a67a0a96882546a1": {
@@ -6139,7 +6226,7 @@
       "discovered_at": "2026-12-24T15:00:42+00:00",
       "dedupe_key": "b422a67a0a96882546a1",
       "first_seen_at": "2026-12-24T15:01:01+00:00",
-      "last_seen_at": "2026-12-26T19:19:24+00:00",
+      "last_seen_at": "2026-12-26T22:57:08+00:00",
       "notified": false
     },
     "4039812e3e787e489dbf": {
@@ -6250,7 +6337,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "a7b9a384e29715571f97",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-26T19:19:24+00:00",
+      "last_seen_at": "2026-12-26T22:57:08+00:00",
       "notified": false
     },
     "edb3ac9479782a6e6287": {
@@ -6302,7 +6389,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "300a7b55ba91207b3344",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-26T19:19:24+00:00",
+      "last_seen_at": "2026-12-26T22:57:08+00:00",
       "notified": false
     },
     "41a2485c8ec3879e3345": {
@@ -6357,7 +6444,7 @@
       "discovered_at": "2026-12-25T07:56:59+00:00",
       "dedupe_key": "a51eca9c9b5bed333de8",
       "first_seen_at": "2026-12-25T07:57:20+00:00",
-      "last_seen_at": "2026-12-26T19:19:24+00:00",
+      "last_seen_at": "2026-12-26T22:57:08+00:00",
       "notified": true
     },
     "ac8cb7dcbdab48fb0f59": {
@@ -6473,7 +6560,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "852f71f863d9207470ef",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-26T19:19:24+00:00",
+      "last_seen_at": "2026-12-26T22:57:08+00:00",
       "notified": false
     },
     "3b274436cdb0075eada9": {
@@ -6505,7 +6592,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "3b274436cdb0075eada9",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-26T19:19:24+00:00",
+      "last_seen_at": "2026-12-26T22:57:08+00:00",
       "notified": false
     },
     "2468034177b5ccb536be": {
@@ -6532,7 +6619,7 @@
       "discovered_at": "2026-12-26T14:44:44+00:00",
       "dedupe_key": "2468034177b5ccb536be",
       "first_seen_at": "2026-12-26T14:45:04+00:00",
-      "last_seen_at": "2026-12-26T19:19:24+00:00",
+      "last_seen_at": "2026-12-26T22:57:08+00:00",
       "notified": false
     },
     "98ac4e23e84021e41367": {
@@ -6677,7 +6764,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "8c6a9f980b63f0cd20c0",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-26T19:19:24+00:00",
+      "last_seen_at": "2026-12-26T22:57:08+00:00",
       "notified": false
     },
     "94a10c50baa27da1342e": {
@@ -6789,7 +6876,7 @@
       "discovered_at": "2026-12-25T01:08:28+00:00",
       "dedupe_key": "51ca188407c395881224",
       "first_seen_at": "2026-12-25T01:08:40+00:00",
-      "last_seen_at": "2026-12-26T19:19:24+00:00",
+      "last_seen_at": "2026-12-26T22:57:08+00:00",
       "notified": true
     },
     "d5c5bb8aa014c7b20b8f": {
@@ -6847,7 +6934,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "77b40dc9b2b0f440d266",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-26T19:19:24+00:00",
+      "last_seen_at": "2026-12-26T22:57:08+00:00",
       "notified": false
     },
     "2bd078d1bc70f5fa89df": {
@@ -7088,7 +7175,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "f3ae598c35aa71fa78a8",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-26T19:19:24+00:00",
+      "last_seen_at": "2026-12-26T22:57:08+00:00",
       "notified": false
     },
     "c1349301cc8ad02c7829": {
@@ -7192,7 +7279,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "6c7216d120dfb5351b9d",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-26T19:19:24+00:00",
+      "last_seen_at": "2026-12-26T22:57:08+00:00",
       "notified": false
     },
     "a47818ef3866365abeb3": {
@@ -7218,7 +7305,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "a47818ef3866365abeb3",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-26T19:19:24+00:00",
+      "last_seen_at": "2026-12-26T22:57:08+00:00",
       "notified": false
     },
     "9327ddb5e055efbfbcb8": {
@@ -7507,7 +7594,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "3bb4ae718e6b0c7644c6",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-26T19:19:24+00:00",
+      "last_seen_at": "2026-12-26T22:57:08+00:00",
       "notified": false
     },
     "b580b409fca22e1dbe06": {
@@ -7588,7 +7675,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "729d2b9a17ab967bf3fa",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-26T19:19:24+00:00",
+      "last_seen_at": "2026-12-26T22:57:08+00:00",
       "notified": false
     },
     "adee9d92cb5cd9981de8": {
@@ -7621,7 +7708,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "adee9d92cb5cd9981de8",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-26T19:19:24+00:00",
+      "last_seen_at": "2026-12-26T22:57:08+00:00",
       "notified": false
     },
     "8e73b2b9c5a506d3b148": {
@@ -7648,7 +7735,7 @@
       "discovered_at": "2026-12-26T07:46:41+00:00",
       "dedupe_key": "8e73b2b9c5a506d3b148",
       "first_seen_at": "2026-12-26T07:46:50+00:00",
-      "last_seen_at": "2026-12-26T19:19:24+00:00",
+      "last_seen_at": "2026-12-26T22:57:08+00:00",
       "notified": true
     },
     "43809d864dd8248505ea": {
@@ -7741,7 +7828,7 @@
       "discovered_at": "2026-12-24T20:48:29+00:00",
       "dedupe_key": "cb0f7e095375478fec53",
       "first_seen_at": "2026-12-24T20:48:43+00:00",
-      "last_seen_at": "2026-12-26T19:19:24+00:00",
+      "last_seen_at": "2026-12-26T22:57:08+00:00",
       "notified": true
     },
     "51390780d5a49d82e4e5": {
@@ -7875,7 +7962,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "fdbb33590b570339caec",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-26T19:19:24+00:00",
+      "last_seen_at": "2026-12-26T22:57:08+00:00",
       "notified": false
     },
     "e90d5f1ff30628d10fc4": {
@@ -7979,7 +8066,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "fbef70d6497a0f27042a",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-26T19:19:24+00:00",
+      "last_seen_at": "2026-12-26T22:57:08+00:00",
       "notified": false
     },
     "b24d5a7e9a2e659eb7ba": {
@@ -8009,7 +8096,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "b24d5a7e9a2e659eb7ba",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-26T19:19:24+00:00",
+      "last_seen_at": "2026-12-26T22:57:08+00:00",
       "notified": false
     }
   }

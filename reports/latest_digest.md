@@ -1,10 +1,10 @@
 # Saudi Arabia & Remote Sales Job Digest
 
-**Updated:** 2026-12-27 02:23 UTC  
-**Scanned:** 1579 listings across 10 sources  
+**Updated:** 2026-12-27 09:16 UTC  
+**Scanned:** 1610 listings across 10 sources  
 **Matched (tracked):** 250  
-**New this run:** 0  
-**Telegram alerts sent:** 0
+**New this run:** 13  
+**Telegram alerts sent:** 13
 
 | Score | Bucket | Title | Company | Location | Source | Posted |
 |------:|--------|-------|---------|----------|--------|--------|
@@ -12,6 +12,11 @@
 | 100 | Saudi Arabia | [Cluster Director of Sales & Marketing](https://sa.linkedin.com/jobs/view/cluster-director-of-sales-marketing-at-hilton-4505423925?position=5&pageNum=0&trackingId=2hFFbcbGSPexnd4oI2g9JQ%3D%3D) | Hilton | Saudi Arabia | `linkedin` | 2026-12-22 |
 | 98 | Saudi Arabia | [Business Development Manager](https://sa.linkedin.com/jobs/view/business-development-manager-at-hellence-4504294779?position=8&pageNum=0&trackingId=J%2F4DNugTPBD6Zx3XSnhS3A%3D%3D) | HELLENCE | Jiddah, Makkah, Saudi Arabia | `linkedin` | 2026-12-26 |
 | 98 | Saudi Arabia | [Senior Business Development Representative](https://sa.linkedin.com/jobs/view/senior-business-development-representative-at-kafaratplus-%D9%83%D9%81%D8%B1%D8%A7%D8%AA-%D8%A8%D9%84%D8%B3-4504267158?position=7&pageNum=0&trackingId=GuFv%2FhzyczZ%2FOrCT0kQC6w%3D%3D) | Kafaratplus \| كفرات بلس | Riyadh, Riyadh, Saudi Arabia | `linkedin` | 2026-12-25 |
+| 96 | Saudi Arabia | [Key Account Manager](https://sa.linkedin.com/jobs/view/key-account-manager-at-wadi-fatma-for-food-trading-4506633341?position=1&pageNum=0&trackingId=BPaA%2FV39zUFMXZNgcIpKLQ%3D%3D) | Wadi Fatma For Food Trading | Riyadh Region | `linkedin` | 2026-12-27 |
+| 96 | Saudi Arabia | [Solvents Product & Sales Manager / مدير منتجات ومبيعات المذيبات](https://sa.linkedin.com/jobs/view/solvents-product-sales-manager-%D9%85%D8%AF%D9%8A%D8%B1-%D9%85%D9%86%D8%AA%D8%AC%D8%A7%D8%AA-%D9%88%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B0%D9%8A%D8%A8%D8%A7%D8%AA-at-khayira-holding-company-4506647143?position=2&pageNum=0&trackingId=u1%2BZlRevw489AYL3JyHasg%3D%3D) | Khayira Holding Company | Riyadh, Riyadh, Saudi Arabia | `linkedin` | 2026-12-27 |
+| 96 | Saudi Arabia | [Sales Account Manager](https://sa.linkedin.com/jobs/view/sales-account-manager-at-master-works-4506641209?position=2&pageNum=0&trackingId=hXsFWOR33Cou%2BpvTvooywg%3D%3D) | Master Works | Riyadh, Riyadh, Saudi Arabia | `linkedin` | 2026-12-27 |
+| 96 | Saudi Arabia | [IT Account Manager – Petrochemical Sector](https://sa.linkedin.com/jobs/view/it-account-manager-%E2%80%93-petrochemical-sector-at-ejada-4506646112?position=7&pageNum=0&trackingId=AgKh32rl%2BI3C6Iqgk8oDeQ%3D%3D) | EJADA | Dammam, Eastern, Saudi Arabia | `linkedin` | 2026-12-27 |
+| 96 | Saudi Arabia | [Director- Business Development (SAUDI Only)](https://sa.linkedin.com/jobs/view/director-business-development-saudi-only-at-el-seif-operation-and-maintenance-4506637355?position=3&pageNum=0&trackingId=9f1pB%2F4yBB5Se%2BwPu6Vfnw%3D%3D) | El Seif Operation and Maintenance | Riyadh, Saudi Arabia | `linkedin` | 2026-12-27 |
 | 96 | Saudi Arabia | [Business Development Manager](https://sa.linkedin.com/jobs/view/business-development-manager-at-women-first-jobs-4504713218?position=1&pageNum=0&trackingId=AYqTAHGN2syz9ZuLvenD1A%3D%3D) | Women First Jobs | Riyadh, Saudi Arabia | `linkedin` | 2026-12-26 |
 | 96 | Saudi Arabia | [KSA - Regional Sales Manager](https://sa.linkedin.com/jobs/view/ksa-regional-sales-manager-at-spidersilk-4481350726?position=2&pageNum=0&trackingId=1I7m58GXUNte2EXBH9X6sw%3D%3D) | spiderSilk | Riyadh, Riyadh, Saudi Arabia | `linkedin` | 2026-12-26 |
 | 96 | Saudi Arabia | [Commercial Director](https://sa.linkedin.com/jobs/view/commercial-director-at-mada-al-saudia-for-trading-development-4506398906?position=6&pageNum=0&trackingId=0SLG5LdFKgzNsXWIBNLbyw%3D%3D) | Mada Al Saudia for Trading & Development | Riyadh, Riyadh, Saudi Arabia | `linkedin` | 2026-12-26 |
@@ -63,8 +68,3 @@
 | 96 | Saudi Arabia | [Business Development Director - Architect](https://sa.linkedin.com/jobs/view/business-development-director-architect-at-x-architects-4503501163?position=6&pageNum=0&trackingId=K9%2FYrWwc2X4ylgdZ8vcFnQ%3D%3D) | X Architects | Riyadh, Saudi Arabia | `linkedin` | 2026-12-22 |
 | 96 | Saudi Arabia | [Account Manager - Public Sector](https://sa.linkedin.com/jobs/view/account-manager-public-sector-at-salam-4503512159?position=9&pageNum=0&trackingId=TB8%2BBwoLVE9L0Lt8sGYrzw%3D%3D) | Salam | Jeddah, Makkah, Saudi Arabia | `linkedin` | 2026-12-22 |
 | 96 | Saudi Arabia | [Major Account Manager](https://sa.linkedin.com/jobs/view/major-account-manager-at-arista-networks-4504482453?position=8&pageNum=0&trackingId=fr8R7hQ%2FAKtSuQ2GkVfnMA%3D%3D) | Arista Networks | Riyadh, Riyadh, Saudi Arabia | `linkedin` | 2026-12-22 |
-| 96 | Saudi Arabia | [Senior Sales Executive](https://sa.linkedin.com/jobs/view/senior-sales-executive-at-nucleus-software-4505416214?position=9&pageNum=0&trackingId=1aoYmAsJ%2FIqVOOt7%2FxBjlw%3D%3D) | Nucleus Software | Riyadh Region | `linkedin` | 2026-12-22 |
-| 96 | Saudi Arabia | [Commercial Manager](https://sa.linkedin.com/jobs/view/commercial-manager-at-hilton-4496396136?position=8&pageNum=0&trackingId=JNMl%2BQNDV%2BxwNKXFkw%2F2pw%3D%3D) | Hilton | Saudi Arabia | `linkedin` | 2026-12-22 |
-| 94 | Saudi Arabia | [Marketing & Sales Consultant](https://sa.linkedin.com/jobs/view/marketing-sales-consultant-at-ideolux-4505270975?position=2&pageNum=0&trackingId=i0phq10134W2XZb4gh9XEg%3D%3D) | Ideolux | Riyadh, Riyadh, Saudi Arabia | `linkedin` | 2026-12-26 |
-| 94 | Saudi Arabia | [Business Development & Marketing Specialist](https://sa.linkedin.com/jobs/view/business-development-marketing-specialist-at-fnrco-4506144603?position=7&pageNum=0&trackingId=TdbGfeuzSqwyQhNNR6V7dA%3D%3D) | FNRCO | Riyadh, Saudi Arabia | `linkedin` | 2026-12-24 |
-| 92 | MENA / Lebanon Remote | [Business Development Manager - Cybersecurity](https://ae.linkedin.com/jobs/view/business-development-manager-cybersecurity-at-zippy-talent-recruitment-agency-dubai-4504299832?position=4&pageNum=0&trackingId=hNTL7TYW30HcWvp1%2BWmDdQ%3D%3D) | Zippy Talent Recruitment Agency Dubai | Dubai, United Arab Emirates | `linkedin` | 2026-12-26 |

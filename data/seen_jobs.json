@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T00:51:05+00:00",
-  "total_tracked": 342,
+  "updated_at": "2026-12-28T07:50:14+00:00",
+  "total_tracked": 344,
   "runs": [
     {
       "timestamp": "2026-12-22T20:11:40+00:00",
@@ -525,6 +525,29 @@
         "jobicy": 150,
         "himalayas": 40,
         "weworkremotely": 500,
+        "arbeitnow": 600,
+        "google_news_rss": 30,
+        "ats_boards": 0,
+        "optional_apis": 0
+      },
+      "errors": []
+    },
+    {
+      "timestamp": "2026-12-28T07:50:14+00:00",
+      "fetched_total": 1540,
+      "matched_this_run": 27,
+      "new_matches": 2,
+      "alert_candidates": 2,
+      "telegram_sent": 2,
+      "telegram_configured": true,
+      "dry_run": false,
+      "sources": {
+        "linkedin": 0,
+        "remotive": 33,
+        "remoteok": 199,
+        "jobicy": 150,
+        "himalayas": 40,
+        "weworkremotely": 488,
         "arbeitnow": 600,
         "google_news_rss": 30,
         "ats_boards": 0,
@@ -4919,7 +4942,7 @@
       "discovered_at": "2026-12-23T20:06:55+00:00",
       "dedupe_key": "7e389f2efb1a21ec1c31",
       "first_seen_at": "2026-12-23T20:07:13+00:00",
-      "last_seen_at": "2026-12-28T00:51:05+00:00",
+      "last_seen_at": "2026-12-28T07:50:14+00:00",
       "notified": true
     },
     "d3b23bee8e7118379a0c": {
@@ -5553,7 +5576,7 @@
       "discovered_at": "2026-12-27T20:57:07+00:00",
       "dedupe_key": "5faa39620f623f812595",
       "first_seen_at": "2026-12-27T20:57:17+00:00",
-      "last_seen_at": "2026-12-28T00:51:05+00:00",
+      "last_seen_at": "2026-12-28T07:50:14+00:00",
       "notified": true
     },
     "9b12f1b4602556ea3ea1": {
@@ -5693,7 +5716,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "6c33f4bb0086100ffad6",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-28T00:51:05+00:00",
+      "last_seen_at": "2026-12-28T07:50:14+00:00",
       "notified": false
     },
     "def5d36b086afd918823": {
@@ -5748,6 +5771,33 @@
       "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": true
     },
+    "5bc58222a1af707c6075": {
+      "title": "Business Development Representative, Middle East",
+      "company": "Chainguard",
+      "location": "UAE",
+      "url": "https://jobicy.com/jobs/172339-business-development-representative-middle-east-2",
+      "source": "jobicy",
+      "description": "Chainguard is the trusted source for open source. By delivering hardened, secure, and production-ready builds of all the open source software engineers and AI agents rely on, Chainguard helps organizations build faster, stay compliant, and eliminate risk. Our customers include Fortune 500 enterprises and global industry leaders, including Anduril, Canva, Fortinet, Hewlett Packard Enterprise, OpenA...",
+      "posted_at": "2026-12-28T01:50:33+00:00",
+      "salary": "",
+      "job_type": "Full-Time",
+      "remote": true,
+      "tags": [
+        "Business Development"
+      ],
+      "score": 80,
+      "match_reasons": [
+        "Remote (MENA / Lebanon / EMEA)",
+        "Sales/BD (business development)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "MENA / Lebanon Remote",
+      "discovered_at": "2026-12-28T07:50:08+00:00",
+      "dedupe_key": "5bc58222a1af707c6075",
+      "first_seen_at": "2026-12-28T07:50:14+00:00",
+      "last_seen_at": "2026-12-28T07:50:14+00:00",
+      "notified": true
+    },
     "7be6d5ff2267b4a0aedc": {
       "title": "Enterprise Account Executive II - UAE",
       "company": "Camunda",
@@ -5772,7 +5822,7 @@
       "discovered_at": "2026-12-28T00:50:57+00:00",
       "dedupe_key": "7be6d5ff2267b4a0aedc",
       "first_seen_at": "2026-12-28T00:51:05+00:00",
-      "last_seen_at": "2026-12-28T00:51:05+00:00",
+      "last_seen_at": "2026-12-28T07:50:14+00:00",
       "notified": true
     },
     "5e98c6fbdac16daf9048": {
@@ -6430,7 +6480,7 @@
       "discovered_at": "2026-12-22T20:11:26+00:00",
       "dedupe_key": "2b9af5858ffc6d50d157",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-28T00:51:05+00:00",
+      "last_seen_at": "2026-12-28T07:50:14+00:00",
       "notified": false
     },
     "9eedcc726a3f78aa6fcc": {
@@ -7452,6 +7502,33 @@
       "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": true
     },
+    "4db2c6a53293dccf89e8": {
+      "title": "Sales Development Representative - LATAM",
+      "company": "Constructor",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/constructor/sales-development-representative-latam-munich-209220",
+      "source": "arbeitnow",
+      "description": "About You As Constructor.io ’s Sales Development Representative (SDR), you’ll be crucial to driving lead generation activities for Constructor. You’ll be expected to become intimately familiar with Constructor’s product offering and key differentiators in the search space. You’re looking to contribute in an entrepreneurial environment and will enjoy access to the founders and leaders in other func...",
+      "posted_at": "1798418411",
+      "salary": "",
+      "job_type": "Full Time",
+      "remote": false,
+      "tags": [
+        "Sales"
+      ],
+      "score": 70,
+      "match_reasons": [
+        "Remote (Global / Anywhere)",
+        "Sales/BD (sales)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "Global Remote",
+      "discovered_at": "2026-12-28T07:50:09+00:00",
+      "dedupe_key": "4db2c6a53293dccf89e8",
+      "first_seen_at": "2026-12-28T07:50:14+00:00",
+      "last_seen_at": "2026-12-28T07:50:14+00:00",
+      "notified": true
+    },
     "ff952a332a0f49d04bc5": {
       "title": "Sales Engineer",
       "company": "RapidDev",
@@ -7509,7 +7586,7 @@
       "discovered_at": "2026-12-28T00:50:57+00:00",
       "dedupe_key": "d6a04e7093fe58cbaea4",
       "first_seen_at": "2026-12-28T00:51:05+00:00",
-      "last_seen_at": "2026-12-28T00:51:05+00:00",
+      "last_seen_at": "2026-12-28T07:50:14+00:00",
       "notified": true
     },
     "16426565e3f0b803deeb": {
@@ -7618,7 +7695,7 @@
       "discovered_at": "2026-12-25T15:36:36+00:00",
       "dedupe_key": "a4ddb9797fdd317074a0",
       "first_seen_at": "2026-12-25T15:36:56+00:00",
-      "last_seen_at": "2026-12-28T00:51:05+00:00",
+      "last_seen_at": "2026-12-28T07:50:14+00:00",
       "notified": false
     },
     "b422a67a0a96882546a1": {
@@ -7649,7 +7726,7 @@
       "discovered_at": "2026-12-24T15:00:42+00:00",
       "dedupe_key": "b422a67a0a96882546a1",
       "first_seen_at": "2026-12-24T15:01:01+00:00",
-      "last_seen_at": "2026-12-28T00:51:05+00:00",
+      "last_seen_at": "2026-12-28T07:50:14+00:00",
       "notified": false
     },
     "4039812e3e787e489dbf": {
@@ -7760,7 +7837,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "a7b9a384e29715571f97",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-28T00:51:05+00:00",
+      "last_seen_at": "2026-12-28T07:50:14+00:00",
       "notified": false
     },
     "edb3ac9479782a6e6287": {
@@ -7812,7 +7889,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "300a7b55ba91207b3344",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-28T00:51:05+00:00",
+      "last_seen_at": "2026-12-28T07:50:14+00:00",
       "notified": false
     },
     "41a2485c8ec3879e3345": {
@@ -7867,7 +7944,7 @@
       "discovered_at": "2026-12-25T07:56:59+00:00",
       "dedupe_key": "a51eca9c9b5bed333de8",
       "first_seen_at": "2026-12-25T07:57:20+00:00",
-      "last_seen_at": "2026-12-28T00:51:05+00:00",
+      "last_seen_at": "2026-12-28T07:50:14+00:00",
       "notified": true
     },
     "6bbf44f027038e413473": {
@@ -7895,7 +7972,7 @@
       "discovered_at": "2026-12-28T00:50:57+00:00",
       "dedupe_key": "6bbf44f027038e413473",
       "first_seen_at": "2026-12-28T00:51:05+00:00",
-      "last_seen_at": "2026-12-28T00:51:05+00:00",
+      "last_seen_at": "2026-12-28T07:50:14+00:00",
       "notified": true
     },
     "ac8cb7dcbdab48fb0f59": {
@@ -8011,7 +8088,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "852f71f863d9207470ef",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-28T00:51:05+00:00",
+      "last_seen_at": "2026-12-28T07:50:14+00:00",
       "notified": false
     },
     "3b274436cdb0075eada9": {
@@ -8043,7 +8120,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "3b274436cdb0075eada9",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-28T00:51:05+00:00",
+      "last_seen_at": "2026-12-28T07:50:14+00:00",
       "notified": false
     },
     "2468034177b5ccb536be": {
@@ -8215,7 +8292,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "8c6a9f980b63f0cd20c0",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-28T00:51:05+00:00",
+      "last_seen_at": "2026-12-28T07:50:14+00:00",
       "notified": false
     },
     "94a10c50baa27da1342e": {
@@ -8327,7 +8404,7 @@
       "discovered_at": "2026-12-25T01:08:28+00:00",
       "dedupe_key": "51ca188407c395881224",
       "first_seen_at": "2026-12-25T01:08:40+00:00",
-      "last_seen_at": "2026-12-28T00:51:05+00:00",
+      "last_seen_at": "2026-12-28T07:50:14+00:00",
       "notified": true
     },
     "d5c5bb8aa014c7b20b8f": {
@@ -8385,7 +8462,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "77b40dc9b2b0f440d266",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-28T00:51:05+00:00",
+      "last_seen_at": "2026-12-28T07:50:14+00:00",
       "notified": false
     },
     "2bd078d1bc70f5fa89df": {
@@ -8626,7 +8703,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "f3ae598c35aa71fa78a8",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-28T00:51:05+00:00",
+      "last_seen_at": "2026-12-28T07:50:14+00:00",
       "notified": false
     },
     "c1349301cc8ad02c7829": {
@@ -9126,7 +9203,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "729d2b9a17ab967bf3fa",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-28T00:51:05+00:00",
+      "last_seen_at": "2026-12-28T07:50:14+00:00",
       "notified": false
     },
     "adee9d92cb5cd9981de8": {
@@ -9159,7 +9236,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "adee9d92cb5cd9981de8",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-28T00:51:05+00:00",
+      "last_seen_at": "2026-12-28T07:50:14+00:00",
       "notified": false
     },
     "8e73b2b9c5a506d3b148": {
@@ -9287,7 +9364,7 @@
       "discovered_at": "2026-12-28T00:50:53+00:00",
       "dedupe_key": "9cf9efc0274aeb625427",
       "first_seen_at": "2026-12-28T00:51:05+00:00",
-      "last_seen_at": "2026-12-28T00:51:05+00:00",
+      "last_seen_at": "2026-12-28T07:50:14+00:00",
       "notified": true
     },
     "cb0f7e095375478fec53": {
@@ -9317,7 +9394,7 @@
       "discovered_at": "2026-12-24T20:48:29+00:00",
       "dedupe_key": "cb0f7e095375478fec53",
       "first_seen_at": "2026-12-24T20:48:43+00:00",
-      "last_seen_at": "2026-12-28T00:51:05+00:00",
+      "last_seen_at": "2026-12-28T07:50:14+00:00",
       "notified": true
     },
     "51390780d5a49d82e4e5": {
@@ -9451,7 +9528,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "fdbb33590b570339caec",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-28T00:51:05+00:00",
+      "last_seen_at": "2026-12-28T07:50:14+00:00",
       "notified": false
     },
     "e90d5f1ff30628d10fc4": {
@@ -9555,7 +9632,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "fbef70d6497a0f27042a",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-28T00:51:05+00:00",
+      "last_seen_at": "2026-12-28T07:50:14+00:00",
       "notified": false
     },
     "b24d5a7e9a2e659eb7ba": {
@@ -9585,7 +9662,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "b24d5a7e9a2e659eb7ba",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-28T00:51:05+00:00",
+      "last_seen_at": "2026-12-28T07:50:14+00:00",
       "notified": false
     }
   }

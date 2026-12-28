@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T07:50:14+00:00",
-  "total_tracked": 344,
+  "updated_at": "2026-12-28T18:42:36+00:00",
+  "total_tracked": 348,
   "runs": [
     {
       "timestamp": "2026-12-22T20:11:40+00:00",
@@ -548,6 +548,29 @@
         "jobicy": 150,
         "himalayas": 40,
         "weworkremotely": 488,
+        "arbeitnow": 600,
+        "google_news_rss": 30,
+        "ats_boards": 0,
+        "optional_apis": 0
+      },
+      "errors": []
+    },
+    {
+      "timestamp": "2026-12-28T18:42:36+00:00",
+      "fetched_total": 1507,
+      "matched_this_run": 27,
+      "new_matches": 4,
+      "alert_candidates": 4,
+      "telegram_sent": 4,
+      "telegram_configured": true,
+      "dry_run": false,
+      "sources": {
+        "linkedin": 0,
+        "remotive": 30,
+        "remoteok": 198,
+        "jobicy": 150,
+        "himalayas": 40,
+        "weworkremotely": 459,
         "arbeitnow": 600,
         "google_news_rss": 30,
         "ats_boards": 0,
@@ -2637,6 +2660,34 @@
       "dedupe_key": "3cbf01b26b818ccb79e0",
       "first_seen_at": "2026-12-24T15:01:01+00:00",
       "last_seen_at": "2026-12-24T20:48:43+00:00",
+      "notified": true
+    },
+    "aaf1f313051249be21c1": {
+      "title": "Senior Account Executive (Education) - ROMENA",
+      "company": "Instructure",
+      "location": "UAE",
+      "url": "https://jobicy.com/jobs/172375-senior-account-executive-education-romena-2",
+      "source": "jobicy",
+      "description": "At Instructure, we believe in the power of people to grow and succeed throughout their lives. Our goal is to amplify that power by creating intuitive products that simplify learning and personal development, facilitate meaningful relationships, and inspire people to go further in their education and careers.We do this by giving smart, creative, passionate people…",
+      "posted_at": "2026-12-28T04:57:26+00:00",
+      "salary": "",
+      "job_type": "Full-Time",
+      "remote": true,
+      "tags": [
+        "Sales"
+      ],
+      "score": 92,
+      "match_reasons": [
+        "Remote (MENA / Lebanon / EMEA)",
+        "Sales/BD (account executive)",
+        "Seniority (senior)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "MENA / Lebanon Remote",
+      "discovered_at": "2026-12-28T18:42:27+00:00",
+      "dedupe_key": "aaf1f313051249be21c1",
+      "first_seen_at": "2026-12-28T18:42:36+00:00",
+      "last_seen_at": "2026-12-28T18:42:36+00:00",
       "notified": true
     },
     "d32cea848d28bbdb329c": {
@@ -4942,7 +4993,7 @@
       "discovered_at": "2026-12-23T20:06:55+00:00",
       "dedupe_key": "7e389f2efb1a21ec1c31",
       "first_seen_at": "2026-12-23T20:07:13+00:00",
-      "last_seen_at": "2026-12-28T07:50:14+00:00",
+      "last_seen_at": "2026-12-28T18:42:36+00:00",
       "notified": true
     },
     "d3b23bee8e7118379a0c": {
@@ -5576,7 +5627,7 @@
       "discovered_at": "2026-12-27T20:57:07+00:00",
       "dedupe_key": "5faa39620f623f812595",
       "first_seen_at": "2026-12-27T20:57:17+00:00",
-      "last_seen_at": "2026-12-28T07:50:14+00:00",
+      "last_seen_at": "2026-12-28T18:42:36+00:00",
       "notified": true
     },
     "9b12f1b4602556ea3ea1": {
@@ -5716,7 +5767,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "6c33f4bb0086100ffad6",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-28T07:50:14+00:00",
+      "last_seen_at": "2026-12-28T18:42:36+00:00",
       "notified": false
     },
     "def5d36b086afd918823": {
@@ -5771,6 +5822,35 @@
       "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": true
     },
+    "ddc78401fe9c560d2861": {
+      "title": "(Senior) Business Development Manager",
+      "company": "Klink Labs",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/klink-labs/senior-business-development-manager-berlin-72329",
+      "source": "arbeitnow",
+      "description": "Location: Lisbon, Portugal (remote worldwide possible) · Type: Full-time · Reports to: Co-founder About Klink Labs Klink is a rewards and performance marketing platform connecting advertisers, users and publishers through measurable results. We help apps, games and brands acquire high-intent users through rewarded actions, and we help publishers monetise their audiences through our offerwall and A...",
+      "posted_at": "1798464681",
+      "salary": "",
+      "job_type": "Permanent employment, manager",
+      "remote": true,
+      "tags": [
+        "Remote",
+        "Business Development"
+      ],
+      "score": 80,
+      "match_reasons": [
+        "Remote (Global / Anywhere)",
+        "Sales/BD (business development)",
+        "Seniority (manager)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "Global Remote",
+      "discovered_at": "2026-12-28T18:42:29+00:00",
+      "dedupe_key": "ddc78401fe9c560d2861",
+      "first_seen_at": "2026-12-28T18:42:36+00:00",
+      "last_seen_at": "2026-12-28T18:42:36+00:00",
+      "notified": true
+    },
     "5bc58222a1af707c6075": {
       "title": "Business Development Representative, Middle East",
       "company": "Chainguard",
@@ -5795,7 +5875,7 @@
       "discovered_at": "2026-12-28T07:50:08+00:00",
       "dedupe_key": "5bc58222a1af707c6075",
       "first_seen_at": "2026-12-28T07:50:14+00:00",
-      "last_seen_at": "2026-12-28T07:50:14+00:00",
+      "last_seen_at": "2026-12-28T18:42:36+00:00",
       "notified": true
     },
     "7be6d5ff2267b4a0aedc": {
@@ -5822,7 +5902,7 @@
       "discovered_at": "2026-12-28T00:50:57+00:00",
       "dedupe_key": "7be6d5ff2267b4a0aedc",
       "first_seen_at": "2026-12-28T00:51:05+00:00",
-      "last_seen_at": "2026-12-28T07:50:14+00:00",
+      "last_seen_at": "2026-12-28T18:42:36+00:00",
       "notified": true
     },
     "5e98c6fbdac16daf9048": {
@@ -6480,7 +6560,7 @@
       "discovered_at": "2026-12-22T20:11:26+00:00",
       "dedupe_key": "2b9af5858ffc6d50d157",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-28T07:50:14+00:00",
+      "last_seen_at": "2026-12-28T18:42:36+00:00",
       "notified": false
     },
     "9eedcc726a3f78aa6fcc": {
@@ -6758,6 +6838,48 @@
       "dedupe_key": "67853b21e12aee119f0e",
       "first_seen_at": "2026-12-23T00:13:58+00:00",
       "last_seen_at": "2026-12-23T00:13:58+00:00",
+      "notified": true
+    },
+    "2e992118a25f2356070d": {
+      "title": "Social Media Manager",
+      "company": "Binance",
+      "location": "Australia, Hong Kong, Malaysia, Singapore, United Arab Emirates",
+      "url": "https://himalayas.app/companies/binance/jobs/social-media-manager",
+      "source": "himalayas",
+      "description": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users.",
+      "posted_at": "1798477027",
+      "salary": "",
+      "job_type": "Full Time",
+      "remote": true,
+      "tags": [
+        "Social-Media-Manager",
+        "Social-Media-Specialist",
+        "Content-Manager",
+        "Digital-Marketing-Manager",
+        "Social-Media-Strategist",
+        "Social-Media-Marketing-Manager",
+        "Social-Media-Content-Manager",
+        "Social-Media-Account-Manager",
+        "Social-Content-Manager",
+        "Social-Media-Community-Manager",
+        "Social-Media-Communications-Manager",
+        "Social-Community-Manager",
+        "Social-Media-Management",
+        "Marketing",
+        "Content Creator"
+      ],
+      "score": 78,
+      "match_reasons": [
+        "Remote (MENA / Lebanon / EMEA)",
+        "Commercial tag match",
+        "Seniority (manager)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "MENA / Lebanon Remote",
+      "discovered_at": "2026-12-28T18:42:27+00:00",
+      "dedupe_key": "2e992118a25f2356070d",
+      "first_seen_at": "2026-12-28T18:42:36+00:00",
+      "last_seen_at": "2026-12-28T18:42:36+00:00",
       "notified": true
     },
     "04376b42ed7cc09b7be3": {
@@ -7526,7 +7648,7 @@
       "discovered_at": "2026-12-28T07:50:09+00:00",
       "dedupe_key": "4db2c6a53293dccf89e8",
       "first_seen_at": "2026-12-28T07:50:14+00:00",
-      "last_seen_at": "2026-12-28T07:50:14+00:00",
+      "last_seen_at": "2026-12-28T18:42:36+00:00",
       "notified": true
     },
     "ff952a332a0f49d04bc5": {
@@ -7586,7 +7708,7 @@
       "discovered_at": "2026-12-28T00:50:57+00:00",
       "dedupe_key": "d6a04e7093fe58cbaea4",
       "first_seen_at": "2026-12-28T00:51:05+00:00",
-      "last_seen_at": "2026-12-28T07:50:14+00:00",
+      "last_seen_at": "2026-12-28T18:42:36+00:00",
       "notified": true
     },
     "16426565e3f0b803deeb": {
@@ -7695,7 +7817,7 @@
       "discovered_at": "2026-12-25T15:36:36+00:00",
       "dedupe_key": "a4ddb9797fdd317074a0",
       "first_seen_at": "2026-12-25T15:36:56+00:00",
-      "last_seen_at": "2026-12-28T07:50:14+00:00",
+      "last_seen_at": "2026-12-28T18:42:36+00:00",
       "notified": false
     },
     "b422a67a0a96882546a1": {
@@ -7726,7 +7848,7 @@
       "discovered_at": "2026-12-24T15:00:42+00:00",
       "dedupe_key": "b422a67a0a96882546a1",
       "first_seen_at": "2026-12-24T15:01:01+00:00",
-      "last_seen_at": "2026-12-28T07:50:14+00:00",
+      "last_seen_at": "2026-12-28T18:42:36+00:00",
       "notified": false
     },
     "4039812e3e787e489dbf": {
@@ -7837,7 +7959,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "a7b9a384e29715571f97",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-28T07:50:14+00:00",
+      "last_seen_at": "2026-12-28T18:42:36+00:00",
       "notified": false
     },
     "edb3ac9479782a6e6287": {
@@ -7889,7 +8011,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "300a7b55ba91207b3344",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-28T07:50:14+00:00",
+      "last_seen_at": "2026-12-28T18:42:36+00:00",
       "notified": false
     },
     "41a2485c8ec3879e3345": {
@@ -7944,7 +8066,7 @@
       "discovered_at": "2026-12-25T07:56:59+00:00",
       "dedupe_key": "a51eca9c9b5bed333de8",
       "first_seen_at": "2026-12-25T07:57:20+00:00",
-      "last_seen_at": "2026-12-28T07:50:14+00:00",
+      "last_seen_at": "2026-12-28T18:42:36+00:00",
       "notified": true
     },
     "6bbf44f027038e413473": {
@@ -7972,7 +8094,7 @@
       "discovered_at": "2026-12-28T00:50:57+00:00",
       "dedupe_key": "6bbf44f027038e413473",
       "first_seen_at": "2026-12-28T00:51:05+00:00",
-      "last_seen_at": "2026-12-28T07:50:14+00:00",
+      "last_seen_at": "2026-12-28T18:42:36+00:00",
       "notified": true
     },
     "ac8cb7dcbdab48fb0f59": {
@@ -8088,7 +8210,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "852f71f863d9207470ef",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-28T07:50:14+00:00",
+      "last_seen_at": "2026-12-28T18:42:36+00:00",
       "notified": false
     },
     "3b274436cdb0075eada9": {
@@ -8120,7 +8242,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "3b274436cdb0075eada9",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-28T07:50:14+00:00",
+      "last_seen_at": "2026-12-28T18:42:36+00:00",
       "notified": false
     },
     "2468034177b5ccb536be": {
@@ -8292,7 +8414,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "8c6a9f980b63f0cd20c0",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-28T07:50:14+00:00",
+      "last_seen_at": "2026-12-28T18:42:36+00:00",
       "notified": false
     },
     "94a10c50baa27da1342e": {
@@ -8404,7 +8526,35 @@
       "discovered_at": "2026-12-25T01:08:28+00:00",
       "dedupe_key": "51ca188407c395881224",
       "first_seen_at": "2026-12-25T01:08:40+00:00",
-      "last_seen_at": "2026-12-28T07:50:14+00:00",
+      "last_seen_at": "2026-12-28T18:42:36+00:00",
+      "notified": true
+    },
+    "085bd4e07a6f366f9ac0": {
+      "title": "Marketing Partner – Facebook & Google Ads",
+      "company": "SerpNames.com",
+      "location": "Anywhere in the World",
+      "url": "https://weworkremotely.com/remote-jobs/serpnames-com-marketing-partner-facebook-google-ads",
+      "source": "weworkremotely",
+      "description": "Headquarters: India URL: https://serpnames.com/ Company: SerpNames Location: Fully Remote Type: Full-time, Long-term About Us SerpNames is a marketplace for premium aged domains that helps SEO professionals, agencies, and businesses improve their search visibility and rankings. Learn more about us at SerpNames.com and explore our Marketplace . About the Role We're looking for an experienced market...",
+      "posted_at": "Mon, 28 Dec 2026 12:40:32 +0000",
+      "salary": "",
+      "job_type": "Full-Time",
+      "remote": true,
+      "tags": [
+        "Sales and Marketing",
+        "Facebook Paid Ads and Google Ads"
+      ],
+      "score": 62,
+      "match_reasons": [
+        "Remote (Global / Anywhere)",
+        "Growth/Mkt (marketing)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "Global Remote",
+      "discovered_at": "2026-12-28T18:42:28+00:00",
+      "dedupe_key": "085bd4e07a6f366f9ac0",
+      "first_seen_at": "2026-12-28T18:42:36+00:00",
+      "last_seen_at": "2026-12-28T18:42:36+00:00",
       "notified": true
     },
     "d5c5bb8aa014c7b20b8f": {
@@ -8703,7 +8853,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "f3ae598c35aa71fa78a8",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-28T07:50:14+00:00",
+      "last_seen_at": "2026-12-28T18:42:36+00:00",
       "notified": false
     },
     "c1349301cc8ad02c7829": {
@@ -9364,7 +9514,7 @@
       "discovered_at": "2026-12-28T00:50:53+00:00",
       "dedupe_key": "9cf9efc0274aeb625427",
       "first_seen_at": "2026-12-28T00:51:05+00:00",
-      "last_seen_at": "2026-12-28T07:50:14+00:00",
+      "last_seen_at": "2026-12-28T18:42:36+00:00",
       "notified": true
     },
     "cb0f7e095375478fec53": {
@@ -9394,7 +9544,7 @@
       "discovered_at": "2026-12-24T20:48:29+00:00",
       "dedupe_key": "cb0f7e095375478fec53",
       "first_seen_at": "2026-12-24T20:48:43+00:00",
-      "last_seen_at": "2026-12-28T07:50:14+00:00",
+      "last_seen_at": "2026-12-28T18:42:36+00:00",
       "notified": true
     },
     "51390780d5a49d82e4e5": {
@@ -9528,7 +9678,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "fdbb33590b570339caec",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-28T07:50:14+00:00",
+      "last_seen_at": "2026-12-28T18:42:36+00:00",
       "notified": false
     },
     "e90d5f1ff30628d10fc4": {
@@ -9632,7 +9782,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "fbef70d6497a0f27042a",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-28T07:50:14+00:00",
+      "last_seen_at": "2026-12-28T18:42:36+00:00",
       "notified": false
     },
     "b24d5a7e9a2e659eb7ba": {

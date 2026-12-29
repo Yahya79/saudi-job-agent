@@ -1,10 +1,10 @@
 # Saudi Arabia & Remote Sales Job Digest
 
-**Updated:** 2026-12-29 09:54 UTC  
-**Scanned:** 1559 listings across 10 sources  
+**Updated:** 2026-12-29 17:47 UTC  
+**Scanned:** 1524 listings across 10 sources  
 **Matched (tracked):** 250  
-**New this run:** 24  
-**Telegram alerts sent:** 15
+**New this run:** 13  
+**Telegram alerts sent:** 13
 
 | Score | Bucket | Title | Company | Location | Source | Posted |
 |------:|--------|-------|---------|----------|--------|--------|
@@ -13,6 +13,15 @@
 | 100 | Saudi Arabia | [Cluster Director of Sales & Marketing](https://sa.linkedin.com/jobs/view/cluster-director-of-sales-marketing-at-hilton-4505423925?position=5&pageNum=0&trackingId=2hFFbcbGSPexnd4oI2g9JQ%3D%3D) | Hilton | Saudi Arabia | `linkedin` | 2026-12-22 |
 | 98 | Saudi Arabia | [Business Development Manager](https://sa.linkedin.com/jobs/view/business-development-manager-at-hellence-4504294779?position=8&pageNum=0&trackingId=J%2F4DNugTPBD6Zx3XSnhS3A%3D%3D) | HELLENCE | Jiddah, Makkah, Saudi Arabia | `linkedin` | 2026-12-26 |
 | 98 | Saudi Arabia | [Senior Business Development Representative](https://sa.linkedin.com/jobs/view/senior-business-development-representative-at-kafaratplus-%D9%83%D9%81%D8%B1%D8%A7%D8%AA-%D8%A8%D9%84%D8%B3-4504267158?position=7&pageNum=0&trackingId=GuFv%2FhzyczZ%2FOrCT0kQC6w%3D%3D) | Kafaratplus \| كفرات بلس | Riyadh, Riyadh, Saudi Arabia | `linkedin` | 2026-12-25 |
+| 96 | Saudi Arabia | [Sales Manager](https://sa.linkedin.com/jobs/view/sales-manager-at-kaya-clinic-arabia-4505077737?position=1&pageNum=0&trackingId=6zCLlt1WTpfwaYCvLhDVnA%3D%3D) | Kaya Clinic Arabia | Riyadh, Saudi Arabia | `linkedin` | 2026-12-29 |
+| 96 | Saudi Arabia | [Area Sales Manager](https://sa.linkedin.com/jobs/view/area-sales-manager-at-apparel-group-4375690425?position=8&pageNum=0&trackingId=amdoX6CA%2Fk6WtC4zMHOVAA%3D%3D) | Apparel Group | Riyadh, Riyadh, Saudi Arabia | `linkedin` | 2026-12-29 |
+| 96 | Saudi Arabia | [Key Account Management Lead](https://sa.linkedin.com/jobs/view/key-account-management-lead-at-keeta-4505881335?position=10&pageNum=0&trackingId=Zaa0c9RtZC9RtxebjVGoHA%3D%3D) | Keeta | Riyadh, Saudi Arabia | `linkedin` | 2026-12-29 |
+| 96 | Saudi Arabia | [Business Development Manager - Data Centers, KSA](https://sa.linkedin.com/jobs/view/business-development-manager-data-centers-ksa-at-aggreko-4499268983?position=2&pageNum=0&trackingId=7fMkxTYd3yRF%2FFgNefQAMg%3D%3D) | Aggreko | Riyadh, Riyadh, Saudi Arabia | `linkedin` | 2026-12-29 |
+| 96 | Saudi Arabia | [Business Development Lead](https://sa.linkedin.com/jobs/view/business-development-lead-at-%D9%87%D9%85%D9%8A%D9%85-l-%D8%BA%D8%B3%D9%8A%D9%84-%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-4507060186?position=5&pageNum=0&trackingId=ps%2BY4f1x0qziaLNNQ0KNKQ%3D%3D) | هميم l غسيل سيارات | Jeddah, Makkah, Saudi Arabia | `linkedin` | 2026-12-29 |
+| 96 | Saudi Arabia | [Business Development Manager – ELV & ICT Systems](https://sa.linkedin.com/jobs/view/business-development-manager-%E2%80%93-elv-ict-systems-at-logo-doo-4507038310?position=6&pageNum=0&trackingId=pm1Gzd7%2BJWLnY5SYy9k50g%3D%3D) | LOGO DOO | Riyadh, Saudi Arabia | `linkedin` | 2026-12-29 |
+| 96 | Saudi Arabia | [Partnership Sales Senior Specialist](https://sa.linkedin.com/jobs/view/partnership-sales-senior-specialist-at-al-ahli-club-company-4507047261?position=7&pageNum=0&trackingId=OLYAPj4NjBzumNON6GzXSQ%3D%3D) | Al-Ahli Club Company | Jeddah, Makkah, Saudi Arabia | `linkedin` | 2026-12-29 |
+| 96 | Saudi Arabia | [Business Development Manager (Arabic Speakers)](https://sa.linkedin.com/jobs/view/business-development-manager-arabic-speakers-at-alphax-4505832649?position=8&pageNum=0&trackingId=Qj%2Fdees%2FuxTQGfw994TktQ%3D%3D) | AlphaX | Saudi Arabia | `linkedin` | 2026-12-29 |
+| 96 | Saudi Arabia | [Senior Manager Sales Business Development](https://sa.linkedin.com/jobs/view/senior-manager-sales-business-development-at-wakecap-4505086332?position=10&pageNum=0&trackingId=T%2Fyn0sFOUIAMjPAfskUsGg%3D%3D) | WakeCap | Al Khobar, Eastern, Saudi Arabia | `linkedin` | 2026-12-29 |
 | 96 | Saudi Arabia | [Hotel Sales Manager](https://sa.linkedin.com/jobs/view/hotel-sales-manager-at-%D8%B4%D8%B1%D9%83%D8%A9-%D8%B3%D9%84%D9%8A%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D8%A7%D8%AC%D8%AD%D9%8A-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%D8%A9-4505062696?position=3&pageNum=0&trackingId=rQ1KPkQ%2FDI7vBWCnpkwKkw%3D%3D) | شركة سليمان الراجحي العقارية | Makkah Region | `linkedin` | 2026-12-29 |
 | 96 | Saudi Arabia | [Medical Device Sales Manager](https://sa.linkedin.com/jobs/view/medical-device-sales-manager-at-wego-medical-international-co-ltd-4502102597?position=4&pageNum=0&trackingId=qTx6LiJP6kEsQuWVHaRgsQ%3D%3D) | WEGO MEDICAL INTERNATIONAL CO.,LTD | Saudi Arabia | `linkedin` | 2026-12-29 |
 | 96 | Saudi Arabia | [B2B Sales Manager](https://sa.linkedin.com/jobs/view/b2b-sales-manager-at-jobskey-search-and-selection-4504772805?position=5&pageNum=0&trackingId=Yf4uTeBG%2FxzLcf2o5D%2FylQ%3D%3D) | Jobskey Search and Selection | Jeddah, Makkah, Saudi Arabia | `linkedin` | 2026-12-29 |
@@ -59,12 +68,3 @@
 | 96 | Saudi Arabia | [Sales Manager – Combustion Services](https://sa.linkedin.com/jobs/view/sales-manager-%E2%80%93-combustion-services-at-koch-4478687094?position=4&pageNum=0&trackingId=Sso13kHvydautUr6zlB1yA%3D%3D) | Koch | Dammam, Eastern, Saudi Arabia | `linkedin` | 2026-12-24 |
 | 96 | Saudi Arabia | [Sr. Sales Manager New Apparatus (Saudi & Bahrain)](https://sa.linkedin.com/jobs/view/sr-sales-manager-new-apparatus-saudi-bahrain-at-ebara-elliott-energy-4503886983?position=10&pageNum=0&trackingId=IU60bHFSmy%2FNEpwKtUdz9Q%3D%3D) | Ebara Elliott Energy | Eastern Region | `linkedin` | 2026-12-24 |
 | 96 | Saudi Arabia | [Manager Business Development](https://sa.linkedin.com/jobs/view/manager-business-development-at-qsr-brands-4504209251?position=2&pageNum=0&trackingId=i%2B4fWiZlosIZENWu%2FyhdBg%3D%3D) | QSR Brands | Makkah Region | `linkedin` | 2026-12-24 |
-| 96 | Saudi Arabia | [Business Development Manager](https://sa.linkedin.com/jobs/view/business-development-manager-at-qima-4472764600?position=3&pageNum=0&trackingId=ArvWRfQUaQtqwuS4hEeTiQ%3D%3D) | QIMA | Riyadh, Riyadh, Saudi Arabia | `linkedin` | 2026-12-24 |
-| 96 | Saudi Arabia | [Senior Business Development Specialist](https://sa.linkedin.com/jobs/view/senior-business-development-specialist-at-confidential-4503897770?position=4&pageNum=0&trackingId=DTkdnJjBRjyTUI1iibWxmw%3D%3D) | Confidential | Riyadh, Saudi Arabia | `linkedin` | 2026-12-24 |
-| 96 | Saudi Arabia | [Director - Commercial & Partnerships Development (Healthcare Sector) 50013025](https://sa.linkedin.com/jobs/view/director-commercial-partnerships-development-healthcare-sector-50013025-at-qiddiya-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%A9-4473729846?position=9&pageNum=0&trackingId=ILYY3wGGnmPQDr6l6g8DZA%3D%3D) | Qiddiya \| القدية | Riyadh, Riyadh, Saudi Arabia | `linkedin` | 2026-12-24 |
-| 96 | Saudi Arabia | [Sales Account Manager](https://sa.linkedin.com/jobs/view/sales-account-manager-at-cyberani-by-aramco-digital-4506189101?position=5&pageNum=0&trackingId=bseJiQkrlqN5h1zSr8G37A%3D%3D) | Cyberani by aramco digital | Dhahran, Eastern, Saudi Arabia | `linkedin` | 2026-12-24 |
-| 96 | Saudi Arabia | [Senior Business Development Specialist](https://sa.linkedin.com/jobs/view/senior-business-development-specialist-at-confidential-4503897770?position=8&pageNum=0&trackingId=HerI8r9UjJh2ygvMZjwnAg%3D%3D) | Confidential | Riyadh, Saudi Arabia | `linkedin` | 2026-12-24 |
-| 96 | Saudi Arabia | [External Account Manager](https://sa.linkedin.com/jobs/view/external-account-manager-at-brenntag-4366613789?position=10&pageNum=0&trackingId=mkXiYib8mjKQREcOXSrQlQ%3D%3D) | Brenntag | Jeddah, Makkah, Saudi Arabia | `linkedin` | 2026-12-24 |
-| 96 | Saudi Arabia | [Regional Sales Lead](https://sa.linkedin.com/jobs/view/regional-sales-lead-at-extra-united-electronics-co-4506152261?position=1&pageNum=0&trackingId=nkBsFkImM42Er8GUlMpcwA%3D%3D) | eXtra (United Electronics Co.) | Jeddah, Makkah, Saudi Arabia | `linkedin` | 2026-12-24 |
-| 96 | Saudi Arabia | [Sales Manager - Hospitality & Leisure](https://sa.linkedin.com/jobs/view/sales-manager-hospitality-leisure-at-lokanda-4503865520?position=4&pageNum=0&trackingId=UJcqe2jucmubpBzlnFGAGg%3D%3D) | LOKANDA | Eastern, Saudi Arabia | `linkedin` | 2026-12-24 |
-| 96 | Saudi Arabia | [Commercial Manager](https://sa.linkedin.com/jobs/view/commercial-manager-at-confidential-4503807376?position=1&pageNum=0&trackingId=SY52Vq%2BdxLqQEmObXqw%2Bgg%3D%3D) | Confidential | Riyadh, Saudi Arabia | `linkedin` | 2026-12-23 |

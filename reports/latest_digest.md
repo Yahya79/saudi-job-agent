@@ -1,10 +1,10 @@
 # Saudi Arabia & Remote Sales Job Digest
 
-**Updated:** 2026-12-29 17:47 UTC  
-**Scanned:** 1524 listings across 10 sources  
+**Updated:** 2026-12-29 23:13 UTC  
+**Scanned:** 1498 listings across 10 sources  
 **Matched (tracked):** 250  
-**New this run:** 13  
-**Telegram alerts sent:** 13
+**New this run:** 3  
+**Telegram alerts sent:** 3
 
 | Score | Bucket | Title | Company | Location | Source | Posted |
 |------:|--------|-------|---------|----------|--------|--------|
@@ -13,6 +13,7 @@
 | 100 | Saudi Arabia | [Cluster Director of Sales & Marketing](https://sa.linkedin.com/jobs/view/cluster-director-of-sales-marketing-at-hilton-4505423925?position=5&pageNum=0&trackingId=2hFFbcbGSPexnd4oI2g9JQ%3D%3D) | Hilton | Saudi Arabia | `linkedin` | 2026-12-22 |
 | 98 | Saudi Arabia | [Business Development Manager](https://sa.linkedin.com/jobs/view/business-development-manager-at-hellence-4504294779?position=8&pageNum=0&trackingId=J%2F4DNugTPBD6Zx3XSnhS3A%3D%3D) | HELLENCE | Jiddah, Makkah, Saudi Arabia | `linkedin` | 2026-12-26 |
 | 98 | Saudi Arabia | [Senior Business Development Representative](https://sa.linkedin.com/jobs/view/senior-business-development-representative-at-kafaratplus-%D9%83%D9%81%D8%B1%D8%A7%D8%AA-%D8%A8%D9%84%D8%B3-4504267158?position=7&pageNum=0&trackingId=GuFv%2FhzyczZ%2FOrCT0kQC6w%3D%3D) | Kafaratplus \| كفرات بلس | Riyadh, Riyadh, Saudi Arabia | `linkedin` | 2026-12-25 |
+| 96 | MENA / Lebanon Remote | [Regional Partner Manager, EMEA](https://jobicy.com/jobs/173179-regional-partner-manager-emea) | Semgrep | EMEA | `jobicy` | 2026-12-29 |
 | 96 | Saudi Arabia | [Sales Manager](https://sa.linkedin.com/jobs/view/sales-manager-at-kaya-clinic-arabia-4505077737?position=1&pageNum=0&trackingId=6zCLlt1WTpfwaYCvLhDVnA%3D%3D) | Kaya Clinic Arabia | Riyadh, Saudi Arabia | `linkedin` | 2026-12-29 |
 | 96 | Saudi Arabia | [Area Sales Manager](https://sa.linkedin.com/jobs/view/area-sales-manager-at-apparel-group-4375690425?position=8&pageNum=0&trackingId=amdoX6CA%2Fk6WtC4zMHOVAA%3D%3D) | Apparel Group | Riyadh, Riyadh, Saudi Arabia | `linkedin` | 2026-12-29 |
 | 96 | Saudi Arabia | [Key Account Management Lead](https://sa.linkedin.com/jobs/view/key-account-management-lead-at-keeta-4505881335?position=10&pageNum=0&trackingId=Zaa0c9RtZC9RtxebjVGoHA%3D%3D) | Keeta | Riyadh, Saudi Arabia | `linkedin` | 2026-12-29 |
@@ -67,4 +68,3 @@
 | 96 | Saudi Arabia | [Sales Manager - BES](https://sa.linkedin.com/jobs/view/sales-manager-bes-at-brenntag-4493290638?position=1&pageNum=0&trackingId=Ih7NcrqvdNpDoVt3o2sM1Q%3D%3D) | Brenntag | Jeddah, Makkah, Saudi Arabia | `linkedin` | 2026-12-24 |
 | 96 | Saudi Arabia | [Sales Manager – Combustion Services](https://sa.linkedin.com/jobs/view/sales-manager-%E2%80%93-combustion-services-at-koch-4478687094?position=4&pageNum=0&trackingId=Sso13kHvydautUr6zlB1yA%3D%3D) | Koch | Dammam, Eastern, Saudi Arabia | `linkedin` | 2026-12-24 |
 | 96 | Saudi Arabia | [Sr. Sales Manager New Apparatus (Saudi & Bahrain)](https://sa.linkedin.com/jobs/view/sr-sales-manager-new-apparatus-saudi-bahrain-at-ebara-elliott-energy-4503886983?position=10&pageNum=0&trackingId=IU60bHFSmy%2FNEpwKtUdz9Q%3D%3D) | Ebara Elliott Energy | Eastern Region | `linkedin` | 2026-12-24 |
-| 96 | Saudi Arabia | [Manager Business Development](https://sa.linkedin.com/jobs/view/manager-business-development-at-qsr-brands-4504209251?position=2&pageNum=0&trackingId=i%2B4fWiZlosIZENWu%2FyhdBg%3D%3D) | QSR Brands | Makkah Region | `linkedin` | 2026-12-24 |

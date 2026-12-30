@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T23:13:15+00:00",
-  "total_tracked": 408,
+  "updated_at": "2026-12-30T03:40:08+00:00",
+  "total_tracked": 410,
   "runs": [
     {
       "timestamp": "2026-12-22T20:11:40+00:00",
@@ -669,6 +669,29 @@
         "optional_apis": 0
       },
       "errors": []
+    },
+    {
+      "timestamp": "2026-12-30T03:40:08+00:00",
+      "fetched_total": 1516,
+      "matched_this_run": 35,
+      "new_matches": 2,
+      "alert_candidates": 2,
+      "telegram_sent": 2,
+      "telegram_configured": true,
+      "dry_run": false,
+      "sources": {
+        "linkedin": 14,
+        "remotive": 30,
+        "remoteok": 198,
+        "jobicy": 150,
+        "himalayas": 40,
+        "weworkremotely": 454,
+        "arbeitnow": 600,
+        "google_news_rss": 30,
+        "ats_boards": 0,
+        "optional_apis": 0
+      },
+      "errors": []
     }
   ],
   "jobs": {
@@ -831,7 +854,7 @@
       "discovered_at": "2026-12-29T23:13:09+00:00",
       "dedupe_key": "450de6c1ba920cd35ed5",
       "first_seen_at": "2026-12-29T23:13:15+00:00",
-      "last_seen_at": "2026-12-29T23:13:15+00:00",
+      "last_seen_at": "2026-12-30T03:40:08+00:00",
       "notified": true
     },
     "acbf03012804940920ca": {
@@ -857,7 +880,7 @@
       "discovered_at": "2026-12-29T17:46:32+00:00",
       "dedupe_key": "acbf03012804940920ca",
       "first_seen_at": "2026-12-29T17:47:09+00:00",
-      "last_seen_at": "2026-12-29T17:47:09+00:00",
+      "last_seen_at": "2026-12-30T03:40:08+00:00",
       "notified": true
     },
     "3a70ec0b38a3cd97c3c6": {
@@ -883,7 +906,7 @@
       "discovered_at": "2026-12-29T17:46:32+00:00",
       "dedupe_key": "3a70ec0b38a3cd97c3c6",
       "first_seen_at": "2026-12-29T17:47:09+00:00",
-      "last_seen_at": "2026-12-29T17:47:09+00:00",
+      "last_seen_at": "2026-12-30T03:40:08+00:00",
       "notified": true
     },
     "ac5cd07c876ba27c607f": {
@@ -909,7 +932,7 @@
       "discovered_at": "2026-12-29T17:46:32+00:00",
       "dedupe_key": "ac5cd07c876ba27c607f",
       "first_seen_at": "2026-12-29T17:47:09+00:00",
-      "last_seen_at": "2026-12-29T17:47:09+00:00",
+      "last_seen_at": "2026-12-30T03:40:08+00:00",
       "notified": true
     },
     "25fc59b4f244a8344d58": {
@@ -1091,7 +1114,7 @@
       "discovered_at": "2026-12-29T09:53:53+00:00",
       "dedupe_key": "a3543642062e7979975d",
       "first_seen_at": "2026-12-29T09:54:28+00:00",
-      "last_seen_at": "2026-12-29T17:47:09+00:00",
+      "last_seen_at": "2026-12-30T03:40:08+00:00",
       "notified": true
     },
     "4b5c25c24071f2da9321": {
@@ -1117,7 +1140,7 @@
       "discovered_at": "2026-12-29T09:53:53+00:00",
       "dedupe_key": "4b5c25c24071f2da9321",
       "first_seen_at": "2026-12-29T09:54:28+00:00",
-      "last_seen_at": "2026-12-29T17:47:09+00:00",
+      "last_seen_at": "2026-12-30T03:40:08+00:00",
       "notified": true
     },
     "6d5a636bb0d5725ec09d": {
@@ -1143,7 +1166,7 @@
       "discovered_at": "2026-12-29T09:53:53+00:00",
       "dedupe_key": "6d5a636bb0d5725ec09d",
       "first_seen_at": "2026-12-29T09:54:28+00:00",
-      "last_seen_at": "2026-12-29T17:47:09+00:00",
+      "last_seen_at": "2026-12-30T03:40:08+00:00",
       "notified": true
     },
     "53b840e3d6ea73b0294a": {
@@ -1169,7 +1192,7 @@
       "discovered_at": "2026-12-29T09:53:53+00:00",
       "dedupe_key": "53b840e3d6ea73b0294a",
       "first_seen_at": "2026-12-29T09:54:28+00:00",
-      "last_seen_at": "2026-12-29T17:47:09+00:00",
+      "last_seen_at": "2026-12-30T03:40:08+00:00",
       "notified": true
     },
     "55c39d63207d1abcaa1e": {
@@ -3225,7 +3248,7 @@
       "discovered_at": "2026-12-29T17:46:50+00:00",
       "dedupe_key": "d67909ad658e9834999f",
       "first_seen_at": "2026-12-29T17:47:09+00:00",
-      "last_seen_at": "2026-12-29T23:13:15+00:00",
+      "last_seen_at": "2026-12-30T03:40:08+00:00",
       "notified": true
     },
     "d34c56825d4604894bf9": {
@@ -3834,6 +3857,32 @@
       "first_seen_at": "2026-12-22T20:11:40+00:00",
       "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
+    },
+    "e30a79b99747cedbb924": {
+      "title": "Regional Sales Manager, PureWick",
+      "company": "BD",
+      "location": "Riyadh, Saudi Arabia",
+      "url": "https://sa.linkedin.com/jobs/view/regional-sales-manager-purewick-at-bd-4507076479?position=2&pageNum=0&trackingId=4lifB6vMXLsqg3dsZo3TDw%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2026-12-29",
+      "salary": "",
+      "job_type": "",
+      "remote": false,
+      "tags": [],
+      "score": 91,
+      "match_reasons": [
+        "Saudi Arabia",
+        "Sales/BD (sales)",
+        "Seniority (manager)",
+        "Posted <3d ago"
+      ],
+      "region_bucket": "Saudi Arabia",
+      "discovered_at": "2026-12-30T03:39:42+00:00",
+      "dedupe_key": "e30a79b99747cedbb924",
+      "first_seen_at": "2026-12-30T03:40:08+00:00",
+      "last_seen_at": "2026-12-30T03:40:08+00:00",
+      "notified": true
     },
     "cbc56591f2dd216f7922": {
       "title": "District Sales Manager",
@@ -5324,7 +5373,7 @@
       "discovered_at": "2026-12-29T17:46:32+00:00",
       "dedupe_key": "3305d2378d115934fc3a",
       "first_seen_at": "2026-12-29T17:47:09+00:00",
-      "last_seen_at": "2026-12-29T17:47:09+00:00",
+      "last_seen_at": "2026-12-30T03:40:08+00:00",
       "notified": true
     },
     "2e13d85ae527847926e9": {
@@ -6101,7 +6150,7 @@
       "discovered_at": "2026-12-23T20:06:55+00:00",
       "dedupe_key": "7e389f2efb1a21ec1c31",
       "first_seen_at": "2026-12-23T20:07:13+00:00",
-      "last_seen_at": "2026-12-29T23:13:15+00:00",
+      "last_seen_at": "2026-12-30T03:40:08+00:00",
       "notified": true
     },
     "d3b23bee8e7118379a0c": {
@@ -6927,7 +6976,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "6c33f4bb0086100ffad6",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-29T23:13:15+00:00",
+      "last_seen_at": "2026-12-30T03:40:08+00:00",
       "notified": false
     },
     "def5d36b086afd918823": {
@@ -7031,7 +7080,7 @@
       "discovered_at": "2026-12-29T17:46:50+00:00",
       "dedupe_key": "dfacb6fe29e1a4b28108",
       "first_seen_at": "2026-12-29T17:47:09+00:00",
-      "last_seen_at": "2026-12-29T23:13:15+00:00",
+      "last_seen_at": "2026-12-30T03:40:08+00:00",
       "notified": true
     },
     "dc9d91f742f87cd7a024": {
@@ -7137,7 +7186,7 @@
       "discovered_at": "2026-12-28T07:50:08+00:00",
       "dedupe_key": "5bc58222a1af707c6075",
       "first_seen_at": "2026-12-28T07:50:14+00:00",
-      "last_seen_at": "2026-12-29T23:13:15+00:00",
+      "last_seen_at": "2026-12-30T03:40:08+00:00",
       "notified": true
     },
     "7be6d5ff2267b4a0aedc": {
@@ -7822,7 +7871,7 @@
       "discovered_at": "2026-12-22T20:11:26+00:00",
       "dedupe_key": "2b9af5858ffc6d50d157",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-29T23:13:15+00:00",
+      "last_seen_at": "2026-12-30T03:40:08+00:00",
       "notified": false
     },
     "9eedcc726a3f78aa6fcc": {
@@ -8695,6 +8744,32 @@
       "last_seen_at": "2026-12-22T20:11:40+00:00",
       "notified": false
     },
+    "a7c7cb31a2f82f21183a": {
+      "title": "Every Sales CV Says They Can Sell. This Startup Asks Them to Prove It",
+      "company": "Arageek",
+      "location": "Saudi Arabia",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORlpFYXpqdVZTRnZRSl9kNkVGT3BJR1Q5WGE5aXB4ZDRGeUNaSThZWFppTGxra1c4YU9MY19hYXVqVGhCdklwdDJuNTN0dWVqSjk3RUlPMFI2MjBILWRVSEpDeEQzTmJjVWNQM1FmZk5CdzljaVJzWUVQd2pzZ2JxMnYtUkJ1RGR0bUt6WmRDeDR2WTM3QU1laGZoSQ?oc=5",
+      "source": "google_news_rss",
+      "description": "Every Sales CV Says They Can Sell. This Startup Asks Them to Prove It Arageek",
+      "posted_at": "Tue, 22 Dec 2026 08:00:00 GMT",
+      "salary": "",
+      "job_type": "",
+      "remote": false,
+      "tags": [
+        "hiring-news"
+      ],
+      "score": 74,
+      "match_reasons": [
+        "Saudi Arabia",
+        "Sales/BD (sales)"
+      ],
+      "region_bucket": "Saudi Arabia",
+      "discovered_at": "2026-12-30T03:40:04+00:00",
+      "dedupe_key": "a7c7cb31a2f82f21183a",
+      "first_seen_at": "2026-12-30T03:40:08+00:00",
+      "last_seen_at": "2026-12-30T03:40:08+00:00",
+      "notified": true
+    },
     "3cd9a9e38b63648bc3cb": {
       "title": "Digital Sales & Business Executive (US Market)",
       "company": "RepairCoreX",
@@ -9160,7 +9235,7 @@
       "discovered_at": "2026-12-29T23:13:10+00:00",
       "dedupe_key": "f562092dc11b659a3fcb",
       "first_seen_at": "2026-12-29T23:13:15+00:00",
-      "last_seen_at": "2026-12-29T23:13:15+00:00",
+      "last_seen_at": "2026-12-30T03:40:08+00:00",
       "notified": true
     },
     "c3e95a300c1eb03b58e4": {
@@ -9187,7 +9262,7 @@
       "discovered_at": "2026-12-29T02:13:56+00:00",
       "dedupe_key": "c3e95a300c1eb03b58e4",
       "first_seen_at": "2026-12-29T02:14:13+00:00",
-      "last_seen_at": "2026-12-29T23:13:15+00:00",
+      "last_seen_at": "2026-12-30T03:40:08+00:00",
       "notified": false
     },
     "4db2c6a53293dccf89e8": {
@@ -9383,7 +9458,7 @@
       "discovered_at": "2026-12-25T15:36:36+00:00",
       "dedupe_key": "a4ddb9797fdd317074a0",
       "first_seen_at": "2026-12-25T15:36:56+00:00",
-      "last_seen_at": "2026-12-29T23:13:15+00:00",
+      "last_seen_at": "2026-12-30T03:40:08+00:00",
       "notified": false
     },
     "b422a67a0a96882546a1": {
@@ -9414,7 +9489,7 @@
       "discovered_at": "2026-12-24T15:00:42+00:00",
       "dedupe_key": "b422a67a0a96882546a1",
       "first_seen_at": "2026-12-24T15:01:01+00:00",
-      "last_seen_at": "2026-12-29T23:13:15+00:00",
+      "last_seen_at": "2026-12-30T03:40:08+00:00",
       "notified": false
     },
     "4039812e3e787e489dbf": {
@@ -9525,7 +9600,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "a7b9a384e29715571f97",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-29T23:13:15+00:00",
+      "last_seen_at": "2026-12-30T03:40:08+00:00",
       "notified": false
     },
     "edb3ac9479782a6e6287": {
@@ -9577,7 +9652,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "300a7b55ba91207b3344",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-29T23:13:15+00:00",
+      "last_seen_at": "2026-12-30T03:40:08+00:00",
       "notified": false
     },
     "41a2485c8ec3879e3345": {
@@ -9632,7 +9707,7 @@
       "discovered_at": "2026-12-25T07:56:59+00:00",
       "dedupe_key": "a51eca9c9b5bed333de8",
       "first_seen_at": "2026-12-25T07:57:20+00:00",
-      "last_seen_at": "2026-12-29T23:13:15+00:00",
+      "last_seen_at": "2026-12-30T03:40:08+00:00",
       "notified": true
     },
     "7809f4d3abaafe9d2ce0": {
@@ -9660,7 +9735,7 @@
       "discovered_at": "2026-12-29T23:13:10+00:00",
       "dedupe_key": "7809f4d3abaafe9d2ce0",
       "first_seen_at": "2026-12-29T23:13:15+00:00",
-      "last_seen_at": "2026-12-29T23:13:15+00:00",
+      "last_seen_at": "2026-12-30T03:40:08+00:00",
       "notified": true
     },
     "6bbf44f027038e413473": {
@@ -9804,7 +9879,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "852f71f863d9207470ef",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-29T23:13:15+00:00",
+      "last_seen_at": "2026-12-30T03:40:08+00:00",
       "notified": false
     },
     "3b274436cdb0075eada9": {
@@ -9836,7 +9911,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "3b274436cdb0075eada9",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-29T23:13:15+00:00",
+      "last_seen_at": "2026-12-30T03:40:08+00:00",
       "notified": false
     },
     "2468034177b5ccb536be": {
@@ -10008,7 +10083,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "8c6a9f980b63f0cd20c0",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-29T23:13:15+00:00",
+      "last_seen_at": "2026-12-30T03:40:08+00:00",
       "notified": false
     },
     "94a10c50baa27da1342e": {
@@ -10120,7 +10195,7 @@
       "discovered_at": "2026-12-25T01:08:28+00:00",
       "dedupe_key": "51ca188407c395881224",
       "first_seen_at": "2026-12-25T01:08:40+00:00",
-      "last_seen_at": "2026-12-29T23:13:15+00:00",
+      "last_seen_at": "2026-12-30T03:40:08+00:00",
       "notified": true
     },
     "42e003169bb9378f620c": {
@@ -10150,7 +10225,7 @@
       "discovered_at": "2026-12-29T02:13:55+00:00",
       "dedupe_key": "42e003169bb9378f620c",
       "first_seen_at": "2026-12-29T02:14:13+00:00",
-      "last_seen_at": "2026-12-29T23:13:15+00:00",
+      "last_seen_at": "2026-12-30T03:40:08+00:00",
       "notified": false
     },
     "085bd4e07a6f366f9ac0": {
@@ -10178,7 +10253,7 @@
       "discovered_at": "2026-12-28T18:42:28+00:00",
       "dedupe_key": "085bd4e07a6f366f9ac0",
       "first_seen_at": "2026-12-28T18:42:36+00:00",
-      "last_seen_at": "2026-12-29T23:13:15+00:00",
+      "last_seen_at": "2026-12-30T03:40:08+00:00",
       "notified": true
     },
     "d5c5bb8aa014c7b20b8f": {
@@ -11138,7 +11213,7 @@
       "discovered_at": "2026-12-28T00:50:53+00:00",
       "dedupe_key": "9cf9efc0274aeb625427",
       "first_seen_at": "2026-12-28T00:51:05+00:00",
-      "last_seen_at": "2026-12-29T23:13:15+00:00",
+      "last_seen_at": "2026-12-30T03:40:08+00:00",
       "notified": true
     },
     "cb0f7e095375478fec53": {
@@ -11244,7 +11319,7 @@
       "discovered_at": "2026-12-29T09:54:10+00:00",
       "dedupe_key": "0710ef24520863dad140",
       "first_seen_at": "2026-12-29T09:54:28+00:00",
-      "last_seen_at": "2026-12-29T23:13:15+00:00",
+      "last_seen_at": "2026-12-30T03:40:08+00:00",
       "notified": false
     },
     "f5a4e56915e13d625532": {
@@ -11338,7 +11413,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "fdbb33590b570339caec",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-29T23:13:15+00:00",
+      "last_seen_at": "2026-12-30T03:40:08+00:00",
       "notified": false
     },
     "e90d5f1ff30628d10fc4": {
@@ -11442,7 +11517,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "fbef70d6497a0f27042a",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-29T23:13:15+00:00",
+      "last_seen_at": "2026-12-30T03:40:08+00:00",
       "notified": false
     },
     "b24d5a7e9a2e659eb7ba": {

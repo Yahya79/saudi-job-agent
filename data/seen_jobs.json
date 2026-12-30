@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T11:37:38+00:00",
-  "total_tracked": 421,
+  "updated_at": "2026-12-30T19:10:31+00:00",
+  "total_tracked": 425,
   "runs": [
     {
       "timestamp": "2026-12-22T20:11:40+00:00",
@@ -715,6 +715,29 @@
         "optional_apis": 0
       },
       "errors": []
+    },
+    {
+      "timestamp": "2026-12-30T19:10:31+00:00",
+      "fetched_total": 1477,
+      "matched_this_run": 26,
+      "new_matches": 4,
+      "alert_candidates": 4,
+      "telegram_sent": 4,
+      "telegram_configured": true,
+      "dry_run": false,
+      "sources": {
+        "linkedin": 0,
+        "remotive": 30,
+        "remoteok": 199,
+        "jobicy": 150,
+        "himalayas": 40,
+        "weworkremotely": 428,
+        "arbeitnow": 600,
+        "google_news_rss": 30,
+        "ats_boards": 0,
+        "optional_apis": 0
+      },
+      "errors": []
     }
   ],
   "jobs": {
@@ -929,7 +952,7 @@
       "discovered_at": "2026-12-29T23:13:09+00:00",
       "dedupe_key": "450de6c1ba920cd35ed5",
       "first_seen_at": "2026-12-29T23:13:15+00:00",
-      "last_seen_at": "2026-12-30T11:37:38+00:00",
+      "last_seen_at": "2026-12-30T19:10:31+00:00",
       "notified": true
     },
     "acbf03012804940920ca": {
@@ -3298,6 +3321,34 @@
       "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": true
     },
+    "4766d8bae8dcd3aa0a83": {
+      "title": "Principal GSI Partner Manager - Accenture (EMEA)",
+      "company": "Datadog",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/datadog/remote-principal-gsi-partner-manager-accenture-emea-40001",
+      "source": "arbeitnow",
+      "description": "We are looking for an experienced Partner Sales Manager to ignite partnerships by identifying and recruiting new partners for long-term success and nurture ongoing relationships with key strategic Global Systems Integrator partners. Our ultimate goal is building channels and alliances that drive new customer adoption and revenue. This is a great opportunity for you to join a high-growth cloud soft...",
+      "posted_at": "1798646122",
+      "salary": "",
+      "job_type": "",
+      "remote": true,
+      "tags": [
+        "Channels & Alliances"
+      ],
+      "score": 92,
+      "match_reasons": [
+        "Remote (MENA / Lebanon / EMEA)",
+        "Sales/BD (partner manager)",
+        "Seniority (manager)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "MENA / Lebanon Remote",
+      "discovered_at": "2026-12-30T19:10:26+00:00",
+      "dedupe_key": "4766d8bae8dcd3aa0a83",
+      "first_seen_at": "2026-12-30T19:10:31+00:00",
+      "last_seen_at": "2026-12-30T19:10:31+00:00",
+      "notified": true
+    },
     "d67909ad658e9834999f": {
       "title": "Sales Engineering Director - Emerging Markets",
       "company": "Zscaler",
@@ -3323,7 +3374,7 @@
       "discovered_at": "2026-12-29T17:46:50+00:00",
       "dedupe_key": "d67909ad658e9834999f",
       "first_seen_at": "2026-12-29T17:47:09+00:00",
-      "last_seen_at": "2026-12-30T11:37:38+00:00",
+      "last_seen_at": "2026-12-30T19:10:31+00:00",
       "notified": true
     },
     "d34c56825d4604894bf9": {
@@ -6328,7 +6379,7 @@
       "discovered_at": "2026-12-23T20:06:55+00:00",
       "dedupe_key": "7e389f2efb1a21ec1c31",
       "first_seen_at": "2026-12-23T20:07:13+00:00",
-      "last_seen_at": "2026-12-30T03:40:08+00:00",
+      "last_seen_at": "2026-12-30T19:10:31+00:00",
       "notified": true
     },
     "d3b23bee8e7118379a0c": {
@@ -7154,7 +7205,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "6c33f4bb0086100ffad6",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-30T11:37:38+00:00",
+      "last_seen_at": "2026-12-30T19:10:31+00:00",
       "notified": false
     },
     "def5d36b086afd918823": {
@@ -7232,6 +7283,34 @@
       "dedupe_key": "30989514b0f2c31fa86b",
       "first_seen_at": "2026-12-23T06:25:54+00:00",
       "last_seen_at": "2026-12-23T06:25:54+00:00",
+      "notified": true
+    },
+    "529460009b9a76f76e38": {
+      "title": "Account Executive EMEA",
+      "company": "AppTweak",
+      "location": "Remote job",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/apptweak/remote-account-executive-emea-london-216489",
+      "source": "arbeitnow",
+      "description": "We are seeking an experienced and driven Enterprise Account Executive to join AppTweak’s dynamic revenue team . T he ideal candidate will be responsible for growing our customer base in EMEA with a focus on Enterprise prospects. This role will be focused on CEE (Central & Eastern Europe) market. If you have what it takes to help us grow, we’d love to hear from you! Location: hybrid from London or...",
+      "posted_at": "1798633888",
+      "salary": "",
+      "job_type": "Mid, fulltime permanent",
+      "remote": true,
+      "tags": [
+        "Sales",
+        "Remote"
+      ],
+      "score": 80,
+      "match_reasons": [
+        "Remote (MENA / Lebanon / EMEA)",
+        "Sales/BD (account executive)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "MENA / Lebanon Remote",
+      "discovered_at": "2026-12-30T19:10:26+00:00",
+      "dedupe_key": "529460009b9a76f76e38",
+      "first_seen_at": "2026-12-30T19:10:31+00:00",
+      "last_seen_at": "2026-12-30T19:10:31+00:00",
       "notified": true
     },
     "5901b060a3e4e0ccc12a": {
@@ -7439,7 +7518,7 @@
       "discovered_at": "2026-12-28T07:50:08+00:00",
       "dedupe_key": "5bc58222a1af707c6075",
       "first_seen_at": "2026-12-28T07:50:14+00:00",
-      "last_seen_at": "2026-12-30T11:37:38+00:00",
+      "last_seen_at": "2026-12-30T19:10:31+00:00",
       "notified": true
     },
     "7be6d5ff2267b4a0aedc": {
@@ -8124,7 +8203,7 @@
       "discovered_at": "2026-12-22T20:11:26+00:00",
       "dedupe_key": "2b9af5858ffc6d50d157",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-30T11:37:38+00:00",
+      "last_seen_at": "2026-12-30T19:10:31+00:00",
       "notified": false
     },
     "9eedcc726a3f78aa6fcc": {
@@ -9047,6 +9126,34 @@
       "last_seen_at": "2026-12-22T20:11:40+00:00",
       "notified": false
     },
+    "314676963dbebef36bcb": {
+      "title": "Senior Account-Based Marketing (ABM) Manager",
+      "company": "Fieldguide",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/fieldguide/remote-senior-account-based-marketing-abm-manager-278160",
+      "source": "arbeitnow",
+      "description": "About Us Fieldguide is establishing a new state of trust for global commerce and capital markets through automating and streamlining the work of assurance and audit practitioners specifically within cybersecurity, privacy, and financial audit. Put simply, we build software and AI agents for the people who enable trust between businesses. We’re based in San Francisco, CA, but built as a remote-firs...",
+      "posted_at": "1798634410",
+      "salary": "",
+      "job_type": "Full Time",
+      "remote": true,
+      "tags": [
+        "Sales & Marketing"
+      ],
+      "score": 74,
+      "match_reasons": [
+        "Remote (Global / Anywhere)",
+        "Growth/Mkt (marketing)",
+        "Seniority (manager)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "Global Remote",
+      "discovered_at": "2026-12-30T19:10:26+00:00",
+      "dedupe_key": "314676963dbebef36bcb",
+      "first_seen_at": "2026-12-30T19:10:31+00:00",
+      "last_seen_at": "2026-12-30T19:10:31+00:00",
+      "notified": true
+    },
     "a7c7cb31a2f82f21183a": {
       "title": "Every Sales CV Says They Can Sell. This Startup Asks Them to Prove It",
       "company": "Arageek",
@@ -9070,7 +9177,7 @@
       "discovered_at": "2026-12-30T03:40:04+00:00",
       "dedupe_key": "a7c7cb31a2f82f21183a",
       "first_seen_at": "2026-12-30T03:40:08+00:00",
-      "last_seen_at": "2026-12-30T03:40:08+00:00",
+      "last_seen_at": "2026-12-30T19:10:31+00:00",
       "notified": true
     },
     "3cd9a9e38b63648bc3cb": {
@@ -9164,6 +9271,33 @@
       "first_seen_at": "2026-12-23T14:13:42+00:00",
       "last_seen_at": "2026-12-24T00:40:51+00:00",
       "notified": false
+    },
+    "4a334558e6eff864d8c3": {
+      "title": "Talent Partner (GTM)",
+      "company": "Secfix",
+      "location": "Remote - EMEA",
+      "url": "https://www.arbeitnow.com/jobs/companies/secfix/talent-partner-gtm-munich-370361",
+      "source": "arbeitnow",
+      "description": "Remote in Germany, the UK, Poland, or Austria only. Part-time, 20–25 hours/week to start, with room to scale up as hiring ramps. About Secfix At Secfix, we automate security compliance for mid-market and SMB companies across Europe. We help teams get and stay certified for ISO 27001, SOC 2, TISAX, and GDPR — as well as newer frameworks like NIS2 and DORA — cutting out hundreds of hours of manual w...",
+      "posted_at": "1798656014",
+      "salary": "",
+      "job_type": "Part Time",
+      "remote": false,
+      "tags": [
+        "People"
+      ],
+      "score": 72,
+      "match_reasons": [
+        "Remote (MENA / Lebanon / EMEA)",
+        "Growth/Mkt (gtm)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "MENA / Lebanon Remote",
+      "discovered_at": "2026-12-30T19:10:26+00:00",
+      "dedupe_key": "4a334558e6eff864d8c3",
+      "first_seen_at": "2026-12-30T19:10:31+00:00",
+      "last_seen_at": "2026-12-30T19:10:31+00:00",
+      "notified": true
     },
     "69c79006d136c05eb52e": {
       "title": "Senior Partner Sales Manager",
@@ -9538,7 +9672,7 @@
       "discovered_at": "2026-12-29T23:13:10+00:00",
       "dedupe_key": "f562092dc11b659a3fcb",
       "first_seen_at": "2026-12-29T23:13:15+00:00",
-      "last_seen_at": "2026-12-30T11:37:38+00:00",
+      "last_seen_at": "2026-12-30T19:10:31+00:00",
       "notified": true
     },
     "c3e95a300c1eb03b58e4": {
@@ -9761,7 +9895,7 @@
       "discovered_at": "2026-12-25T15:36:36+00:00",
       "dedupe_key": "a4ddb9797fdd317074a0",
       "first_seen_at": "2026-12-25T15:36:56+00:00",
-      "last_seen_at": "2026-12-30T11:37:38+00:00",
+      "last_seen_at": "2026-12-30T19:10:31+00:00",
       "notified": false
     },
     "b422a67a0a96882546a1": {
@@ -9792,7 +9926,7 @@
       "discovered_at": "2026-12-24T15:00:42+00:00",
       "dedupe_key": "b422a67a0a96882546a1",
       "first_seen_at": "2026-12-24T15:01:01+00:00",
-      "last_seen_at": "2026-12-30T11:37:38+00:00",
+      "last_seen_at": "2026-12-30T19:10:31+00:00",
       "notified": false
     },
     "4039812e3e787e489dbf": {
@@ -10010,7 +10144,7 @@
       "discovered_at": "2026-12-25T07:56:59+00:00",
       "dedupe_key": "a51eca9c9b5bed333de8",
       "first_seen_at": "2026-12-25T07:57:20+00:00",
-      "last_seen_at": "2026-12-30T11:37:38+00:00",
+      "last_seen_at": "2026-12-30T19:10:31+00:00",
       "notified": true
     },
     "7809f4d3abaafe9d2ce0": {
@@ -10038,7 +10172,7 @@
       "discovered_at": "2026-12-29T23:13:10+00:00",
       "dedupe_key": "7809f4d3abaafe9d2ce0",
       "first_seen_at": "2026-12-29T23:13:15+00:00",
-      "last_seen_at": "2026-12-30T11:37:38+00:00",
+      "last_seen_at": "2026-12-30T19:10:31+00:00",
       "notified": true
     },
     "6bbf44f027038e413473": {
@@ -10182,7 +10316,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "852f71f863d9207470ef",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-30T11:37:38+00:00",
+      "last_seen_at": "2026-12-30T19:10:31+00:00",
       "notified": false
     },
     "3b274436cdb0075eada9": {
@@ -10214,7 +10348,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "3b274436cdb0075eada9",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-30T11:37:38+00:00",
+      "last_seen_at": "2026-12-30T19:10:31+00:00",
       "notified": false
     },
     "2468034177b5ccb536be": {
@@ -10386,7 +10520,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "8c6a9f980b63f0cd20c0",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-30T11:37:38+00:00",
+      "last_seen_at": "2026-12-30T19:10:31+00:00",
       "notified": false
     },
     "94a10c50baa27da1342e": {
@@ -10498,7 +10632,7 @@
       "discovered_at": "2026-12-25T01:08:28+00:00",
       "dedupe_key": "51ca188407c395881224",
       "first_seen_at": "2026-12-25T01:08:40+00:00",
-      "last_seen_at": "2026-12-30T11:37:38+00:00",
+      "last_seen_at": "2026-12-30T19:10:31+00:00",
       "notified": true
     },
     "42e003169bb9378f620c": {
@@ -10528,7 +10662,7 @@
       "discovered_at": "2026-12-29T02:13:55+00:00",
       "dedupe_key": "42e003169bb9378f620c",
       "first_seen_at": "2026-12-29T02:14:13+00:00",
-      "last_seen_at": "2026-12-30T11:37:38+00:00",
+      "last_seen_at": "2026-12-30T19:10:31+00:00",
       "notified": false
     },
     "085bd4e07a6f366f9ac0": {
@@ -10556,7 +10690,7 @@
       "discovered_at": "2026-12-28T18:42:28+00:00",
       "dedupe_key": "085bd4e07a6f366f9ac0",
       "first_seen_at": "2026-12-28T18:42:36+00:00",
-      "last_seen_at": "2026-12-30T11:37:38+00:00",
+      "last_seen_at": "2026-12-30T19:10:31+00:00",
       "notified": true
     },
     "d5c5bb8aa014c7b20b8f": {
@@ -11516,7 +11650,7 @@
       "discovered_at": "2026-12-28T00:50:53+00:00",
       "dedupe_key": "9cf9efc0274aeb625427",
       "first_seen_at": "2026-12-28T00:51:05+00:00",
-      "last_seen_at": "2026-12-30T11:37:38+00:00",
+      "last_seen_at": "2026-12-30T19:10:31+00:00",
       "notified": true
     },
     "cb0f7e095375478fec53": {
@@ -11622,7 +11756,7 @@
       "discovered_at": "2026-12-29T09:54:10+00:00",
       "dedupe_key": "0710ef24520863dad140",
       "first_seen_at": "2026-12-29T09:54:28+00:00",
-      "last_seen_at": "2026-12-30T11:37:38+00:00",
+      "last_seen_at": "2026-12-30T19:10:31+00:00",
       "notified": false
     },
     "f5a4e56915e13d625532": {
@@ -11716,7 +11850,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "fdbb33590b570339caec",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-30T11:37:38+00:00",
+      "last_seen_at": "2026-12-30T19:10:31+00:00",
       "notified": false
     },
     "e90d5f1ff30628d10fc4": {
@@ -11820,7 +11954,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "fbef70d6497a0f27042a",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-30T11:37:38+00:00",
+      "last_seen_at": "2026-12-30T19:10:31+00:00",
       "notified": false
     },
     "b24d5a7e9a2e659eb7ba": {

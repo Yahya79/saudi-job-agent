@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T00:36:23+00:00",
-  "total_tracked": 436,
+  "updated_at": "2026-12-31T07:45:36+00:00",
+  "total_tracked": 440,
   "runs": [
     {
       "timestamp": "2026-12-22T20:11:40+00:00",
@@ -761,6 +761,29 @@
         "optional_apis": 0
       },
       "errors": []
+    },
+    {
+      "timestamp": "2026-12-31T07:45:36+00:00",
+      "fetched_total": 1475,
+      "matched_this_run": 32,
+      "new_matches": 4,
+      "alert_candidates": 4,
+      "telegram_sent": 4,
+      "telegram_configured": true,
+      "dry_run": false,
+      "sources": {
+        "linkedin": 10,
+        "remotive": 30,
+        "remoteok": 199,
+        "jobicy": 150,
+        "himalayas": 40,
+        "weworkremotely": 416,
+        "arbeitnow": 600,
+        "google_news_rss": 30,
+        "ats_boards": 0,
+        "optional_apis": 0
+      },
+      "errors": []
     }
   ],
   "jobs": {
@@ -946,7 +969,7 @@
       "discovered_at": "2026-12-30T11:37:06+00:00",
       "dedupe_key": "36b4413f54e5d38b9e8a",
       "first_seen_at": "2026-12-30T11:37:38+00:00",
-      "last_seen_at": "2026-12-31T00:36:23+00:00",
+      "last_seen_at": "2026-12-31T07:45:36+00:00",
       "notified": true
     },
     "450de6c1ba920cd35ed5": {
@@ -1027,7 +1050,7 @@
       "discovered_at": "2026-12-29T17:46:32+00:00",
       "dedupe_key": "3a70ec0b38a3cd97c3c6",
       "first_seen_at": "2026-12-29T17:47:09+00:00",
-      "last_seen_at": "2026-12-31T00:36:23+00:00",
+      "last_seen_at": "2026-12-31T07:45:36+00:00",
       "notified": true
     },
     "ac5cd07c876ba27c607f": {
@@ -4007,6 +4030,32 @@
       "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
     },
+    "079719625e7feca8537d": {
+      "title": "Commercial Manager",
+      "company": "Confidential",
+      "location": "Riyadh, Saudi Arabia",
+      "url": "https://sa.linkedin.com/jobs/view/commercial-manager-at-confidential-4503807376?position=1&pageNum=0&trackingId=UJDqAwULf328fZgh00rFsg%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2026-12-30",
+      "salary": "",
+      "job_type": "",
+      "remote": false,
+      "tags": [],
+      "score": 91,
+      "match_reasons": [
+        "Saudi Arabia",
+        "Sales/BD (commercial)",
+        "Seniority (manager)",
+        "Posted <3d ago"
+      ],
+      "region_bucket": "Saudi Arabia",
+      "discovered_at": "2026-12-31T07:45:10+00:00",
+      "dedupe_key": "079719625e7feca8537d",
+      "first_seen_at": "2026-12-31T07:45:36+00:00",
+      "last_seen_at": "2026-12-31T07:45:36+00:00",
+      "notified": true
+    },
     "f2992de48fbc33caba51": {
       "title": "Sales Manager",
       "company": "QOAD",
@@ -4082,7 +4131,7 @@
       "discovered_at": "2026-12-31T00:35:52+00:00",
       "dedupe_key": "afc50e5f4d0207367559",
       "first_seen_at": "2026-12-31T00:36:23+00:00",
-      "last_seen_at": "2026-12-31T00:36:23+00:00",
+      "last_seen_at": "2026-12-31T07:45:36+00:00",
       "notified": true
     },
     "692ddd1a473178ffe33b": {
@@ -4108,7 +4157,7 @@
       "discovered_at": "2026-12-31T00:35:52+00:00",
       "dedupe_key": "692ddd1a473178ffe33b",
       "first_seen_at": "2026-12-31T00:36:23+00:00",
-      "last_seen_at": "2026-12-31T00:36:23+00:00",
+      "last_seen_at": "2026-12-31T07:45:36+00:00",
       "notified": true
     },
     "507bb112d9feed65605e": {
@@ -4134,7 +4183,7 @@
       "discovered_at": "2026-12-31T00:35:52+00:00",
       "dedupe_key": "507bb112d9feed65605e",
       "first_seen_at": "2026-12-31T00:36:23+00:00",
-      "last_seen_at": "2026-12-31T00:36:23+00:00",
+      "last_seen_at": "2026-12-31T07:45:36+00:00",
       "notified": true
     },
     "cd908271ef3c865f2bb4": {
@@ -4160,7 +4209,7 @@
       "discovered_at": "2026-12-31T00:35:52+00:00",
       "dedupe_key": "cd908271ef3c865f2bb4",
       "first_seen_at": "2026-12-31T00:36:23+00:00",
-      "last_seen_at": "2026-12-31T00:36:23+00:00",
+      "last_seen_at": "2026-12-31T07:45:36+00:00",
       "notified": true
     },
     "b621fc4e88f456dd0e67": {
@@ -6610,7 +6659,7 @@
       "discovered_at": "2026-12-23T20:06:55+00:00",
       "dedupe_key": "7e389f2efb1a21ec1c31",
       "first_seen_at": "2026-12-23T20:07:13+00:00",
-      "last_seen_at": "2026-12-31T00:36:23+00:00",
+      "last_seen_at": "2026-12-31T07:45:36+00:00",
       "notified": true
     },
     "d3b23bee8e7118379a0c": {
@@ -7462,7 +7511,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "6c33f4bb0086100ffad6",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-31T00:36:23+00:00",
+      "last_seen_at": "2026-12-31T07:45:36+00:00",
       "notified": false
     },
     "def5d36b086afd918823": {
@@ -7775,7 +7824,7 @@
       "discovered_at": "2026-12-28T07:50:08+00:00",
       "dedupe_key": "5bc58222a1af707c6075",
       "first_seen_at": "2026-12-28T07:50:14+00:00",
-      "last_seen_at": "2026-12-31T00:36:23+00:00",
+      "last_seen_at": "2026-12-31T07:45:36+00:00",
       "notified": true
     },
     "7be6d5ff2267b4a0aedc": {
@@ -8460,7 +8509,7 @@
       "discovered_at": "2026-12-22T20:11:26+00:00",
       "dedupe_key": "2b9af5858ffc6d50d157",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-31T00:36:23+00:00",
+      "last_seen_at": "2026-12-31T07:45:36+00:00",
       "notified": false
     },
     "9eedcc726a3f78aa6fcc": {
@@ -8637,7 +8686,7 @@
       "discovered_at": "2026-12-31T00:35:52+00:00",
       "dedupe_key": "9df4598e0b66e2f52165",
       "first_seen_at": "2026-12-31T00:36:23+00:00",
-      "last_seen_at": "2026-12-31T00:36:23+00:00",
+      "last_seen_at": "2026-12-31T07:45:36+00:00",
       "notified": true
     },
     "cfda81a421671b198244": {
@@ -9408,6 +9457,34 @@
       "last_seen_at": "2026-12-22T20:11:40+00:00",
       "notified": false
     },
+    "b5199ff976cce84b391f": {
+      "title": "Field Marketing Manager",
+      "company": "Artemis",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/artemis/remote-field-marketing-manager-495319",
+      "source": "arbeitnow",
+      "description": "Artemis is building the future of AI-driven cybersecurity, helping companies defend themselves in an era where AI is fighting AI on the cyber battlefield. Our platform brings a new approach to the $100B security operations market. It builds a live model of each customer's environment and uses AI agents to detect, investigate, hunt, and respond to threats at machine speed. One year after our foundi...",
+      "posted_at": "1798677614",
+      "salary": "",
+      "job_type": "Full Time",
+      "remote": true,
+      "tags": [
+        "Marketing"
+      ],
+      "score": 74,
+      "match_reasons": [
+        "Remote (Global / Anywhere)",
+        "Growth/Mkt (marketing)",
+        "Seniority (manager)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "Global Remote",
+      "discovered_at": "2026-12-31T07:45:29+00:00",
+      "dedupe_key": "b5199ff976cce84b391f",
+      "first_seen_at": "2026-12-31T07:45:36+00:00",
+      "last_seen_at": "2026-12-31T07:45:36+00:00",
+      "notified": true
+    },
     "314676963dbebef36bcb": {
       "title": "Senior Account-Based Marketing (ABM) Manager",
       "company": "Fieldguide",
@@ -9433,7 +9510,7 @@
       "discovered_at": "2026-12-30T19:10:26+00:00",
       "dedupe_key": "314676963dbebef36bcb",
       "first_seen_at": "2026-12-30T19:10:31+00:00",
-      "last_seen_at": "2026-12-31T00:36:23+00:00",
+      "last_seen_at": "2026-12-31T07:45:36+00:00",
       "notified": true
     },
     "a7c7cb31a2f82f21183a": {
@@ -9459,7 +9536,7 @@
       "discovered_at": "2026-12-30T03:40:04+00:00",
       "dedupe_key": "a7c7cb31a2f82f21183a",
       "first_seen_at": "2026-12-30T03:40:08+00:00",
-      "last_seen_at": "2026-12-31T00:36:23+00:00",
+      "last_seen_at": "2026-12-31T07:45:36+00:00",
       "notified": true
     },
     "3cd9a9e38b63648bc3cb": {
@@ -9578,7 +9655,7 @@
       "discovered_at": "2026-12-30T19:10:26+00:00",
       "dedupe_key": "4a334558e6eff864d8c3",
       "first_seen_at": "2026-12-30T19:10:31+00:00",
-      "last_seen_at": "2026-12-31T00:36:23+00:00",
+      "last_seen_at": "2026-12-31T07:45:36+00:00",
       "notified": true
     },
     "69c79006d136c05eb52e": {
@@ -9930,6 +10007,33 @@
       "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": true
     },
+    "8e912bb8eadbafa441e1": {
+      "title": "Sponsorship Sales Executive",
+      "company": "Pmmalliance",
+      "location": "Hybrid  or Fully Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/pmmalliance/sponsorship-sales-executive-dalston-316869",
+      "source": "arbeitnow",
+      "description": "The Company: When it comes to digital communities, The Alliance is leading the way. Product marketing, sales enablement, product-led growth, AI, customer success, CMOs, you name it, we’re home to thriving communities for them all. With 160,000+ professionals across our communities and a constant stream of events, memberships, and learning products, we help individuals and teams grow faster in thei...",
+      "posted_at": "1798688418",
+      "salary": "",
+      "job_type": "Full Time",
+      "remote": false,
+      "tags": [
+        "Sales"
+      ],
+      "score": 70,
+      "match_reasons": [
+        "Remote (Global / Anywhere)",
+        "Sales/BD (sales)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "Global Remote",
+      "discovered_at": "2026-12-31T07:45:29+00:00",
+      "dedupe_key": "8e912bb8eadbafa441e1",
+      "first_seen_at": "2026-12-31T07:45:36+00:00",
+      "last_seen_at": "2026-12-31T07:45:36+00:00",
+      "notified": true
+    },
     "f562092dc11b659a3fcb": {
       "title": "Sales Overlay, Offsite Discovery (Global)",
       "company": "Constructor",
@@ -10177,7 +10281,7 @@
       "discovered_at": "2026-12-25T15:36:36+00:00",
       "dedupe_key": "a4ddb9797fdd317074a0",
       "first_seen_at": "2026-12-25T15:36:56+00:00",
-      "last_seen_at": "2026-12-31T00:36:23+00:00",
+      "last_seen_at": "2026-12-31T07:45:36+00:00",
       "notified": false
     },
     "b422a67a0a96882546a1": {
@@ -10208,7 +10312,7 @@
       "discovered_at": "2026-12-24T15:00:42+00:00",
       "dedupe_key": "b422a67a0a96882546a1",
       "first_seen_at": "2026-12-24T15:01:01+00:00",
-      "last_seen_at": "2026-12-31T00:36:23+00:00",
+      "last_seen_at": "2026-12-31T07:45:36+00:00",
       "notified": false
     },
     "4039812e3e787e489dbf": {
@@ -10426,7 +10530,35 @@
       "discovered_at": "2026-12-25T07:56:59+00:00",
       "dedupe_key": "a51eca9c9b5bed333de8",
       "first_seen_at": "2026-12-25T07:57:20+00:00",
-      "last_seen_at": "2026-12-31T00:36:23+00:00",
+      "last_seen_at": "2026-12-31T07:45:36+00:00",
+      "notified": true
+    },
+    "49f613a99e463e35b301": {
+      "title": "VP of Global Channels",
+      "company": "Artemis",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/artemis/remote-vp-of-global-channels-375622",
+      "source": "arbeitnow",
+      "description": "Artemis is building the future of AI-driven cybersecurity, helping companies defend themselves effectively in an era where AI is fighting AI on the cyber battlefield. Our platform brings a new approach to the $100B security operations market, building a live model of each customer’s environment and using AI agents to detect, investigate, hunt, and respond to threats at machine speed. Just one year...",
+      "posted_at": "1798677614",
+      "salary": "",
+      "job_type": "Full Time",
+      "remote": true,
+      "tags": [
+        "GTM"
+      ],
+      "score": 68,
+      "match_reasons": [
+        "Remote (Global / Anywhere)",
+        "Commercial tag match",
+        "Seniority (vp)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "Global Remote",
+      "discovered_at": "2026-12-31T07:45:29+00:00",
+      "dedupe_key": "49f613a99e463e35b301",
+      "first_seen_at": "2026-12-31T07:45:36+00:00",
+      "last_seen_at": "2026-12-31T07:45:36+00:00",
       "notified": true
     },
     "7809f4d3abaafe9d2ce0": {
@@ -10598,7 +10730,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "852f71f863d9207470ef",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-31T00:36:23+00:00",
+      "last_seen_at": "2026-12-31T07:45:36+00:00",
       "notified": false
     },
     "3b274436cdb0075eada9": {
@@ -10630,7 +10762,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "3b274436cdb0075eada9",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-31T00:36:23+00:00",
+      "last_seen_at": "2026-12-31T07:45:36+00:00",
       "notified": false
     },
     "391ca05d48d4baea7326": {
@@ -10681,7 +10813,7 @@
       "discovered_at": "2026-12-31T00:36:08+00:00",
       "dedupe_key": "391ca05d48d4baea7326",
       "first_seen_at": "2026-12-31T00:36:23+00:00",
-      "last_seen_at": "2026-12-31T00:36:23+00:00",
+      "last_seen_at": "2026-12-31T07:45:36+00:00",
       "notified": true
     },
     "2468034177b5ccb536be": {
@@ -10853,7 +10985,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "8c6a9f980b63f0cd20c0",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-31T00:36:23+00:00",
+      "last_seen_at": "2026-12-31T07:45:36+00:00",
       "notified": false
     },
     "94a10c50baa27da1342e": {
@@ -10965,7 +11097,7 @@
       "discovered_at": "2026-12-25T01:08:28+00:00",
       "dedupe_key": "51ca188407c395881224",
       "first_seen_at": "2026-12-25T01:08:40+00:00",
-      "last_seen_at": "2026-12-31T00:36:23+00:00",
+      "last_seen_at": "2026-12-31T07:45:36+00:00",
       "notified": true
     },
     "42e003169bb9378f620c": {
@@ -10995,7 +11127,7 @@
       "discovered_at": "2026-12-29T02:13:55+00:00",
       "dedupe_key": "42e003169bb9378f620c",
       "first_seen_at": "2026-12-29T02:14:13+00:00",
-      "last_seen_at": "2026-12-31T00:36:23+00:00",
+      "last_seen_at": "2026-12-31T07:45:36+00:00",
       "notified": false
     },
     "085bd4e07a6f366f9ac0": {
@@ -11023,7 +11155,7 @@
       "discovered_at": "2026-12-28T18:42:28+00:00",
       "dedupe_key": "085bd4e07a6f366f9ac0",
       "first_seen_at": "2026-12-28T18:42:36+00:00",
-      "last_seen_at": "2026-12-31T00:36:23+00:00",
+      "last_seen_at": "2026-12-31T07:45:36+00:00",
       "notified": true
     },
     "d5c5bb8aa014c7b20b8f": {
@@ -11983,7 +12115,7 @@
       "discovered_at": "2026-12-28T00:50:53+00:00",
       "dedupe_key": "9cf9efc0274aeb625427",
       "first_seen_at": "2026-12-28T00:51:05+00:00",
-      "last_seen_at": "2026-12-31T00:36:23+00:00",
+      "last_seen_at": "2026-12-31T07:45:36+00:00",
       "notified": true
     },
     "cb0f7e095375478fec53": {
@@ -12089,7 +12221,7 @@
       "discovered_at": "2026-12-29T09:54:10+00:00",
       "dedupe_key": "0710ef24520863dad140",
       "first_seen_at": "2026-12-29T09:54:28+00:00",
-      "last_seen_at": "2026-12-31T00:36:23+00:00",
+      "last_seen_at": "2026-12-31T07:45:36+00:00",
       "notified": false
     },
     "f5a4e56915e13d625532": {
@@ -12183,7 +12315,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "fdbb33590b570339caec",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-31T00:36:23+00:00",
+      "last_seen_at": "2026-12-31T07:45:36+00:00",
       "notified": false
     },
     "e90d5f1ff30628d10fc4": {
@@ -12287,7 +12419,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "fbef70d6497a0f27042a",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-31T00:36:23+00:00",
+      "last_seen_at": "2026-12-31T07:45:36+00:00",
       "notified": false
     },
     "b24d5a7e9a2e659eb7ba": {

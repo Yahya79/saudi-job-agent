@@ -1,10 +1,10 @@
 # Saudi Arabia & Remote Sales Job Digest
 
-**Updated:** 2026-12-31 07:45 UTC  
-**Scanned:** 1475 listings across 10 sources  
+**Updated:** 2026-12-31 16:03 UTC  
+**Scanned:** 1463 listings across 10 sources  
 **Matched (tracked):** 250  
-**New this run:** 4  
-**Telegram alerts sent:** 4
+**New this run:** 1  
+**Telegram alerts sent:** 1
 
 | Score | Bucket | Title | Company | Location | Source | Posted |
 |------:|--------|-------|---------|----------|--------|--------|

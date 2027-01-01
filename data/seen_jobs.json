@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T11:41:52+00:00",
-  "total_tracked": 448,
+  "updated_at": "2027-01-01T19:33:56+00:00",
+  "total_tracked": 449,
   "runs": [
     {
       "timestamp": "2026-12-22T20:11:40+00:00",
@@ -870,6 +870,29 @@
         "jobicy": 150,
         "himalayas": 40,
         "weworkremotely": 400,
+        "arbeitnow": 600,
+        "google_news_rss": 30,
+        "ats_boards": 0,
+        "optional_apis": 0
+      },
+      "errors": []
+    },
+    {
+      "timestamp": "2027-01-01T19:33:56+00:00",
+      "fetched_total": 1434,
+      "matched_this_run": 17,
+      "new_matches": 1,
+      "alert_candidates": 1,
+      "telegram_sent": 1,
+      "telegram_configured": true,
+      "dry_run": false,
+      "sources": {
+        "linkedin": 0,
+        "remotive": 27,
+        "remoteok": 198,
+        "jobicy": 150,
+        "himalayas": 40,
+        "weworkremotely": 389,
         "arbeitnow": 600,
         "google_news_rss": 30,
         "ats_boards": 0,
@@ -6856,7 +6879,7 @@
       "discovered_at": "2026-12-23T20:06:55+00:00",
       "dedupe_key": "7e389f2efb1a21ec1c31",
       "first_seen_at": "2026-12-23T20:07:13+00:00",
-      "last_seen_at": "2027-01-01T11:41:52+00:00",
+      "last_seen_at": "2027-01-01T19:33:56+00:00",
       "notified": true
     },
     "d3b23bee8e7118379a0c": {
@@ -7543,6 +7566,34 @@
       "last_seen_at": "2026-12-23T00:13:58+00:00",
       "notified": true
     },
+    "91f0f580b0ca515196b3": {
+      "title": "Pre-Sales Manager (m/w/d)",
+      "company": "Enpal",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/remote-pre-sales-manager-7397",
+      "source": "arbeitnow",
+      "description": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamtlösung für dezentrale Energie – von Solaranlage und Batteriespeicher über Wallbox, Smart Meter bis zur Wärmepumpe. Herzstück ist unsere KI-gestützte Plattform Enpal.One +, die tausende Systeme intelligent vernetzt und Strombezug sowie -eins...",
+      "posted_at": "1798807212",
+      "salary": "",
+      "job_type": "Full Time",
+      "remote": true,
+      "tags": [
+        "Sales"
+      ],
+      "score": 82,
+      "match_reasons": [
+        "Remote (Global / Anywhere)",
+        "Sales/BD (sales)",
+        "Seniority (manager)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "Global Remote",
+      "discovered_at": "2027-01-01T19:33:52+00:00",
+      "dedupe_key": "91f0f580b0ca515196b3",
+      "first_seen_at": "2027-01-01T19:33:56+00:00",
+      "last_seen_at": "2027-01-01T19:33:56+00:00",
+      "notified": true
+    },
     "5faa39620f623f812595": {
       "title": "Senior PreSales and Solution Consultant - Polizei / Bundeswehr",
       "company": "celonis",
@@ -7624,7 +7675,7 @@
       "discovered_at": "2026-12-25T21:10:48+00:00",
       "dedupe_key": "a0a79d7589b9498d3b81",
       "first_seen_at": "2026-12-25T21:10:51+00:00",
-      "last_seen_at": "2026-12-27T09:16:22+00:00",
+      "last_seen_at": "2027-01-01T19:33:56+00:00",
       "notified": true
     },
     "745e0670ae5bfc7041b4": {
@@ -7708,7 +7759,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "6c33f4bb0086100ffad6",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2027-01-01T11:41:52+00:00",
+      "last_seen_at": "2027-01-01T19:33:56+00:00",
       "notified": false
     },
     "def5d36b086afd918823": {
@@ -7813,7 +7864,7 @@
       "discovered_at": "2026-12-31T16:03:30+00:00",
       "dedupe_key": "d1d6ff70f24f3b7ffed8",
       "first_seen_at": "2026-12-31T16:03:33+00:00",
-      "last_seen_at": "2027-01-01T11:41:52+00:00",
+      "last_seen_at": "2027-01-01T19:33:56+00:00",
       "notified": true
     },
     "529460009b9a76f76e38": {
@@ -8734,7 +8785,7 @@
       "discovered_at": "2026-12-22T20:11:26+00:00",
       "dedupe_key": "2b9af5858ffc6d50d157",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2027-01-01T11:41:52+00:00",
+      "last_seen_at": "2027-01-01T19:33:56+00:00",
       "notified": false
     },
     "9eedcc726a3f78aa6fcc": {
@@ -9836,7 +9887,7 @@
       "discovered_at": "2026-12-30T03:40:04+00:00",
       "dedupe_key": "a7c7cb31a2f82f21183a",
       "first_seen_at": "2026-12-30T03:40:08+00:00",
-      "last_seen_at": "2027-01-01T11:41:52+00:00",
+      "last_seen_at": "2027-01-01T19:33:56+00:00",
       "notified": true
     },
     "3cd9a9e38b63648bc3cb": {
@@ -10612,7 +10663,7 @@
       "discovered_at": "2026-12-24T15:00:42+00:00",
       "dedupe_key": "b422a67a0a96882546a1",
       "first_seen_at": "2026-12-24T15:01:01+00:00",
-      "last_seen_at": "2027-01-01T11:41:52+00:00",
+      "last_seen_at": "2027-01-01T19:33:56+00:00",
       "notified": false
     },
     "4039812e3e787e489dbf": {
@@ -10830,7 +10881,7 @@
       "discovered_at": "2026-12-25T07:56:59+00:00",
       "dedupe_key": "a51eca9c9b5bed333de8",
       "first_seen_at": "2026-12-25T07:57:20+00:00",
-      "last_seen_at": "2027-01-01T11:41:52+00:00",
+      "last_seen_at": "2027-01-01T19:33:56+00:00",
       "notified": true
     },
     "49f613a99e463e35b301": {
@@ -11030,7 +11081,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "852f71f863d9207470ef",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2027-01-01T11:41:52+00:00",
+      "last_seen_at": "2027-01-01T19:33:56+00:00",
       "notified": false
     },
     "3b274436cdb0075eada9": {
@@ -11113,7 +11164,7 @@
       "discovered_at": "2026-12-31T00:36:08+00:00",
       "dedupe_key": "391ca05d48d4baea7326",
       "first_seen_at": "2026-12-31T00:36:23+00:00",
-      "last_seen_at": "2027-01-01T11:41:52+00:00",
+      "last_seen_at": "2027-01-01T19:33:56+00:00",
       "notified": true
     },
     "2468034177b5ccb536be": {
@@ -11285,7 +11336,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "8c6a9f980b63f0cd20c0",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2027-01-01T11:41:52+00:00",
+      "last_seen_at": "2027-01-01T19:33:56+00:00",
       "notified": false
     },
     "94a10c50baa27da1342e": {
@@ -11397,7 +11448,7 @@
       "discovered_at": "2026-12-25T01:08:28+00:00",
       "dedupe_key": "51ca188407c395881224",
       "first_seen_at": "2026-12-25T01:08:40+00:00",
-      "last_seen_at": "2027-01-01T11:41:52+00:00",
+      "last_seen_at": "2027-01-01T19:33:56+00:00",
       "notified": true
     },
     "42e003169bb9378f620c": {
@@ -11427,7 +11478,7 @@
       "discovered_at": "2026-12-29T02:13:55+00:00",
       "dedupe_key": "42e003169bb9378f620c",
       "first_seen_at": "2026-12-29T02:14:13+00:00",
-      "last_seen_at": "2027-01-01T11:41:52+00:00",
+      "last_seen_at": "2027-01-01T19:33:56+00:00",
       "notified": false
     },
     "085bd4e07a6f366f9ac0": {
@@ -11455,7 +11506,7 @@
       "discovered_at": "2026-12-28T18:42:28+00:00",
       "dedupe_key": "085bd4e07a6f366f9ac0",
       "first_seen_at": "2026-12-28T18:42:36+00:00",
-      "last_seen_at": "2027-01-01T11:41:52+00:00",
+      "last_seen_at": "2027-01-01T19:33:56+00:00",
       "notified": true
     },
     "d5c5bb8aa014c7b20b8f": {
@@ -12415,7 +12466,7 @@
       "discovered_at": "2026-12-28T00:50:53+00:00",
       "dedupe_key": "9cf9efc0274aeb625427",
       "first_seen_at": "2026-12-28T00:51:05+00:00",
-      "last_seen_at": "2027-01-01T11:41:52+00:00",
+      "last_seen_at": "2027-01-01T19:33:56+00:00",
       "notified": true
     },
     "cb0f7e095375478fec53": {
@@ -12521,7 +12572,7 @@
       "discovered_at": "2026-12-29T09:54:10+00:00",
       "dedupe_key": "0710ef24520863dad140",
       "first_seen_at": "2026-12-29T09:54:28+00:00",
-      "last_seen_at": "2027-01-01T11:41:52+00:00",
+      "last_seen_at": "2027-01-01T19:33:56+00:00",
       "notified": false
     },
     "f5a4e56915e13d625532": {

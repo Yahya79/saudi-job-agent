@@ -1,13 +1,14 @@
 # Saudi Arabia & Remote Sales Job Digest
 
-**Updated:** 2026-12-31 22:03 UTC  
-**Scanned:** 1453 listings across 10 sources  
+**Updated:** 2027-01-01 03:03 UTC  
+**Scanned:** 1436 listings across 10 sources  
 **Matched (tracked):** 250  
-**New this run:** 0  
-**Telegram alerts sent:** 0
+**New this run:** 7  
+**Telegram alerts sent:** 7
 
 | Score | Bucket | Title | Company | Location | Source | Posted |
 |------:|--------|-------|---------|----------|--------|--------|
+| 100 | Saudi Arabia | [Sales Marketing Manager](https://sa.linkedin.com/jobs/view/sales-marketing-manager-at-lantern-systems-co-ltd-4507585821?position=2&pageNum=0&trackingId=gmdcPbExkc4eIy2Lrrhikw%3D%3D) | Lantern Systems Co. Ltd | Riyadh, Saudi Arabia | `linkedin` | 2026-12-31 |
 | 100 | Saudi Arabia | [Corporate Acquisition & Sales Strategy Manager](https://sa.linkedin.com/jobs/view/corporate-acquisition-sales-strategy-manager-at-paytech-group-4505826255?position=10&pageNum=0&trackingId=6XZjI5S4qkHCKiTzcGKtvA%3D%3D) | PayTech Group | Riyadh, Riyadh, Saudi Arabia | `linkedin` | 2026-12-28 |
 | 100 | Saudi Arabia | [Sales Marketing Manager](https://sa.linkedin.com/jobs/view/sales-marketing-manager-at-agilegrid-solutions-4506339203?position=5&pageNum=0&trackingId=uCzw1n%2B8EM2anJRz4TxJ7g%3D%3D) | AgileGrid Solutions | Saudi Arabia | `linkedin` | 2026-12-25 |
 | 100 | Saudi Arabia | [Cluster Director of Sales & Marketing](https://sa.linkedin.com/jobs/view/cluster-director-of-sales-marketing-at-hilton-4505423925?position=5&pageNum=0&trackingId=2hFFbcbGSPexnd4oI2g9JQ%3D%3D) | Hilton | Saudi Arabia | `linkedin` | 2026-12-22 |
@@ -67,4 +68,3 @@
 | 96 | Saudi Arabia | [Senior Business Development Specialist](https://sa.linkedin.com/jobs/view/senior-business-development-specialist-at-confidential-4503897770?position=4&pageNum=0&trackingId=ZokKUSS7tAUK07F4hXZPgw%3D%3D) | Confidential | Riyadh, Saudi Arabia | `linkedin` | 2026-12-24 |
 | 96 | Saudi Arabia | [Account Manager](https://sa.linkedin.com/jobs/view/account-manager-at-hilti-saudi-arabia-4499909428?position=9&pageNum=0&trackingId=5vc1CZ%2FiH7%2FZWkmqd2C42w%3D%3D) | Hilti Saudi Arabia | Riyadh, Riyadh, Saudi Arabia | `linkedin` | 2026-12-24 |
 | 96 | Saudi Arabia | [Senior Business Development Specialist](https://sa.linkedin.com/jobs/view/senior-business-development-specialist-at-confidential-4503897770?position=10&pageNum=0&trackingId=seo131DqNQ%2FRpTFw358U%2Fg%3D%3D) | Confidential | Riyadh, Saudi Arabia | `linkedin` | 2026-12-24 |
-| 96 | Saudi Arabia | [Sales Manager - BES](https://sa.linkedin.com/jobs/view/sales-manager-bes-at-brenntag-4493290638?position=1&pageNum=0&trackingId=Ih7NcrqvdNpDoVt3o2sM1Q%3D%3D) | Brenntag | Jeddah, Makkah, Saudi Arabia | `linkedin` | 2026-12-24 |

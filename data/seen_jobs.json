@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T22:03:41+00:00",
-  "total_tracked": 441,
+  "updated_at": "2027-01-01T03:03:06+00:00",
+  "total_tracked": 448,
   "runs": [
     {
       "timestamp": "2026-12-22T20:11:40+00:00",
@@ -830,9 +830,59 @@
         "optional_apis": 0
       },
       "errors": []
+    },
+    {
+      "timestamp": "2027-01-01T03:03:06+00:00",
+      "fetched_total": 1436,
+      "matched_this_run": 23,
+      "new_matches": 7,
+      "alert_candidates": 7,
+      "telegram_sent": 7,
+      "telegram_configured": true,
+      "dry_run": false,
+      "sources": {
+        "linkedin": 10,
+        "remotive": 27,
+        "remoteok": 198,
+        "jobicy": 150,
+        "himalayas": 40,
+        "weworkremotely": 411,
+        "arbeitnow": 600,
+        "google_news_rss": 0,
+        "ats_boards": 0,
+        "optional_apis": 0
+      },
+      "errors": []
     }
   ],
   "jobs": {
+    "854c194741ef02777069": {
+      "title": "Sales Marketing Manager",
+      "company": "Lantern Systems Co. Ltd",
+      "location": "Riyadh, Saudi Arabia",
+      "url": "https://sa.linkedin.com/jobs/view/sales-marketing-manager-at-lantern-systems-co-ltd-4507585821?position=2&pageNum=0&trackingId=gmdcPbExkc4eIy2Lrrhikw%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2026-12-31",
+      "salary": "",
+      "job_type": "",
+      "remote": false,
+      "tags": [],
+      "score": 100,
+      "match_reasons": [
+        "Saudi Arabia",
+        "Sales/BD (sales)",
+        "Growth/Mkt (marketing)",
+        "Seniority (manager)",
+        "Posted <3d ago"
+      ],
+      "region_bucket": "Saudi Arabia",
+      "discovered_at": "2027-01-01T03:02:28+00:00",
+      "dedupe_key": "854c194741ef02777069",
+      "first_seen_at": "2027-01-01T03:03:06+00:00",
+      "last_seen_at": "2027-01-01T03:03:06+00:00",
+      "notified": true
+    },
     "652986f320c5626fc2a1": {
       "title": "Corporate Acquisition & Sales Strategy Manager",
       "company": "PayTech Group",
@@ -1096,7 +1146,7 @@
       "discovered_at": "2026-12-29T17:46:32+00:00",
       "dedupe_key": "3a70ec0b38a3cd97c3c6",
       "first_seen_at": "2026-12-29T17:47:09+00:00",
-      "last_seen_at": "2026-12-31T07:45:36+00:00",
+      "last_seen_at": "2027-01-01T03:03:06+00:00",
       "notified": true
     },
     "ac5cd07c876ba27c607f": {
@@ -4075,6 +4125,84 @@
       "first_seen_at": "2026-12-22T20:11:40+00:00",
       "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
+    },
+    "016433e19b816770bad6": {
+      "title": "Sales Manager - Data & AI Solutions",
+      "company": "TechNET",
+      "location": "Riyadh, Riyadh, Saudi Arabia",
+      "url": "https://sa.linkedin.com/jobs/view/sales-manager-data-ai-solutions-at-technet-4491182311?position=6&pageNum=0&trackingId=H0dMAcLNPnAUlnO1lvEpfw%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2026-12-31",
+      "salary": "",
+      "job_type": "",
+      "remote": false,
+      "tags": [],
+      "score": 91,
+      "match_reasons": [
+        "Saudi Arabia",
+        "Sales/BD (sales)",
+        "Seniority (manager)",
+        "Posted <3d ago"
+      ],
+      "region_bucket": "Saudi Arabia",
+      "discovered_at": "2027-01-01T03:02:28+00:00",
+      "dedupe_key": "016433e19b816770bad6",
+      "first_seen_at": "2027-01-01T03:03:06+00:00",
+      "last_seen_at": "2027-01-01T03:03:06+00:00",
+      "notified": true
+    },
+    "8957e82e854dadc6b8c3": {
+      "title": "Sales & Business Development Manager",
+      "company": "KAZA H.E.S. | HUMAN EXCELLENCE SOLUTIONS",
+      "location": "Riyadh, Saudi Arabia",
+      "url": "https://sa.linkedin.com/jobs/view/sales-business-development-manager-at-kaza-h-e-s-human-excellence-solutions-4505725819?position=7&pageNum=0&trackingId=xsAdn6Wnvmt%2FU9rZM6Adzw%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2026-12-31",
+      "salary": "",
+      "job_type": "",
+      "remote": false,
+      "tags": [],
+      "score": 91,
+      "match_reasons": [
+        "Saudi Arabia",
+        "Sales/BD (sales)",
+        "Seniority (manager)",
+        "Posted <3d ago"
+      ],
+      "region_bucket": "Saudi Arabia",
+      "discovered_at": "2027-01-01T03:02:28+00:00",
+      "dedupe_key": "8957e82e854dadc6b8c3",
+      "first_seen_at": "2027-01-01T03:03:06+00:00",
+      "last_seen_at": "2027-01-01T03:03:06+00:00",
+      "notified": true
+    },
+    "40994e44a65740e2942d": {
+      "title": "Commercial Manager",
+      "company": "PaxOcean",
+      "location": "Al Jubayl, Saudi Arabia",
+      "url": "https://sa.linkedin.com/jobs/view/commercial-manager-at-paxocean-4468207485?position=8&pageNum=0&trackingId=KKH2ItnKk9FsksRt6sqFZw%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2026-12-31",
+      "salary": "",
+      "job_type": "",
+      "remote": false,
+      "tags": [],
+      "score": 91,
+      "match_reasons": [
+        "Saudi Arabia",
+        "Sales/BD (commercial)",
+        "Seniority (manager)",
+        "Posted <3d ago"
+      ],
+      "region_bucket": "Saudi Arabia",
+      "discovered_at": "2027-01-01T03:02:28+00:00",
+      "dedupe_key": "40994e44a65740e2942d",
+      "first_seen_at": "2027-01-01T03:03:06+00:00",
+      "last_seen_at": "2027-01-01T03:03:06+00:00",
+      "notified": true
     },
     "079719625e7feca8537d": {
       "title": "Commercial Manager",
@@ -7557,7 +7685,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "6c33f4bb0086100ffad6",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-31T22:03:41+00:00",
+      "last_seen_at": "2027-01-01T03:03:06+00:00",
       "notified": false
     },
     "def5d36b086afd918823": {
@@ -7662,7 +7790,7 @@
       "discovered_at": "2026-12-31T16:03:30+00:00",
       "dedupe_key": "d1d6ff70f24f3b7ffed8",
       "first_seen_at": "2026-12-31T16:03:33+00:00",
-      "last_seen_at": "2026-12-31T22:03:41+00:00",
+      "last_seen_at": "2027-01-01T03:03:06+00:00",
       "notified": true
     },
     "529460009b9a76f76e38": {
@@ -7898,7 +8026,7 @@
       "discovered_at": "2026-12-28T07:50:08+00:00",
       "dedupe_key": "5bc58222a1af707c6075",
       "first_seen_at": "2026-12-28T07:50:14+00:00",
-      "last_seen_at": "2026-12-31T22:03:41+00:00",
+      "last_seen_at": "2027-01-01T03:03:06+00:00",
       "notified": true
     },
     "7be6d5ff2267b4a0aedc": {
@@ -8583,7 +8711,7 @@
       "discovered_at": "2026-12-22T20:11:26+00:00",
       "dedupe_key": "2b9af5858ffc6d50d157",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-31T22:03:41+00:00",
+      "last_seen_at": "2027-01-01T03:03:06+00:00",
       "notified": false
     },
     "9eedcc726a3f78aa6fcc": {
@@ -8737,6 +8865,81 @@
       "first_seen_at": "2026-12-22T20:11:40+00:00",
       "last_seen_at": "2026-12-23T14:13:42+00:00",
       "notified": false
+    },
+    "8cd92d79a6e80cccacad": {
+      "title": "Real estate Sales Supervisor",
+      "company": "Lavida Realty | لافيدا العقارية",
+      "location": "Jiddah, Makkah, Saudi Arabia",
+      "url": "https://sa.linkedin.com/jobs/view/real-estate-sales-supervisor-at-lavida-realty-%D9%84%D8%A7%D9%81%D9%8A%D8%AF%D8%A7-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%D8%A9-4505756204?position=3&pageNum=0&trackingId=I8yrf6mRBVNrXyzyKwAm%2FQ%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2026-12-31",
+      "salary": "",
+      "job_type": "",
+      "remote": false,
+      "tags": [],
+      "score": 79,
+      "match_reasons": [
+        "Saudi Arabia",
+        "Sales/BD (sales)",
+        "Posted <3d ago"
+      ],
+      "region_bucket": "Saudi Arabia",
+      "discovered_at": "2027-01-01T03:02:28+00:00",
+      "dedupe_key": "8cd92d79a6e80cccacad",
+      "first_seen_at": "2027-01-01T03:03:06+00:00",
+      "last_seen_at": "2027-01-01T03:03:06+00:00",
+      "notified": true
+    },
+    "9c2adb60f4188e7d0802": {
+      "title": "Sales Supervisor",
+      "company": "PepsiCo",
+      "location": "Medina, Al Madinah, Saudi Arabia",
+      "url": "https://sa.linkedin.com/jobs/view/sales-supervisor-at-pepsico-4464758387?position=4&pageNum=0&trackingId=zQkKr4R2S1MqNSlANh4Nug%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2026-12-31",
+      "salary": "",
+      "job_type": "",
+      "remote": false,
+      "tags": [],
+      "score": 79,
+      "match_reasons": [
+        "Saudi Arabia",
+        "Sales/BD (sales)",
+        "Posted <3d ago"
+      ],
+      "region_bucket": "Saudi Arabia",
+      "discovered_at": "2027-01-01T03:02:28+00:00",
+      "dedupe_key": "9c2adb60f4188e7d0802",
+      "first_seen_at": "2027-01-01T03:03:06+00:00",
+      "last_seen_at": "2027-01-01T03:03:06+00:00",
+      "notified": true
+    },
+    "2d1921fc353631a25ede": {
+      "title": "Sales Supervisor (Southern region)",
+      "company": "Tanmiah Food Company",
+      "location": "Abha, 'Asir, Saudi Arabia",
+      "url": "https://sa.linkedin.com/jobs/view/sales-supervisor-southern-region-at-tanmiah-food-company-4505728809?position=5&pageNum=0&trackingId=tK51edb3sfPj%2B6dlHNHhUw%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2026-12-31",
+      "salary": "",
+      "job_type": "",
+      "remote": false,
+      "tags": [],
+      "score": 79,
+      "match_reasons": [
+        "Saudi Arabia",
+        "Sales/BD (sales)",
+        "Posted <3d ago"
+      ],
+      "region_bucket": "Saudi Arabia",
+      "discovered_at": "2027-01-01T03:02:28+00:00",
+      "dedupe_key": "2d1921fc353631a25ede",
+      "first_seen_at": "2027-01-01T03:03:06+00:00",
+      "last_seen_at": "2027-01-01T03:03:06+00:00",
+      "notified": true
     },
     "9df4598e0b66e2f52165": {
       "title": "Sales Supervisor (Jeddah)",
@@ -10386,7 +10589,7 @@
       "discovered_at": "2026-12-24T15:00:42+00:00",
       "dedupe_key": "b422a67a0a96882546a1",
       "first_seen_at": "2026-12-24T15:01:01+00:00",
-      "last_seen_at": "2026-12-31T22:03:41+00:00",
+      "last_seen_at": "2027-01-01T03:03:06+00:00",
       "notified": false
     },
     "4039812e3e787e489dbf": {
@@ -10604,7 +10807,7 @@
       "discovered_at": "2026-12-25T07:56:59+00:00",
       "dedupe_key": "a51eca9c9b5bed333de8",
       "first_seen_at": "2026-12-25T07:57:20+00:00",
-      "last_seen_at": "2026-12-31T22:03:41+00:00",
+      "last_seen_at": "2027-01-01T03:03:06+00:00",
       "notified": true
     },
     "49f613a99e463e35b301": {
@@ -10804,7 +11007,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "852f71f863d9207470ef",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-31T22:03:41+00:00",
+      "last_seen_at": "2027-01-01T03:03:06+00:00",
       "notified": false
     },
     "3b274436cdb0075eada9": {
@@ -10887,7 +11090,7 @@
       "discovered_at": "2026-12-31T00:36:08+00:00",
       "dedupe_key": "391ca05d48d4baea7326",
       "first_seen_at": "2026-12-31T00:36:23+00:00",
-      "last_seen_at": "2026-12-31T22:03:41+00:00",
+      "last_seen_at": "2027-01-01T03:03:06+00:00",
       "notified": true
     },
     "2468034177b5ccb536be": {
@@ -11059,7 +11262,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "8c6a9f980b63f0cd20c0",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-31T22:03:41+00:00",
+      "last_seen_at": "2027-01-01T03:03:06+00:00",
       "notified": false
     },
     "94a10c50baa27da1342e": {
@@ -11171,7 +11374,7 @@
       "discovered_at": "2026-12-25T01:08:28+00:00",
       "dedupe_key": "51ca188407c395881224",
       "first_seen_at": "2026-12-25T01:08:40+00:00",
-      "last_seen_at": "2026-12-31T22:03:41+00:00",
+      "last_seen_at": "2027-01-01T03:03:06+00:00",
       "notified": true
     },
     "42e003169bb9378f620c": {
@@ -11201,7 +11404,7 @@
       "discovered_at": "2026-12-29T02:13:55+00:00",
       "dedupe_key": "42e003169bb9378f620c",
       "first_seen_at": "2026-12-29T02:14:13+00:00",
-      "last_seen_at": "2026-12-31T22:03:41+00:00",
+      "last_seen_at": "2027-01-01T03:03:06+00:00",
       "notified": false
     },
     "085bd4e07a6f366f9ac0": {
@@ -11229,7 +11432,7 @@
       "discovered_at": "2026-12-28T18:42:28+00:00",
       "dedupe_key": "085bd4e07a6f366f9ac0",
       "first_seen_at": "2026-12-28T18:42:36+00:00",
-      "last_seen_at": "2026-12-31T22:03:41+00:00",
+      "last_seen_at": "2027-01-01T03:03:06+00:00",
       "notified": true
     },
     "d5c5bb8aa014c7b20b8f": {
@@ -12189,7 +12392,7 @@
       "discovered_at": "2026-12-28T00:50:53+00:00",
       "dedupe_key": "9cf9efc0274aeb625427",
       "first_seen_at": "2026-12-28T00:51:05+00:00",
-      "last_seen_at": "2026-12-31T22:03:41+00:00",
+      "last_seen_at": "2027-01-01T03:03:06+00:00",
       "notified": true
     },
     "cb0f7e095375478fec53": {
@@ -12295,7 +12498,7 @@
       "discovered_at": "2026-12-29T09:54:10+00:00",
       "dedupe_key": "0710ef24520863dad140",
       "first_seen_at": "2026-12-29T09:54:28+00:00",
-      "last_seen_at": "2026-12-31T22:03:41+00:00",
+      "last_seen_at": "2027-01-01T03:03:06+00:00",
       "notified": false
     },
     "f5a4e56915e13d625532": {
@@ -12493,7 +12696,7 @@
       "discovered_at": "2026-12-22T20:11:23+00:00",
       "dedupe_key": "fbef70d6497a0f27042a",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2026-12-31T22:03:41+00:00",
+      "last_seen_at": "2027-01-01T03:03:06+00:00",
       "notified": false
     },
     "b24d5a7e9a2e659eb7ba": {

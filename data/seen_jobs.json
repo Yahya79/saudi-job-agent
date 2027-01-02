@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T01:06:59+00:00",
-  "total_tracked": 449,
+  "updated_at": "2027-01-02T08:12:56+00:00",
+  "total_tracked": 457,
   "runs": [
     {
       "timestamp": "2026-12-22T20:11:40+00:00",
@@ -918,6 +918,29 @@
         "weworkremotely": 391,
         "arbeitnow": 600,
         "google_news_rss": 15,
+        "ats_boards": 0,
+        "optional_apis": 0
+      },
+      "errors": []
+    },
+    {
+      "timestamp": "2027-01-02T08:12:56+00:00",
+      "fetched_total": 1436,
+      "matched_this_run": 24,
+      "new_matches": 8,
+      "alert_candidates": 8,
+      "telegram_sent": 8,
+      "telegram_configured": true,
+      "dry_run": false,
+      "sources": {
+        "linkedin": 10,
+        "remotive": 27,
+        "remoteok": 196,
+        "jobicy": 150,
+        "himalayas": 40,
+        "weworkremotely": 383,
+        "arbeitnow": 600,
+        "google_news_rss": 30,
         "ats_boards": 0,
         "optional_apis": 0
       },
@@ -3532,6 +3555,34 @@
       "last_seen_at": "2026-12-24T20:48:43+00:00",
       "notified": true
     },
+    "87380ebc3c479fe5a019": {
+      "title": "Account Manager - OpenRAN (Africa)",
+      "company": "Parallel Wireless",
+      "location": "EMEA",
+      "url": "https://jobicy.com/jobs/174503-account-manager-openran-africa",
+      "source": "jobicy",
+      "description": "Parallel Wireless is reimagining mobile networks with innovative, energy-efficient Open RAN solutions. Join us as we lead the future of telecommunications, driving innovation through green and sustainable networks. Learn more about our mission, vision and values. We are seeking an experienced Account Manager – Open RAN (Africa) to lead business development and revenue growth across…",
+      "posted_at": "2027-01-02T04:41:55+00:00",
+      "salary": "",
+      "job_type": "Full-Time",
+      "remote": true,
+      "tags": [
+        "Sales"
+      ],
+      "score": 92,
+      "match_reasons": [
+        "Remote (MENA / Lebanon / EMEA)",
+        "Sales/BD (account manager)",
+        "Seniority (manager)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "MENA / Lebanon Remote",
+      "discovered_at": "2027-01-02T08:12:45+00:00",
+      "dedupe_key": "87380ebc3c479fe5a019",
+      "first_seen_at": "2027-01-02T08:12:56+00:00",
+      "last_seen_at": "2027-01-02T08:12:56+00:00",
+      "notified": true
+    },
     "4766d8bae8dcd3aa0a83": {
       "title": "Principal GSI Partner Manager - Accenture (EMEA)",
       "company": "Datadog",
@@ -4194,6 +4245,110 @@
       "first_seen_at": "2026-12-22T20:11:40+00:00",
       "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": false
+    },
+    "78feaff7ff7ddbc2f987": {
+      "title": "Business Development Manager",
+      "company": "A. Lange & Söhne",
+      "location": "Riyadh, Riyadh, Saudi Arabia",
+      "url": "https://sa.linkedin.com/jobs/view/business-development-manager-at-a-lange-s%C3%B6hne-4492156259?position=1&pageNum=0&trackingId=7FVaoOFJCOM4pUkny6%2FWoA%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2027-01-01",
+      "salary": "",
+      "job_type": "",
+      "remote": false,
+      "tags": [],
+      "score": 91,
+      "match_reasons": [
+        "Saudi Arabia",
+        "Sales/BD (business development)",
+        "Seniority (manager)",
+        "Posted <3d ago"
+      ],
+      "region_bucket": "Saudi Arabia",
+      "discovered_at": "2027-01-02T08:12:28+00:00",
+      "dedupe_key": "78feaff7ff7ddbc2f987",
+      "first_seen_at": "2027-01-02T08:12:56+00:00",
+      "last_seen_at": "2027-01-02T08:12:56+00:00",
+      "notified": true
+    },
+    "63f479a3e9a62c748d59": {
+      "title": "Mega Projects Specification Sales Manager",
+      "company": "Eaton",
+      "location": "Riyadh, Riyadh, Saudi Arabia",
+      "url": "https://sa.linkedin.com/jobs/view/mega-projects-specification-sales-manager-at-eaton-4482511076?position=2&pageNum=0&trackingId=xU3oQmem37Umpj6ScSFhJw%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2027-01-01",
+      "salary": "",
+      "job_type": "",
+      "remote": false,
+      "tags": [],
+      "score": 91,
+      "match_reasons": [
+        "Saudi Arabia",
+        "Sales/BD (sales)",
+        "Seniority (manager)",
+        "Posted <3d ago"
+      ],
+      "region_bucket": "Saudi Arabia",
+      "discovered_at": "2027-01-02T08:12:28+00:00",
+      "dedupe_key": "63f479a3e9a62c748d59",
+      "first_seen_at": "2027-01-02T08:12:56+00:00",
+      "last_seen_at": "2027-01-02T08:12:56+00:00",
+      "notified": true
+    },
+    "6e82fda8b5a9931680d3": {
+      "title": "Director - Commercial Partnerships",
+      "company": "Qiddiya | القدية",
+      "location": "Riyadh, Riyadh, Saudi Arabia",
+      "url": "https://sa.linkedin.com/jobs/view/director-commercial-partnerships-at-qiddiya-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%A9-4414599220?position=6&pageNum=0&trackingId=uiW%2FsaHBM1U46YIOYWRmIw%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2027-01-01",
+      "salary": "",
+      "job_type": "",
+      "remote": false,
+      "tags": [],
+      "score": 91,
+      "match_reasons": [
+        "Saudi Arabia",
+        "Sales/BD (partnerships)",
+        "Seniority (director)",
+        "Posted <3d ago"
+      ],
+      "region_bucket": "Saudi Arabia",
+      "discovered_at": "2027-01-02T08:12:28+00:00",
+      "dedupe_key": "6e82fda8b5a9931680d3",
+      "first_seen_at": "2027-01-02T08:12:56+00:00",
+      "last_seen_at": "2027-01-02T08:12:56+00:00",
+      "notified": true
+    },
+    "93b7d5e29b23fcb9a4ab": {
+      "title": "Director - Loyalty Commercial",
+      "company": "Qiddiya | القدية",
+      "location": "Riyadh, Riyadh, Saudi Arabia",
+      "url": "https://sa.linkedin.com/jobs/view/director-loyalty-commercial-at-qiddiya-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%A9-4447906623?position=7&pageNum=0&trackingId=qpM5Y0sN1fD3Pk0F9sfUOA%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2027-01-01",
+      "salary": "",
+      "job_type": "",
+      "remote": false,
+      "tags": [],
+      "score": 91,
+      "match_reasons": [
+        "Saudi Arabia",
+        "Sales/BD (commercial)",
+        "Seniority (director)",
+        "Posted <3d ago"
+      ],
+      "region_bucket": "Saudi Arabia",
+      "discovered_at": "2027-01-02T08:12:28+00:00",
+      "dedupe_key": "93b7d5e29b23fcb9a4ab",
+      "first_seen_at": "2027-01-02T08:12:56+00:00",
+      "last_seen_at": "2027-01-02T08:12:56+00:00",
+      "notified": true
     },
     "016433e19b816770bad6": {
       "title": "Sales Manager - Data & AI Solutions",
@@ -5284,7 +5439,7 @@
       "discovered_at": "2026-12-27T09:15:56+00:00",
       "dedupe_key": "6174f6790540365d57fa",
       "first_seen_at": "2026-12-27T09:16:22+00:00",
-      "last_seen_at": "2026-12-27T09:16:22+00:00",
+      "last_seen_at": "2027-01-02T08:12:56+00:00",
       "notified": true
     },
     "512190e297b508794bd9": {
@@ -6902,7 +7057,7 @@
       "discovered_at": "2026-12-23T20:06:55+00:00",
       "dedupe_key": "7e389f2efb1a21ec1c31",
       "first_seen_at": "2026-12-23T20:07:13+00:00",
-      "last_seen_at": "2027-01-01T19:33:56+00:00",
+      "last_seen_at": "2027-01-02T08:12:56+00:00",
       "notified": true
     },
     "d3b23bee8e7118379a0c": {
@@ -7589,6 +7744,34 @@
       "last_seen_at": "2026-12-23T00:13:58+00:00",
       "notified": true
     },
+    "1cc510dae9d88971b5ab": {
+      "title": "Senior Sales Engineer, Enterprise",
+      "company": "Fivetran",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/fivetran/remote-senior-sales-engineer-enterprise-289438",
+      "source": "arbeitnow",
+      "description": "From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. We’re proud that more organizations continue to leverage our technology every day to become truly data-driven. About Us Fivetran and d...",
+      "posted_at": "1798872914",
+      "salary": "",
+      "job_type": "",
+      "remote": true,
+      "tags": [
+        "Sales Department"
+      ],
+      "score": 82,
+      "match_reasons": [
+        "Remote (Global / Anywhere)",
+        "Sales/BD (sales)",
+        "Seniority (senior)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "Global Remote",
+      "discovered_at": "2027-01-02T08:12:46+00:00",
+      "dedupe_key": "1cc510dae9d88971b5ab",
+      "first_seen_at": "2027-01-02T08:12:56+00:00",
+      "last_seen_at": "2027-01-02T08:12:56+00:00",
+      "notified": true
+    },
     "91f0f580b0ca515196b3": {
       "title": "Pre-Sales Manager (m/w/d)",
       "company": "Enpal",
@@ -7614,7 +7797,7 @@
       "discovered_at": "2027-01-01T19:33:52+00:00",
       "dedupe_key": "91f0f580b0ca515196b3",
       "first_seen_at": "2027-01-01T19:33:56+00:00",
-      "last_seen_at": "2027-01-02T01:06:59+00:00",
+      "last_seen_at": "2027-01-02T08:12:56+00:00",
       "notified": true
     },
     "5faa39620f623f812595": {
@@ -7698,7 +7881,7 @@
       "discovered_at": "2026-12-25T21:10:48+00:00",
       "dedupe_key": "a0a79d7589b9498d3b81",
       "first_seen_at": "2026-12-25T21:10:51+00:00",
-      "last_seen_at": "2027-01-02T01:06:59+00:00",
+      "last_seen_at": "2027-01-02T08:12:56+00:00",
       "notified": true
     },
     "745e0670ae5bfc7041b4": {
@@ -7782,7 +7965,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "6c33f4bb0086100ffad6",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2027-01-02T01:06:59+00:00",
+      "last_seen_at": "2027-01-02T08:12:56+00:00",
       "notified": false
     },
     "def5d36b086afd918823": {
@@ -7887,7 +8070,7 @@
       "discovered_at": "2026-12-31T16:03:30+00:00",
       "dedupe_key": "d1d6ff70f24f3b7ffed8",
       "first_seen_at": "2026-12-31T16:03:33+00:00",
-      "last_seen_at": "2027-01-02T01:06:59+00:00",
+      "last_seen_at": "2027-01-02T08:12:56+00:00",
       "notified": true
     },
     "529460009b9a76f76e38": {
@@ -8808,7 +8991,7 @@
       "discovered_at": "2026-12-22T20:11:26+00:00",
       "dedupe_key": "2b9af5858ffc6d50d157",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2027-01-02T01:06:59+00:00",
+      "last_seen_at": "2027-01-02T08:12:56+00:00",
       "notified": false
     },
     "9eedcc726a3f78aa6fcc": {
@@ -9363,6 +9546,34 @@
       "last_seen_at": "2026-12-23T00:13:58+00:00",
       "notified": true
     },
+    "ae3da77765113573f57c": {
+      "title": "EMEA Partner & Alliances Lead",
+      "company": "LaunchDarkly",
+      "location": "EMEA",
+      "url": "https://jobicy.com/jobs/174469-emea-partner-alliances-lead-2",
+      "source": "jobicy",
+      "description": "About the Job: We're looking for an experienced partner leader to own and build LaunchDarkly's partner and alliances business across Europe, the Middle East, and Africa. Based in or near London, you'll develop and execute the regional strategy that turns our partner ecosystem into a meaningful driver of revenue and market expansion. Our priorities are…",
+      "posted_at": "2027-01-02T01:55:22+00:00",
+      "salary": "",
+      "job_type": "Full-Time",
+      "remote": true,
+      "tags": [
+        "Business Development"
+      ],
+      "score": 78,
+      "match_reasons": [
+        "Remote (MENA / Lebanon / EMEA)",
+        "Commercial tag match",
+        "Seniority (lead)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "MENA / Lebanon Remote",
+      "discovered_at": "2027-01-02T08:12:45+00:00",
+      "dedupe_key": "ae3da77765113573f57c",
+      "first_seen_at": "2027-01-02T08:12:56+00:00",
+      "last_seen_at": "2027-01-02T08:12:56+00:00",
+      "notified": true
+    },
     "2e992118a25f2356070d": {
       "title": "Social Media Manager",
       "company": "Binance",
@@ -9910,7 +10121,7 @@
       "discovered_at": "2026-12-30T03:40:04+00:00",
       "dedupe_key": "a7c7cb31a2f82f21183a",
       "first_seen_at": "2026-12-30T03:40:08+00:00",
-      "last_seen_at": "2027-01-01T19:33:56+00:00",
+      "last_seen_at": "2027-01-02T08:12:56+00:00",
       "notified": true
     },
     "3cd9a9e38b63648bc3cb": {
@@ -10686,7 +10897,7 @@
       "discovered_at": "2026-12-24T15:00:42+00:00",
       "dedupe_key": "b422a67a0a96882546a1",
       "first_seen_at": "2026-12-24T15:01:01+00:00",
-      "last_seen_at": "2027-01-02T01:06:59+00:00",
+      "last_seen_at": "2027-01-02T08:12:56+00:00",
       "notified": false
     },
     "4039812e3e787e489dbf": {
@@ -10904,7 +11115,35 @@
       "discovered_at": "2026-12-25T07:56:59+00:00",
       "dedupe_key": "a51eca9c9b5bed333de8",
       "first_seen_at": "2026-12-25T07:57:20+00:00",
-      "last_seen_at": "2027-01-02T01:06:59+00:00",
+      "last_seen_at": "2027-01-02T08:12:56+00:00",
+      "notified": true
+    },
+    "d73cd306733c218e77c1": {
+      "title": "Solution Consulting Manager",
+      "company": "Rillet",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/rillet/remote-solution-consulting-manager-175336",
+      "source": "arbeitnow",
+      "description": "What We Do Rillet serves accounting and finance teams, the financial brains of their companies. Our job is to help them run the numbers with impossible speed, accuracy, and insight. Rillet is the Agentic ERP built for modern finance teams. We help companies automate the most critical parts of finance, from closing the books and recognizing revenue to consolidating entities and reporting to investo...",
+      "posted_at": "1798872014",
+      "salary": "",
+      "job_type": "Full Time",
+      "remote": true,
+      "tags": [
+        "GTM"
+      ],
+      "score": 68,
+      "match_reasons": [
+        "Remote (Global / Anywhere)",
+        "Commercial tag match",
+        "Seniority (manager)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "Global Remote",
+      "discovered_at": "2027-01-02T08:12:46+00:00",
+      "dedupe_key": "d73cd306733c218e77c1",
+      "first_seen_at": "2027-01-02T08:12:56+00:00",
+      "last_seen_at": "2027-01-02T08:12:56+00:00",
       "notified": true
     },
     "49f613a99e463e35b301": {
@@ -11187,7 +11426,7 @@
       "discovered_at": "2026-12-31T00:36:08+00:00",
       "dedupe_key": "391ca05d48d4baea7326",
       "first_seen_at": "2026-12-31T00:36:23+00:00",
-      "last_seen_at": "2027-01-02T01:06:59+00:00",
+      "last_seen_at": "2027-01-02T08:12:56+00:00",
       "notified": true
     },
     "2468034177b5ccb536be": {
@@ -11471,7 +11710,7 @@
       "discovered_at": "2026-12-25T01:08:28+00:00",
       "dedupe_key": "51ca188407c395881224",
       "first_seen_at": "2026-12-25T01:08:40+00:00",
-      "last_seen_at": "2027-01-02T01:06:59+00:00",
+      "last_seen_at": "2027-01-02T08:12:56+00:00",
       "notified": true
     },
     "42e003169bb9378f620c": {
@@ -11501,7 +11740,7 @@
       "discovered_at": "2026-12-29T02:13:55+00:00",
       "dedupe_key": "42e003169bb9378f620c",
       "first_seen_at": "2026-12-29T02:14:13+00:00",
-      "last_seen_at": "2027-01-02T01:06:59+00:00",
+      "last_seen_at": "2027-01-02T08:12:56+00:00",
       "notified": false
     },
     "085bd4e07a6f366f9ac0": {
@@ -11529,7 +11768,7 @@
       "discovered_at": "2026-12-28T18:42:28+00:00",
       "dedupe_key": "085bd4e07a6f366f9ac0",
       "first_seen_at": "2026-12-28T18:42:36+00:00",
-      "last_seen_at": "2027-01-02T01:06:59+00:00",
+      "last_seen_at": "2027-01-02T08:12:56+00:00",
       "notified": true
     },
     "d5c5bb8aa014c7b20b8f": {
@@ -12489,7 +12728,7 @@
       "discovered_at": "2026-12-28T00:50:53+00:00",
       "dedupe_key": "9cf9efc0274aeb625427",
       "first_seen_at": "2026-12-28T00:51:05+00:00",
-      "last_seen_at": "2027-01-02T01:06:59+00:00",
+      "last_seen_at": "2027-01-02T08:12:56+00:00",
       "notified": true
     },
     "cb0f7e095375478fec53": {
@@ -12595,7 +12834,7 @@
       "discovered_at": "2026-12-29T09:54:10+00:00",
       "dedupe_key": "0710ef24520863dad140",
       "first_seen_at": "2026-12-29T09:54:28+00:00",
-      "last_seen_at": "2027-01-02T01:06:59+00:00",
+      "last_seen_at": "2027-01-02T08:12:56+00:00",
       "notified": false
     },
     "f5a4e56915e13d625532": {

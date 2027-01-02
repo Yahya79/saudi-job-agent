@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T08:12:56+00:00",
-  "total_tracked": 457,
+  "updated_at": "2027-01-02T15:40:11+00:00",
+  "total_tracked": 463,
   "runs": [
     {
       "timestamp": "2026-12-22T20:11:40+00:00",
@@ -945,6 +945,29 @@
         "optional_apis": 0
       },
       "errors": []
+    },
+    {
+      "timestamp": "2027-01-02T15:40:11+00:00",
+      "fetched_total": 1391,
+      "matched_this_run": 26,
+      "new_matches": 6,
+      "alert_candidates": 6,
+      "telegram_sent": 6,
+      "telegram_configured": true,
+      "dry_run": false,
+      "sources": {
+        "linkedin": 10,
+        "remotive": 27,
+        "remoteok": 196,
+        "jobicy": 150,
+        "himalayas": 40,
+        "weworkremotely": 338,
+        "arbeitnow": 600,
+        "google_news_rss": 30,
+        "ats_boards": 0,
+        "optional_apis": 0
+      },
+      "errors": []
     }
   ],
   "jobs": {
@@ -1108,6 +1131,58 @@
       "last_seen_at": "2026-12-26T07:46:50+00:00",
       "notified": true
     },
+    "0dbd8d10d04a8170c63e": {
+      "title": "مدير مبيعات – المغاسل (Laundry Sales Manager)",
+      "company": "iHR (International Human Resources)",
+      "location": "Riyadh, Saudi Arabia",
+      "url": "https://sa.linkedin.com/jobs/view/%D9%85%D8%AF%D9%8A%D8%B1-%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA-%E2%80%93-%D8%A7%D9%84%D9%85%D8%BA%D8%A7%D8%B3%D9%84-laundry-sales-manager-at-ihr-international-human-resources-4506031749?position=1&pageNum=0&trackingId=H44Bk4NqsKNyNn3axwRBag%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2027-01-02",
+      "salary": "",
+      "job_type": "",
+      "remote": false,
+      "tags": [],
+      "score": 96,
+      "match_reasons": [
+        "Saudi Arabia",
+        "Sales/BD (sales)",
+        "Seniority (manager)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "Saudi Arabia",
+      "discovered_at": "2027-01-02T15:39:42+00:00",
+      "dedupe_key": "0dbd8d10d04a8170c63e",
+      "first_seen_at": "2027-01-02T15:40:11+00:00",
+      "last_seen_at": "2027-01-02T15:40:11+00:00",
+      "notified": true
+    },
+    "22ba5e4e8607c549c28a": {
+      "title": "Sales Director",
+      "company": "Sahat Almajd Trading Company",
+      "location": "Riyadh, Riyadh, Saudi Arabia",
+      "url": "https://sa.linkedin.com/jobs/view/sales-director-at-sahat-almajd-trading-company-4506050160?position=6&pageNum=0&trackingId=ikULL407FHSdq%2BYMUVc71Q%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2027-01-02",
+      "salary": "",
+      "job_type": "",
+      "remote": false,
+      "tags": [],
+      "score": 96,
+      "match_reasons": [
+        "Saudi Arabia",
+        "Sales/BD (sales)",
+        "Seniority (director)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "Saudi Arabia",
+      "discovered_at": "2027-01-02T15:39:42+00:00",
+      "dedupe_key": "22ba5e4e8607c549c28a",
+      "first_seen_at": "2027-01-02T15:40:11+00:00",
+      "last_seen_at": "2027-01-02T15:40:11+00:00",
+      "notified": true
+    },
     "ea9a56c2bde6dceada2c": {
       "title": "Group, Conference, and Events Sales Manager",
       "company": "Hilton",
@@ -1238,7 +1313,7 @@
       "discovered_at": "2026-12-29T17:46:32+00:00",
       "dedupe_key": "3a70ec0b38a3cd97c3c6",
       "first_seen_at": "2026-12-29T17:47:09+00:00",
-      "last_seen_at": "2027-01-01T03:03:06+00:00",
+      "last_seen_at": "2027-01-02T15:40:11+00:00",
       "notified": true
     },
     "ac5cd07c876ba27c607f": {
@@ -3580,7 +3655,7 @@
       "discovered_at": "2027-01-02T08:12:45+00:00",
       "dedupe_key": "87380ebc3c479fe5a019",
       "first_seen_at": "2027-01-02T08:12:56+00:00",
-      "last_seen_at": "2027-01-02T08:12:56+00:00",
+      "last_seen_at": "2027-01-02T15:40:11+00:00",
       "notified": true
     },
     "4766d8bae8dcd3aa0a83": {
@@ -5364,6 +5439,58 @@
       "last_seen_at": "2026-12-23T00:13:58+00:00",
       "notified": true
     },
+    "d64046e7edfecdd003db": {
+      "title": "Marketing Manager",
+      "company": "Perkins&Will",
+      "location": "Riyadh, Riyadh, Saudi Arabia",
+      "url": "https://sa.linkedin.com/jobs/view/marketing-manager-at-perkins-will-4501504787?position=7&pageNum=0&trackingId=75WG6FQkKPuLPI9H7zcKcQ%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2027-01-02",
+      "salary": "",
+      "job_type": "",
+      "remote": false,
+      "tags": [],
+      "score": 88,
+      "match_reasons": [
+        "Saudi Arabia",
+        "Growth/Mkt (marketing)",
+        "Seniority (manager)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "Saudi Arabia",
+      "discovered_at": "2027-01-02T15:39:42+00:00",
+      "dedupe_key": "d64046e7edfecdd003db",
+      "first_seen_at": "2027-01-02T15:40:11+00:00",
+      "last_seen_at": "2027-01-02T15:40:11+00:00",
+      "notified": true
+    },
+    "0d6bf23e612df6d04d05": {
+      "title": "Field Marketing Manager",
+      "company": "Exabeam",
+      "location": "Saudi Arabia",
+      "url": "https://sa.linkedin.com/jobs/view/field-marketing-manager-at-exabeam-4499523040?position=10&pageNum=0&trackingId=dnNamEZpG3RypqEi2VSccw%3D%3D",
+      "source": "linkedin",
+      "description": "",
+      "posted_at": "2027-01-02",
+      "salary": "",
+      "job_type": "",
+      "remote": false,
+      "tags": [],
+      "score": 88,
+      "match_reasons": [
+        "Saudi Arabia",
+        "Growth/Mkt (marketing)",
+        "Seniority (manager)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "Saudi Arabia",
+      "discovered_at": "2027-01-02T15:39:42+00:00",
+      "dedupe_key": "0d6bf23e612df6d04d05",
+      "first_seen_at": "2027-01-02T15:40:11+00:00",
+      "last_seen_at": "2027-01-02T15:40:11+00:00",
+      "notified": true
+    },
     "46a29349b378507a10be": {
       "title": "Marketing and Communication Manager",
       "company": "ARX Aerospace and Defense",
@@ -7057,7 +7184,7 @@
       "discovered_at": "2026-12-23T20:06:55+00:00",
       "dedupe_key": "7e389f2efb1a21ec1c31",
       "first_seen_at": "2026-12-23T20:07:13+00:00",
-      "last_seen_at": "2027-01-02T08:12:56+00:00",
+      "last_seen_at": "2027-01-02T15:40:11+00:00",
       "notified": true
     },
     "d3b23bee8e7118379a0c": {
@@ -7769,7 +7896,7 @@
       "discovered_at": "2027-01-02T08:12:46+00:00",
       "dedupe_key": "1cc510dae9d88971b5ab",
       "first_seen_at": "2027-01-02T08:12:56+00:00",
-      "last_seen_at": "2027-01-02T08:12:56+00:00",
+      "last_seen_at": "2027-01-02T15:40:11+00:00",
       "notified": true
     },
     "91f0f580b0ca515196b3": {
@@ -7797,7 +7924,7 @@
       "discovered_at": "2027-01-01T19:33:52+00:00",
       "dedupe_key": "91f0f580b0ca515196b3",
       "first_seen_at": "2027-01-01T19:33:56+00:00",
-      "last_seen_at": "2027-01-02T08:12:56+00:00",
+      "last_seen_at": "2027-01-02T15:40:11+00:00",
       "notified": true
     },
     "5faa39620f623f812595": {
@@ -7881,7 +8008,7 @@
       "discovered_at": "2026-12-25T21:10:48+00:00",
       "dedupe_key": "a0a79d7589b9498d3b81",
       "first_seen_at": "2026-12-25T21:10:51+00:00",
-      "last_seen_at": "2027-01-02T08:12:56+00:00",
+      "last_seen_at": "2027-01-02T15:40:11+00:00",
       "notified": true
     },
     "745e0670ae5bfc7041b4": {
@@ -7965,7 +8092,7 @@
       "discovered_at": "2026-12-22T20:11:25+00:00",
       "dedupe_key": "6c33f4bb0086100ffad6",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2027-01-02T08:12:56+00:00",
+      "last_seen_at": "2027-01-02T15:40:11+00:00",
       "notified": false
     },
     "def5d36b086afd918823": {
@@ -8045,6 +8172,33 @@
       "last_seen_at": "2026-12-23T06:25:54+00:00",
       "notified": true
     },
+    "9a704edd3b0ec92f17e6": {
+      "title": "Account Executive (German-Speaking)",
+      "company": "Supabase",
+      "location": "EMEA",
+      "url": "https://jobicy.com/jobs/174519-account-executive-german-speaking-2",
+      "source": "jobicy",
+      "description": "Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. About the Role We’re looking for a creative and driven German-Speaking Commercial Account Executive to help grow our customer…",
+      "posted_at": "2027-01-02T05:45:31+00:00",
+      "salary": "",
+      "job_type": "Full-Time",
+      "remote": true,
+      "tags": [
+        "Sales"
+      ],
+      "score": 80,
+      "match_reasons": [
+        "Remote (MENA / Lebanon / EMEA)",
+        "Sales/BD (account executive)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "MENA / Lebanon Remote",
+      "discovered_at": "2027-01-02T15:40:00+00:00",
+      "dedupe_key": "9a704edd3b0ec92f17e6",
+      "first_seen_at": "2027-01-02T15:40:11+00:00",
+      "last_seen_at": "2027-01-02T15:40:11+00:00",
+      "notified": true
+    },
     "d1d6ff70f24f3b7ffed8": {
       "title": "Commercial Account Executive, Acquisition | Remote | Netherlands",
       "company": "grafanalabs",
@@ -8070,7 +8224,7 @@
       "discovered_at": "2026-12-31T16:03:30+00:00",
       "dedupe_key": "d1d6ff70f24f3b7ffed8",
       "first_seen_at": "2026-12-31T16:03:33+00:00",
-      "last_seen_at": "2027-01-02T08:12:56+00:00",
+      "last_seen_at": "2027-01-02T15:40:11+00:00",
       "notified": true
     },
     "529460009b9a76f76e38": {
@@ -8991,7 +9145,7 @@
       "discovered_at": "2026-12-22T20:11:26+00:00",
       "dedupe_key": "2b9af5858ffc6d50d157",
       "first_seen_at": "2026-12-22T20:11:40+00:00",
-      "last_seen_at": "2027-01-02T08:12:56+00:00",
+      "last_seen_at": "2027-01-02T15:40:11+00:00",
       "notified": false
     },
     "9eedcc726a3f78aa6fcc": {
@@ -9571,7 +9725,7 @@
       "discovered_at": "2027-01-02T08:12:45+00:00",
       "dedupe_key": "ae3da77765113573f57c",
       "first_seen_at": "2027-01-02T08:12:56+00:00",
-      "last_seen_at": "2027-01-02T08:12:56+00:00",
+      "last_seen_at": "2027-01-02T15:40:11+00:00",
       "notified": true
     },
     "2e992118a25f2356070d": {
@@ -10121,7 +10275,7 @@
       "discovered_at": "2026-12-30T03:40:04+00:00",
       "dedupe_key": "a7c7cb31a2f82f21183a",
       "first_seen_at": "2026-12-30T03:40:08+00:00",
-      "last_seen_at": "2027-01-02T08:12:56+00:00",
+      "last_seen_at": "2027-01-02T15:40:11+00:00",
       "notified": true
     },
     "3cd9a9e38b63648bc3cb": {
@@ -10592,6 +10746,33 @@
       "last_seen_at": "2026-12-25T15:36:56+00:00",
       "notified": true
     },
+    "94a6dc356968a40f0ee7": {
+      "title": "Commercial Account Executive, Belux",
+      "company": "gitlab",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.nl/jobs/companies/gitlab/remote-commercial-account-executive-belux-415562",
+      "source": "arbeitnow",
+      "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built int...",
+      "posted_at": "1798894525",
+      "salary": "",
+      "job_type": "",
+      "remote": true,
+      "tags": [
+        "EMEA - Commercial"
+      ],
+      "score": 70,
+      "match_reasons": [
+        "Remote (Global / Anywhere)",
+        "Sales/BD (account executive)",
+        "Posted <24h ago"
+      ],
+      "region_bucket": "Global Remote",
+      "discovered_at": "2027-01-02T15:40:02+00:00",
+      "dedupe_key": "94a6dc356968a40f0ee7",
+      "first_seen_at": "2027-01-02T15:40:11+00:00",
+      "last_seen_at": "2027-01-02T15:40:11+00:00",
+      "notified": true
+    },
     "8e912bb8eadbafa441e1": {
       "title": "Sponsorship Sales Executive",
       "company": "Pmmalliance",
@@ -10897,7 +11078,7 @@
       "discovered_at": "2026-12-24T15:00:42+00:00",
       "dedupe_key": "b422a67a0a96882546a1",
       "first_seen_at": "2026-12-24T15:01:01+00:00",
-      "last_seen_at": "2027-01-02T08:12:56+00:00",
+      "last_seen_at": "2027-01-02T15:40:11+00:00",
       "notified": false
     },
     "4039812e3e787e489dbf": {
@@ -11115,7 +11296,7 @@
       "discovered_at": "2026-12-25T07:56:59+00:00",
       "dedupe_key": "a51eca9c9b5bed333de8",
       "first_seen_at": "2026-12-25T07:57:20+00:00",
-      "last_seen_at": "2027-01-02T08:12:56+00:00",
+      "last_seen_at": "2027-01-02T15:40:11+00:00",
       "notified": true
     },
     "d73cd306733c218e77c1": {
@@ -11143,7 +11324,7 @@
       "discovered_at": "2027-01-02T08:12:46+00:00",
       "dedupe_key": "d73cd306733c218e77c1",
       "first_seen_at": "2027-01-02T08:12:56+00:00",
-      "last_seen_at": "2027-01-02T08:12:56+00:00",
+      "last_seen_at": "2027-01-02T15:40:11+00:00",
       "notified": true
     },
     "49f613a99e463e35b301": {
@@ -11426,7 +11607,7 @@
       "discovered_at": "2026-12-31T00:36:08+00:00",
       "dedupe_key": "391ca05d48d4baea7326",
       "first_seen_at": "2026-12-31T00:36:23+00:00",
-      "last_seen_at": "2027-01-02T08:12:56+00:00",
+      "last_seen_at": "2027-01-02T15:40:11+00:00",
       "notified": true
     },
     "2468034177b5ccb536be": {
@@ -11710,7 +11891,7 @@
       "discovered_at": "2026-12-25T01:08:28+00:00",
       "dedupe_key": "51ca188407c395881224",
       "first_seen_at": "2026-12-25T01:08:40+00:00",
-      "last_seen_at": "2027-01-02T08:12:56+00:00",
+      "last_seen_at": "2027-01-02T15:40:11+00:00",
       "notified": true
     },
     "42e003169bb9378f620c": {
@@ -11740,7 +11921,7 @@
       "discovered_at": "2026-12-29T02:13:55+00:00",
       "dedupe_key": "42e003169bb9378f620c",
       "first_seen_at": "2026-12-29T02:14:13+00:00",
-      "last_seen_at": "2027-01-02T08:12:56+00:00",
+      "last_seen_at": "2027-01-02T15:40:11+00:00",
       "notified": false
     },
     "085bd4e07a6f366f9ac0": {
@@ -11768,7 +11949,7 @@
       "discovered_at": "2026-12-28T18:42:28+00:00",
       "dedupe_key": "085bd4e07a6f366f9ac0",
       "first_seen_at": "2026-12-28T18:42:36+00:00",
-      "last_seen_at": "2027-01-02T08:12:56+00:00",
+      "last_seen_at": "2027-01-02T15:40:11+00:00",
       "notified": true
     },
     "d5c5bb8aa014c7b20b8f": {
@@ -12728,7 +12909,7 @@
       "discovered_at": "2026-12-28T00:50:53+00:00",
       "dedupe_key": "9cf9efc0274aeb625427",
       "first_seen_at": "2026-12-28T00:51:05+00:00",
-      "last_seen_at": "2027-01-02T08:12:56+00:00",
+      "last_seen_at": "2027-01-02T15:40:11+00:00",
       "notified": true
     },
     "cb0f7e095375478fec53": {
@@ -12834,7 +13015,7 @@
       "discovered_at": "2026-12-29T09:54:10+00:00",
       "dedupe_key": "0710ef24520863dad140",
       "first_seen_at": "2026-12-29T09:54:28+00:00",
-      "last_seen_at": "2027-01-02T08:12:56+00:00",
+      "last_seen_at": "2027-01-02T15:40:11+00:00",
       "notified": false
     },
     "f5a4e56915e13d625532": {

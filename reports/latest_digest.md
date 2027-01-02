@@ -1,10 +1,10 @@
 # Saudi Arabia & Remote Sales Job Digest
 
-**Updated:** 2027-01-02 08:12 UTC  
-**Scanned:** 1436 listings across 10 sources  
+**Updated:** 2027-01-02 15:40 UTC  
+**Scanned:** 1391 listings across 10 sources  
 **Matched (tracked):** 250  
-**New this run:** 8  
-**Telegram alerts sent:** 8
+**New this run:** 6  
+**Telegram alerts sent:** 6
 
 | Score | Bucket | Title | Company | Location | Source | Posted |
 |------:|--------|-------|---------|----------|--------|--------|
@@ -14,6 +14,8 @@
 | 100 | Saudi Arabia | [Cluster Director of Sales & Marketing](https://sa.linkedin.com/jobs/view/cluster-director-of-sales-marketing-at-hilton-4505423925?position=5&pageNum=0&trackingId=2hFFbcbGSPexnd4oI2g9JQ%3D%3D) | Hilton | Saudi Arabia | `linkedin` | 2026-12-22 |
 | 98 | Saudi Arabia | [Business Development Manager](https://sa.linkedin.com/jobs/view/business-development-manager-at-hellence-4504294779?position=8&pageNum=0&trackingId=J%2F4DNugTPBD6Zx3XSnhS3A%3D%3D) | HELLENCE | Jiddah, Makkah, Saudi Arabia | `linkedin` | 2026-12-26 |
 | 98 | Saudi Arabia | [Senior Business Development Representative](https://sa.linkedin.com/jobs/view/senior-business-development-representative-at-kafaratplus-%D9%83%D9%81%D8%B1%D8%A7%D8%AA-%D8%A8%D9%84%D8%B3-4504267158?position=7&pageNum=0&trackingId=GuFv%2FhzyczZ%2FOrCT0kQC6w%3D%3D) | Kafaratplus \| كفرات بلس | Riyadh, Riyadh, Saudi Arabia | `linkedin` | 2026-12-25 |
+| 96 | Saudi Arabia | [مدير مبيعات – المغاسل (Laundry Sales Manager)](https://sa.linkedin.com/jobs/view/%D9%85%D8%AF%D9%8A%D8%B1-%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA-%E2%80%93-%D8%A7%D9%84%D9%85%D8%BA%D8%A7%D8%B3%D9%84-laundry-sales-manager-at-ihr-international-human-resources-4506031749?position=1&pageNum=0&trackingId=H44Bk4NqsKNyNn3axwRBag%3D%3D) | iHR (International Human Resources) | Riyadh, Saudi Arabia | `linkedin` | 2027-01-02 |
+| 96 | Saudi Arabia | [Sales Director](https://sa.linkedin.com/jobs/view/sales-director-at-sahat-almajd-trading-company-4506050160?position=6&pageNum=0&trackingId=ikULL407FHSdq%2BYMUVc71Q%3D%3D) | Sahat Almajd Trading Company | Riyadh, Riyadh, Saudi Arabia | `linkedin` | 2027-01-02 |
 | 96 | Saudi Arabia | [Group, Conference, and Events Sales Manager](https://sa.linkedin.com/jobs/view/group-conference-and-events-sales-manager-at-hilton-4483539909?position=1&pageNum=0&trackingId=nLTLvOwNJjD10wKDU%2BQtOw%3D%3D) | Hilton | Riyadh, Riyadh, Saudi Arabia | `linkedin` | 2026-12-30 |
 | 96 | Saudi Arabia | [Senior Technical Cybersecurity Sales Manager](https://sa.linkedin.com/jobs/view/senior-technical-cybersecurity-sales-manager-at-it-security-training-solutions-i-ts-%C2%B2-4506287979?position=8&pageNum=0&trackingId=id9chvRzeiFjkyhnOWRGqQ%3D%3D) | IT Security Training & Solutions - I(TS)² | Riyadh, Saudi Arabia | `linkedin` | 2026-12-30 |
 | 96 | MENA / Lebanon Remote | [Regional Partner Manager, EMEA](https://jobicy.com/jobs/173179-regional-partner-manager-emea) | Semgrep | EMEA | `jobicy` | 2026-12-29 |
@@ -66,5 +68,3 @@
 | 96 | Saudi Arabia | [Account Manager - Metrology - Saudi Arabia](https://sa.linkedin.com/jobs/view/account-manager-metrology-saudi-arabia-at-shining-3d-4446038390?position=10&pageNum=0&trackingId=M%2BbkbGEt%2F%2BTecH0dB7W85Q%3D%3D) | SHINING 3D | Saudi Arabia | `linkedin` | 2026-12-25 |
 | 96 | Saudi Arabia | [Commercial Sales Manager](https://sa.linkedin.com/jobs/view/commercial-sales-manager-at-palo-alto-networks-4423663606?position=10&pageNum=0&trackingId=PbqKJtiMDJ0RH0vIybf6SA%3D%3D) | Palo Alto Networks | Riyadh, Riyadh, Saudi Arabia | `linkedin` | 2026-12-24 |
 | 96 | Saudi Arabia | [Senior Business Development Specialist](https://sa.linkedin.com/jobs/view/senior-business-development-specialist-at-confidential-4503897770?position=4&pageNum=0&trackingId=ZokKUSS7tAUK07F4hXZPgw%3D%3D) | Confidential | Riyadh, Saudi Arabia | `linkedin` | 2026-12-24 |
-| 96 | Saudi Arabia | [Account Manager](https://sa.linkedin.com/jobs/view/account-manager-at-hilti-saudi-arabia-4499909428?position=9&pageNum=0&trackingId=5vc1CZ%2FiH7%2FZWkmqd2C42w%3D%3D) | Hilti Saudi Arabia | Riyadh, Riyadh, Saudi Arabia | `linkedin` | 2026-12-24 |
-| 96 | Saudi Arabia | [Senior Business Development Specialist](https://sa.linkedin.com/jobs/view/senior-business-development-specialist-at-confidential-4503897770?position=10&pageNum=0&trackingId=seo131DqNQ%2FRpTFw358U%2Fg%3D%3D) | Confidential | Riyadh, Saudi Arabia | `linkedin` | 2026-12-24 |
